@@ -1,0 +1,133 @@
+---
+title: "SSRF — The Silent SaaS Killer. How to Harden Outbound Requests in Next.js?"
+description: "How Server-Side Request Forgery (SSRF) works, why domain-based allowlists fail, and how to implement a resolve-then-pin DNS validation strategy in Next.js."
+author: "Alap Putatunda"
+date: "2026-05-22"
+excerpt: "SSRF lets attackers weaponize your own server to read internal services, cloud metadata, and private APIs — all through a URL you fetch on their behalf. Naive allowlists fail the moment DNS rebinding or redirect chaining enters the picture. The fix is resolve-then-pin DNS validation, hard IP-range blocking, and redirect caps — not regex on a string."
+coverImage: "/posts/ssrf-hardening-nextjs.webp"
+coverImageAlt: "A graphic depicting a hacker at a laptop executing an SSRF attack, with numbered arrows showing the request flow between the attacker and two servers."
+tags: ["Security", "Next.js", "SSRF"]
+category: "Auth & Security"
+---
+
+<Callout className="text-md">
+  **TLDR:** SSRF lets attackers weaponize your own server to read internal
+  services, cloud metadata, and private APIs — all through a URL you fetch on
+  their behalf. Naive allowlists fail the moment DNS rebinding or redirect
+  chaining enters the picture. The fix is resolve-then-pin DNS validation, hard
+  IP-range blocking, and redirect caps — not regex on a string.
+</Callout>
+
+##
+
+Your image-URL fetcher, link-preview generator, or webhook tester is one request away from reading your cloud metadata endpoint. SSRF is the bug that quietly owns your whole infra. The attacker doesn't need credentials. They just need you to fetch a URL they control — and your server does the rest.
+
+This post covers what SSRF is, why the obvious fixes don't hold, and exactly how to harden every outbound request in a Next.js SaaS app. If you're running user-supplied URLs through any kind of `fetch` or HTTP client, read this before you ship.
+
+## What is SSRF, and why is SaaS riddled with it?
+
+Server-Side Request Forgery happens when your server makes an HTTP request to a destination an attacker controls or influences. The server acts as a confused proxy — it has network access the attacker doesn't, and now it's doing the attacker's bidding.
+
+SaaS products are uniquely exposed because they're built around user-supplied URLs. In 2026, SSRF attack attempts against SaaS platforms surged by 452%, as attackers increasingly target cloud metadata and internal APIs through these vectors. Think about how many features require your server to fetch something on behalf of the user:
+
+- **Webhook endpoints** — you ping a URL the user registers to deliver events.
+- **Link preview / OG metadata** — you fetch a URL the user pastes to generate a rich preview.
+- **Avatar / image import** — you retrieve a remote image to store it locally or proxy it.
+- **CSV / JSON import from URL** — you pull a user-provided data source.
+- **OAuth callback validation or SSRF-adjacent redirect flows** — you follow a redirect chain.
+- **Integration health checks** — you hit a user-defined endpoint to confirm it's reachable.
+
+In every one of these, your server is fetching a URL you don't fully control. If you let that URL point to `169.254.169.254` (the AWS EC2 instance metadata endpoint), you hand an attacker your IAM credentials, region, and every secret attached to that instance role. On GCP it's `metadata.google.internal`. On Azure it's `169.254.169.254` with a different header. The address is well-known; the protection is not.
+
+From an OWASP perspective, SSRF was a standalone category (A10:2021) in the previous Top 10. In the OWASP Top 10:2025, SSRF was consolidated into **A01:2025 Broken Access Control** — which is fitting, because SSRF is ultimately a failure to control what resources your server is authorized to access. It isn't a lesser risk just because it lost its own slot; it's serious enough that the merged category moved to the top position. See _The OWASP Top 10 (2025) Checklist for Next.js SaaS — and How to Actually Cover It_ for the full breakdown of what changed and what it means for your app.
+
+## Why do naive allowlists fail against SSRF?
+
+The first instinct when developers hear about SSRF is to add an allowlist: "only fetch URLs from known domains." That sounds right. It isn't sufficient.
+
+**DNS rebinding** is the canonical bypass. You register a domain you control. At request time, it resolves to a legitimate public IP — your check passes. Then, milliseconds later, you change the DNS record to point to `127.0.0.1` or `169.254.169.254`. The actual HTTP connection hits the internal address. The allowlist never saw it coming because you validated the hostname, not the IP the connection landed on.
+
+**Open redirects** are another vector. You fetch `https://trusted-domain.com/some-path`, which returns a 301 to `http://169.254.169.254/latest/meta-data/`. Your HTTP client follows the redirect. You validated the original URL; you never validated where you ended up.
+
+**IPv6 and alternative IP representations** are consistently under-tested. The address `0x7f000001` is `127.0.0.1` in hexadecimal. `2130706433` is the same address in decimal. `[::]` is the IPv6 any-address. `[::ffff:127.0.0.1]` is an IPv4-mapped IPv6 address that resolves to localhost. Regex-based checks that look for the literal string `127.0.0.1` miss all of these.
+
+**Private ranges** extend beyond localhost. The full set of ranges you must block includes RFC 1918 private addresses (`10.0.0.0/8`, `172.16.0.0/12`, `192.168.0.0/16`), link-local (`169.254.0.0/16`), loopback (`127.0.0.0/8`), and the IPv6 equivalents. Miss any of them and you have a gap.
+
+The lesson: string-level validation of the URL is insufficient. You must resolve the hostname to an IP, validate the IP against blocked ranges, then make the request to that pinned IP — not re-resolve it.
+
+## How `lib/security/ssrf.ts` validates and pins outbound requests in Vibe44?
+
+Vibe44's `lib/security/ssrf.ts` implements the full defense chain rather than any single check in isolation. Here's how it works mechanically.
+
+**Resolve-then-pin DNS.** When your code calls the guard with a user-supplied URL, it performs a DNS resolution of the hostname before any HTTP connection is opened. It records the resolved IP address. When the actual request is made, it connects directly to that pinned IP, bypassing the OS resolver a second time. This eliminates the DNS rebinding window — there is no gap between "which IP did we validate" and "which IP did we connect to."
+
+**Block private and link-local IP ranges.** After resolving to an IP, the guard runs the address against a hard-coded blocklist that covers loopback (`127.0.0.0/8`), RFC 1918 private ranges, link-local (`169.254.0.0/16`, which covers the EC2 metadata address), and their IPv6 equivalents including IPv4-mapped forms. If the resolved IP falls in any of these ranges, the request is refused before a socket is opened. An attacker who tricks you into resolving a malicious domain to a private IP gets back an error, not data.
+
+**Cap redirects.** The guard limits how many HTTP redirects it will follow to a small, explicit maximum. Each redirect target is itself validated through the same resolve-then-pin and IP-range-check pipeline before the next hop proceeds. This blocks redirect chains that start at a legitimate URL and pivot to an internal address mid-chain.
+
+**Safe-by-default API surface.** The module exports a helper that wraps all of this. Calling it with a URL either returns a validated, safe-to-fetch URL (with the resolved IP substituted) or throws with a reason. The default behavior is to block. You opt into fetching; you don't opt out of protection.
+
+The result: 900 unit tests across Vibe44 cover the security layer, and this module is part of that harness. Edge cases like decimal IPs, hexadecimal notation, and IPv4-mapped IPv6 addresses are explicitly tested, not assumed to be unreachable.
+
+## What safe-by-default patterns for user-supplied URLs look like?
+
+The guard in `lib/security/ssrf.ts` is designed so that the safe path is also the easy path. Here's the discipline that makes it stick in practice.
+
+Any time your application needs to make an outbound HTTP request to a URL that came from user input — directly or indirectly — it routes through the guard. Not most of the time. Every time. The guard is not a lint rule you remember to apply; it's a function that replaces a raw `fetch` call. If you find yourself calling `fetch(userUrl)` anywhere in a route handler or server action without the guard in the call chain, that's a vulnerability.
+
+The safe helper resolves the URL, validates the IP, and returns either a safe fetch target or an error. Your route handler receives the error and returns a 400 to the client. You never reach the `fetch`. This is the pattern across Vibe44's webhook delivery, avatar import, and link-preview features.
+
+For webhook delivery specifically, you validate the endpoint URL at registration time and again at delivery time. An attacker who registers a legitimate-looking webhook URL and then changes its DNS record between registration and delivery gets caught at the delivery-time check — which is why you can't skip the second validation even if you ran one on save.
+
+The same principle applies to any import-from-URL feature. Validate at the moment you fetch, not at the moment you store the URL. Stored URLs can be mutated by infrastructure changes you don't control.
+
+One nuance: some integrations require following redirects to a final destination you don't know in advance (OAuth flows, certain CDN patterns). The guard handles this by validating each hop in the redirect chain, not just the first URL. You get redirect support without sacrificing the safety guarantee.
+
+For more on how Vibe44 handles related request-forgery surface area at the request-origin level, see _CSRF in Next.js: Why Double-Submit Cookies Aren't Enough (HMAC-Bound Tokens)_ — the HMAC-bound CSRF approach covers the inbound side of the same threat model.
+
+## How do you test for SSRF in your own Next.js app?
+
+Self-testing for SSRF is straightforward once you know the payload categories. Run these against every endpoint that accepts a URL parameter.
+
+| Payload category            | Example value                                          | What it tests             |
+| :-------------------------- | :----------------------------------------------------- | :------------------------ |
+| Localhost variants          | `http://127.0.0.1/`, `http://localhost:3000/`          | Basic loopback blocking   |
+| Decimal IP                  | `http://2130706433/`                                   | Numeric IP parsing        |
+| Hex IP                      | `http://0x7f000001/`                                   | Hex notation bypass       |
+| Link-local (cloud metadata) | `http://169.254.169.254/latest/meta-data/`             | AWS IMDSv1 direct         |
+| IPv4-mapped IPv6            | `http://[::ffff:127.0.0.1]/`                           | IPv6 loopback bypass      |
+| Open redirect chain         | A public URL that 301s to `http://169.254.169.254/`    | Redirect-following bypass |
+| DNS rebinding               | A domain you control with short TTL, swap DNS mid-test | Rebinding window          |
+| Private ranges              | `http://10.0.0.1/`, `http://192.168.1.1/`              | RFC 1918 blocking         |
+
+For the DNS rebinding test, tools like `rbndr.us` or a self-hosted rebinding server let you control the TTL and the IP swap. You need a real network test here — mocking won't tell you whether your implementation actually pins the IP between resolution and connection.
+
+If any of these payloads return a response body (even an error page from an internal service), you have a working SSRF vector. A proper guard returns a consistent, uninformative error before the connection is attempted.
+
+Beyond manual testing, add these payloads to your integration test suite. Vibe44's E2E suites include SSRF-specific scenarios across the webhook and import endpoints. Nine E2E suites covering critical paths means the security behavior is regression-tested, not just manually verified once.
+
+Audit every outbound fetch in your app — or use the guard that already does. **Vibe44 ships `lib/security/ssrf.ts` ready to use, backed by 900 unit tests and a $197 one-time license. Start at demo.vibe44.com.**
+
+---
+
+## Frequently asked questions
+
+**1. <u>Does SSRF only matter if I'm on AWS?</u>**
+
+No. The EC2 metadata endpoint gets the most press because IAM credentials make it a high-value target, but SSRF exposes any internal service your server can reach — your database, internal admin APIs, Redis, other microservices, private CI tooling. Cloud metadata is the flashy example; your internal network is the real attack surface.
+
+**2. <u>Can I block SSRF with a WAF or network firewall instead of application-level code?</u>**
+
+Egress filtering at the network layer is a useful defense-in-depth layer, but it shouldn't be your primary control. WAF rules that inspect URL strings have the same bypass problems as application-level WAF matching — decimal IPs, redirect chains, and IPv6 variants all evade naive rules. Application-level resolve-then-pin is the only approach that validates what the connection actually does.
+
+**3. <u>Is SSRF still an OWASP Top 10 risk in 2025?</u>**
+
+Yes. In OWASP Top 10:2025, SSRF was consolidated under A01:2025 Broken Access Control rather than listed as its own category (it was A10:2021). The consolidation reflects that SSRF is a class of broken access control, not a separate concern. The risk didn't shrink — the taxonomy got more precise.
+
+**4. <u>What's the difference between SSRF and CSRF?</u>**
+
+CSRF (Cross-Site Request Forgery) tricks a user's browser into making a request to your server. SSRF tricks your server into making a request to another server. Different attacker position, different target, different mitigation. CSRF is handled with token binding; SSRF is handled with outbound request validation. You need both.
+
+**5. <u>Does pinning the DNS resolution break legitimate redirects?</u>**
+
+Not in Vibe44's implementation. The guard validates each hop in a redirect chain independently — resolve, check, connect — so legitimate redirects to safe public IPs work fine. Only redirects that resolve to blocked IP ranges are stopped. The redirect cap (a small maximum number of hops) prevents infinite redirect chains, but normal redirect patterns stay functional.

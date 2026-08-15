@@ -1,0 +1,12 @@
+{
+  "pages": [
+    "index",
+    "mcp",
+    "introduction",
+    "getting-started",
+    "architecture",
+    "ai",
+    "security",
+    "operations"
+  ]
+}

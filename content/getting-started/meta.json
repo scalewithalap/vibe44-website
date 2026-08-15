@@ -1,0 +1,13 @@
+{
+  "title": "Getting Started",
+  "pages": [
+    "getting-started",
+    "setup-wizard",
+    "customization",
+    "environment-variables",
+    "troubleshooting-guide",
+    "pricing",
+    "changelog",
+    "license"
+  ]
+}

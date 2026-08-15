@@ -1,0 +1,351 @@
+---
+url: /docs/mcp
+title: MCP server
+description: Connect Vibe44 to AI assistants with the built-in Model Context Protocol server for docs and blog posts.
+---
+
+Vibe44 provides a public [Model Context Protocol](https://modelcontextprotocol.io/) server for its documentation and blog. It lets AI assistants search docs, read pages, and browse blog posts as markdown, so answers can stay grounded in the latest official content.
+
+The server is exposed through a Streamable HTTP endpoint:
+
+```txt
+https://vibe44.com/mcp
+```
+
+<Callout title="Use the hosted endpoint">
+  You do not need to install or run anything locally. Point your MCP client to
+  the hosted Vibe44 docs endpoint: `https://vibe44.com/mcp`.
+</Callout>
+
+## What it provides?
+
+The MCP server gives AI clients direct access to Vibe44 documentation and blog posts.
+
+<Cards>
+  <Card title="Search docs" description="Find relevant documentation pages by searching for specific terms." />
+
+<Card
+  title="Read markdown"
+  description="Fetch the full, clean markdown content for any documentation page."
+/>
+
+<Card
+  title="Browse blog posts"
+  description="List, search, and read all published Vibe44 blog posts with metadata."
+/>
+
+  <Card title="Stay source-grounded" description="Help your assistant answer from official docs and blog content instead of guessing." />
+</Cards>
+
+## Quick start
+
+<Steps>
+  <Step>
+ ### Add Vibe44 to your MCP client
+
+    Configure your AI assistant to connect to the Streamable HTTP endpoint. Most MCP clients support either a project-level config file or a settings UI.
+
+    <Tabs items={["Cursor", "Claude Code", "VS Code", "Antigravity", "Gemini CLI", "Windsurf", "TRAE", "Cline", "Claude Desktop", "Zed", "JetBrains", "Codex"]}>
+      <Tab value="Cursor">
+        Create or update `.cursor/mcp.json` in your project root:
+
+        ```json title=".cursor/mcp.json"
+        {
+          "mcpServers": {
+            "vibe44": {
+              "url": "https://vibe44.com/mcp"
+            }
+          }
+        }
+        ```
+
+        Then enable the server in **Cursor Settings > MCP**. Once connected, Cursor will show the available Vibe44 docs tools.
+      </Tab>
+
+      <Tab value="Claude Code">
+        Create or update `.mcp.json` in your project root:
+
+        ```json title=".mcp.json"
+        {
+          "mcpServers": {
+            "vibe44": {
+              "type": "http",
+              "url": "https://vibe44.com/mcp"
+            }
+          }
+        }
+        ```
+
+        Restart Claude Code and run `/mcp` to confirm the server is connected.
+      </Tab>
+
+      <Tab value="VS Code">
+        Create or update `.vscode/mcp.json` in your project root:
+
+        ```json title=".vscode/mcp.json"
+        {
+          "servers": {
+            "vibe44": {
+              "type": "http",
+              "url": "https://vibe44.com/mcp"
+            }
+          }
+        }
+        ```
+
+        Start the server from the **MCP controls** in the VS Code chat panel.
+      </Tab>
+
+      <Tab value="Antigravity">
+        Open **Manage MCP Servers > View raw config** and add to `mcp_config.json`:
+
+        ```json title="~/.gemini/config/mcp_config.json"
+        {
+          "mcpServers": {
+            "vibe44": {
+              "serverUrl": "https://vibe44.com/mcp"
+            }
+          }
+        }
+        ```
+
+        Save and refresh the MCP Servers panel. You can also use the **MCP Store** to browse and install servers directly.
+      </Tab>
+
+      <Tab value="Gemini CLI">
+        Add to your Gemini CLI settings file:
+
+        ```json title="~/.gemini/settings.json"
+        {
+          "mcpServers": {
+            "vibe44": {
+              "httpUrl": "https://vibe44.com/mcp"
+            }
+          }
+        }
+        ```
+
+        Restart the CLI and run `/mcp` to verify the server is connected.
+      </Tab>
+
+      <Tab value="Windsurf">
+        Open **Windsurf Settings > Cascade > MCP Servers > View raw config** and update `mcp_config.json`:
+
+        ```json title="~/.codeium/windsurf/mcp_config.json"
+        {
+          "mcpServers": {
+            "vibe44": {
+              "serverUrl": "https://vibe44.com/mcp"
+            }
+          }
+        }
+        ```
+
+        Save and restart Windsurf to pick up the new server.
+      </Tab>
+
+      <Tab value="TRAE">
+        Go to **Settings > MCP > Add > Edit Configuration** and add:
+
+        ```json title="MCP Configuration"
+        {
+          "mcpServers": [
+            {
+              "name": "vibe44",
+              "url": "https://vibe44.com/mcp",
+              "type": "streamableHttp"
+            }
+          ]
+        }
+        ```
+
+        Toggle the server on from the MCP settings panel.
+      </Tab>
+
+      <Tab value="Cline">
+        Open the **MCP Servers** panel in Cline, go to **Configure**, and update `cline_mcp_settings.json`:
+
+        ```json title="cline_mcp_settings.json"
+        {
+          "mcpServers": {
+            "vibe44": {
+              "url": "https://vibe44.com/mcp",
+              "disabled": false,
+              "autoApprove": []
+            }
+          }
+        }
+        ```
+
+        Restart the Cline extension to initialize the connection.
+      </Tab>
+
+      <Tab value="Claude Desktop">
+        Add to `claude_desktop_config.json` using the `mcp-remote` bridge:
+
+        ```json title="claude_desktop_config.json"
+        {
+          "mcpServers": {
+            "vibe44": {
+              "command": "npx",
+              "args": [
+                "-y",
+                "mcp-remote",
+                "https://vibe44.com/mcp"
+              ]
+            }
+          }
+        }
+        ```
+
+        Requires Node.js v18+. Restart Claude Desktop after saving.
+      </Tab>
+
+      <Tab value="Zed">
+        Open **Zed Settings** (`Cmd+,` / `Ctrl+,`) and add to `settings.json`:
+
+        ```json title="settings.json"
+        {
+          "context_servers": {
+            "vibe44": {
+              "url": "https://vibe44.com/mcp"
+            }
+          }
+        }
+        ```
+
+        Restart Zed to activate the server. Check the Agent Panel for a green indicator.
+      </Tab>
+
+      <Tab value="JetBrains">
+        Go to **Settings > Tools > AI Assistant > Model Context Protocol (MCP)**, click **+**, and select **HTTP**:
+
+        ```json title="MCP Server Configuration"
+        {
+          "type": "http",
+          "url": "https://vibe44.com/mcp"
+        }
+        ```
+
+        Works with IntelliJ IDEA, WebStorm, PyCharm, and all JetBrains IDEs (2025.2+).
+      </Tab>
+
+      <Tab value="Codex">
+        Add the server to `~/.codex/config.toml`:
+
+        ```toml title="~/.codex/config.toml"
+        [mcp_servers.vibe44]
+        type = "http"
+        url = "https://vibe44.com/mcp"
+        ```
+
+        Restart Codex so it picks up the new server.
+      </Tab>
+    </Tabs>
+
+  </Step>
+
+  <Step>
+ ### Let your AI agent set it up
+
+    If your AI assistant (such as Cursor, Claude Code, Cline, or Antigravity) has URL reading or web search capabilities, you can have it configure the Vibe44 MCP server automatically.
+
+    <AgentSetup />
+  </Step>
+
+  <Step>
+ ### Ask Vibe44-specific questions
+
+    Try prompts that need documentation or blog context:
+
+    * Search the Vibe44 docs for billing webhooks.
+    * Read the Vibe44 authentication overview and summarize the setup.
+    * Find where Vibe44 documents AI-assisted development.
+    * List all Vibe44 blog posts about security.
+    * Read the blog post about SSRF hardening in Next.js.
+    * Search Vibe44 blog for Drizzle vs Prisma comparison.
+
+  </Step>
+</Steps>
+
+## Available tools
+
+Your MCP client will see six tools — three for documentation and three for blog posts.
+
+### Documentation tools
+
+#### `search_docs`
+
+Searches Vibe44 documentation for a specific term or pattern.
+
+```json title="Input"
+{
+  "query": "billing webhooks"
+}
+```
+
+#### `list_categories`
+
+Gets the structured navigation hierarchy of the documentation pages.
+
+#### `read_doc_page`
+
+Reads a documentation page as clean markdown.
+
+```json title="Input"
+{
+  "pagePath": "architecture/payments"
+}
+```
+
+The `pagePath` can be any relative page path returned by `list_categories` or `search_docs` (e.g. `introduction/why-vibe44`, `index`, or `architecture/payments`).
+
+### Blog tools
+
+#### `list_blog_posts`
+
+Lists all published blog posts with title, date, author, tags, and excerpt. Returns posts sorted by date (newest first).
+
+#### `search_blog_posts`
+
+Searches blog posts by keyword across title, content, description, and tags.
+
+```json title="Input"
+{
+  "query": "SSRF"
+}
+```
+
+#### `read_blog_post`
+
+Reads the full markdown content of a blog post by its slug (filename without the `.mdx` extension).
+
+```json title="Input"
+{
+  "slug": "ssrf-hardening-nextjs"
+}
+```
+
+The `slug` can be any slug returned by `list_blog_posts` or `search_blog_posts` (e.g. `drizzle-vs-prisma`, `owasp-top-10-2025-nextjs`, or `public-mcp-server-docs`).
+
+## Troubleshooting
+
+<Accordions>
+  <Accordion title="The MCP client cannot connect">
+    Make sure the URL is exactly `https://vibe44.com/mcp` and that your MCP client supports Streamable HTTP servers.
+  </Accordion>
+
+<Accordion title="No tools appear in the MCP client">
+  Restart the MCP client after editing its configuration. Some clients also
+  require enabling the server in settings before tools appear.
+</Accordion>
+
+<Accordion title="Requests fail in production">
+  Check that your network can reach `https://vibe44.com/mcp` over HTTPS. If your
+  company uses a proxy or firewall, allow requests to the vibe44.com domain.
+</Accordion>
+
+  <Accordion title="The assistant gives generic answers">
+    Ask it to use the Vibe44 docs MCP server explicitly. For example: "Use the Vibe44 docs MCP server to search for authentication setup, then explain the steps."
+  </Accordion>
+</Accordions>

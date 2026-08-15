@@ -1,0 +1,1484 @@
+---
+title: Project Structure
+description: Understand the core architecture and directory structure of the project.
+---
+
+RSC + Server Actions architecture. Minimal client JavaScript. Server does the heavy lifting. Database enforces security at the row level.
+
+### Request Lifecycle
+
+<Steps>
+  <Step>**Browser** → Next.js route</Step>
+  <Step>
+    **Middleware** (`proxy.ts`) → IP ban → rate limit (fail-closed in
+    production) → HMAC-bound CSRF (1-hour TTL, authenticated page-route seeding)
+    → session refresh → MFA enforcement (fail-closed) → feature flag redirect →
+    route auth
+  </Step>
+  <Step>
+    **Server Component** → renders with Supabase data (RLS-enforced isolation)
+  </Step>
+  <Step>
+    **Server Actions** → auth check → Zod validation → Drizzle query →
+    `revalidatePath()` + `revalidateTag(..., "max")`
+  </Step>
+  <Step>
+    **Webhooks** → HMAC-SHA256 verified → durable event ID required → retry-safe
+    `webhook_logs` claim → provider-resource upsert/dedup → synced to DB
+  </Step>
+</Steps>
+
+<Callout title="Performance Posture" type="info">
+  Production config avoids unstable Next.js flags; independent reads parallelize
+  via `Promise.all()`; Drizzle reads use explicit projections; webhook
+  super-admin lists clamp to 100 rows; hydration-stable ChartContainer;
+  fixed-aspect `next/image` assets preserve intrinsic ratios with explicit auto
+  sizing.
+</Callout>
+
+---
+
+## Project Structure
+
+<Files>
+  <Folder name=".agents (Automated AI agents, workflows, and rule configurations)">
+    <Folder name="rules">
+      <File name="system-prompt.md" />
+    </Folder>
+    <Folder name="skills">
+      <Folder name="backend">
+        <Folder name="references">
+          <File name="code-commenting.md" />
+          <File name="payment-providers.md" />
+          <File name="schema-reference.md" />
+        </Folder>
+        <File name="SKILL.md" />
+      </Folder>
+      <Folder name="frontend">
+        <Folder name="references">
+          <File name="component-inventory.md" />
+          <File name="routing.md" />
+        </Folder>
+        <File name="SKILL.md" />
+      </Folder>
+      <Folder name="graphify">
+        <File name="SKILL.md" />
+      </Folder>
+      <Folder name="i18n">
+        <Folder name="references">
+          <File name="namespace-routing.md" />
+        </Folder>
+        <File name="SKILL.md" />
+      </Folder>
+    </Folder>
+    <Folder name="workflows">
+      <File name="add-ai-provider.md" />
+      <File name="add-api-route.md" />
+      <File name="add-email-provider.md" />
+      <File name="add-email-template.md" />
+      <File name="add-feature.md" />
+      <File name="add-locale.md" />
+      <File name="add-oauth-provider.md" />
+      <File name="add-payment-provider.md" />
+      <File name="add-ui-component.md" />
+      <File name="database-migration.md" />
+      <File name="debugging.md" />
+      <File name="deploy.md" />
+      <File name="graphify.md" />
+      <File name="manage-support-tickets.md" />
+      <File name="remove-mock-data.md" />
+      <File name="remove-org-feature.md" />
+      <File name="security-audit.md" />
+      <File name="testing.md" />
+    </Folder>
+  </Folder>
+  <Folder name=".github (GitHub Actions CI/CD workflows and configuration)">
+    <Folder name="workflows">
+      <File name="ci.yml" />
+      <File name="e2e.yml" />
+    </Folder>
+    <File name="dependabot.yml" />
+  </Folder>
+  <Folder name="app (Next.js App Router containing pages, layouts, and API routes)">
+    <Folder name="(auth)">
+      <Folder name="confirm-email">
+        <File name="page.tsx" />
+      </Folder>
+      <Folder name="forgot-password">
+        <File name="page.tsx" />
+      </Folder>
+      <Folder name="invite">
+        <Folder name="[token]">
+          <File name="page.tsx" />
+        </Folder>
+      </Folder>
+      <Folder name="login">
+        <File name="page.tsx" />
+      </Folder>
+      <Folder name="reset-password">
+        <File name="page.tsx" />
+      </Folder>
+      <Folder name="signup">
+        <File name="page.tsx" />
+      </Folder>
+      <Folder name="verified">
+        <File name="page.tsx" />
+      </Folder>
+      <File name="layout.tsx" />
+    </Folder>
+    <Folder name="(marketing)">
+      <Folder name="api-references">
+        <File name="page.tsx" />
+      </Folder>
+      <Folder name="blog">
+        <Folder name="[slug]">
+          <File name="page.tsx" />
+        </Folder>
+        <File name="page.tsx" />
+      </Folder>
+      <Folder name="checkout">
+        <Folder name="success">
+          <File name="page.tsx" />
+        </Folder>
+      </Folder>
+      <Folder name="contact">
+        <File name="page.tsx" />
+      </Folder>
+      <Folder name="cookies">
+        <File name="page.tsx" />
+      </Folder>
+      <Folder name="pricing">
+        <File name="page.tsx" />
+      </Folder>
+      <Folder name="privacy">
+        <File name="page.tsx" />
+      </Folder>
+      <Folder name="system">
+        <File name="page.tsx" />
+      </Folder>
+      <Folder name="terms">
+        <File name="page.tsx" />
+      </Folder>
+      <File name="layout.tsx" />
+      <File name="page.tsx" />
+    </Folder>
+    <Folder name="(protected)">
+      <Folder name="dashboard">
+        <Folder name="affiliate">
+          <File name="page.tsx" />
+        </Folder>
+        <Folder name="analytics">
+          <File name="page.tsx" />
+        </Folder>
+        <Folder name="billing">
+          <File name="page.tsx" />
+        </Folder>
+        <Folder name="organization">
+          <Folder name="settings">
+            <File name="page.tsx" />
+          </Folder>
+          <File name="page.tsx" />
+        </Folder>
+        <Folder name="projects">
+          <Folder name="[id]">
+            <File name="page.tsx" />
+          </Folder>
+          <File name="page.tsx" />
+        </Folder>
+        <Folder name="settings">
+          <File name="page.tsx" />
+        </Folder>
+        <Folder name="tickets">
+          <Folder name="[id]">
+            <File name="page.tsx" />
+          </Folder>
+          <File name="page.tsx" />
+        </Folder>
+        <File name="page.tsx" />
+      </Folder>
+      <Folder name="onboarding">
+        <File name="layout.tsx" />
+        <File name="page.tsx" />
+      </Folder>
+      <Folder name="super-admin">
+        <Folder name="affiliates">
+          <File name="page.tsx" />
+        </Folder>
+        <Folder name="analytics">
+          <File name="page.tsx" />
+        </Folder>
+        <Folder name="blog">
+          <Folder name="[id]">
+            <File name="page.tsx" />
+          </Folder>
+          <Folder name="new">
+            <File name="page.tsx" />
+          </Folder>
+          <File name="page.tsx" />
+        </Folder>
+        <Folder name="blog-categories">
+          <File name="page.tsx" />
+        </Folder>
+        <Folder name="contacts">
+          <Folder name="[id]">
+            <File name="page.tsx" />
+          </Folder>
+          <File name="page.tsx" />
+        </Folder>
+        <Folder name="conversations">
+          <File name="page.tsx" />
+        </Folder>
+        <Folder name="knowledge-base">
+          <File name="page.tsx" />
+        </Folder>
+        <Folder name="legal">
+          <File name="page.tsx" />
+        </Folder>
+        <Folder name="newsletter">
+          <File name="page.tsx" />
+        </Folder>
+        <Folder name="organizations">
+          <File name="page.tsx" />
+        </Folder>
+        <Folder name="security">
+          <File name="page.tsx" />
+        </Folder>
+        <Folder name="system">
+          <File name="page.tsx" />
+        </Folder>
+        <Folder name="tickets">
+          <Folder name="[id]">
+            <File name="page.tsx" />
+          </Folder>
+          <File name="page.tsx" />
+        </Folder>
+        <Folder name="transactions">
+          <File name="page.tsx" />
+        </Folder>
+        <Folder name="users">
+          <File name="page.tsx" />
+        </Folder>
+        <Folder name="waitlist">
+          <File name="page.tsx" />
+        </Folder>
+        <Folder name="webhooks">
+          <File name="page.tsx" />
+        </Folder>
+        <File name="page.tsx" />
+      </Folder>
+      <File name="error.tsx" />
+      <File name="layout.tsx" />
+    </Folder>
+    <Folder name="actions">
+      <Folder name="organization">
+        <File name="_shared.ts" />
+        <File name="core.ts" />
+        <File name="invitations.ts" />
+        <File name="members.ts" />
+      </Folder>
+      <Folder name="super-admin">
+        <File name="_shared.ts" />
+        <File name="affiliates.ts" />
+        <File name="legal.ts" />
+        <File name="organizations.ts" />
+        <File name="security.ts" />
+        <File name="system.ts" />
+        <File name="transactions.ts" />
+        <File name="users.ts" />
+        <File name="webhooks.ts" />
+      </Folder>
+      <File name="affiliate.ts" />
+      <File name="api-keys.ts" />
+      <File name="billing.ts" />
+      <File name="contact.ts" />
+      <File name="dashboard.ts" />
+      <File name="impersonation.ts" />
+      <File name="mfa.ts" />
+      <File name="newsletter.ts" />
+      <File name="onboarding.ts" />
+      <File name="organization.ts" />
+      <File name="passkeys.ts" />
+      <File name="projects.ts" />
+      <File name="super-admin.ts" />
+      <File name="support-tickets.ts" />
+      <File name="user.ts" />
+      <File name="waitlist.ts" />
+    </Folder>
+    <Folder name="api">
+      <Folder name="affiliate">
+        <Folder name="track">
+          <File name="route.ts" />
+        </Folder>
+      </Folder>
+      <Folder name="analytics">
+        <Folder name="activity">
+          <File name="route.ts" />
+        </Folder>
+        <Folder name="overview">
+          <File name="route.ts" />
+        </Folder>
+        <Folder name="revenue">
+          <File name="route.ts" />
+        </Folder>
+        <Folder name="sales">
+          <File name="route.ts" />
+        </Folder>
+      </Folder>
+      <Folder name="auth">
+        <Folder name="passkey">
+          <Folder name="authenticate">
+            <File name="route.ts" />
+          </Folder>
+          <Folder name="register">
+            <File name="route.ts" />
+          </Folder>
+        </Folder>
+        <Folder name="reset-password">
+          <File name="route.ts" />
+        </Folder>
+      </Folder>
+      <Folder name="billing">
+        <Folder name="cancel">
+          <File name="route.ts" />
+        </Folder>
+        <Folder name="checkout">
+          <File name="route.ts" />
+        </Folder>
+        <Folder name="guest-checkout">
+          <File name="route.ts" />
+        </Folder>
+        <Folder name="portal">
+          <File name="route.ts" />
+        </Folder>
+        <Folder name="product-checkout">
+          <File name="route.ts" />
+        </Folder>
+        <Folder name="product-purchase-status">
+          <File name="route.ts" />
+        </Folder>
+        <Folder name="subscription">
+          <File name="route.ts" />
+        </Folder>
+      </Folder>
+      <Folder name="dashboard">
+        <Folder name="stats">
+          <File name="route.ts" />
+        </Folder>
+      </Folder>
+      <Folder name="developer">
+        <Folder name="keys">
+          <Folder name="[id]">
+            <File name="route.ts" />
+          </Folder>
+          <File name="route.ts" />
+        </Folder>
+      </Folder>
+      <Folder name="docs-search">
+        <File name="route.ts" />
+      </Folder>
+      <Folder name="downloads">
+        <Folder name="[token]">
+          <File name="route.ts" />
+        </Folder>
+      </Folder>
+      <Folder name="health">
+        <File name="route.ts" />
+      </Folder>
+      <Folder name="invitations">
+        <Folder name="[token]">
+          <Folder name="accept">
+            <File name="route.ts" />
+          </Folder>
+          <File name="route.ts" />
+        </Folder>
+      </Folder>
+      <Folder name="invoices">
+        <Folder name="[id]">
+          <Folder name="download">
+            <File name="route.ts" />
+          </Folder>
+        </Folder>
+        <File name="route.ts" />
+      </Folder>
+      <Folder name="legal">
+        <Folder name="[type]">
+          <File name="route.ts" />
+        </Folder>
+        <File name="route.ts" />
+      </Folder>
+      <Folder name="projects">
+        <Folder name="[id]">
+          <File name="route.ts" />
+        </Folder>
+        <File name="route.ts" />
+      </Folder>
+      <Folder name="qstash">
+        <File name="route.ts" />
+      </Folder>
+      <Folder name="rpc">
+        <Folder name="[[...rest]]">
+          <File name="route.ts" />
+        </Folder>
+      </Folder>
+      <Folder name="super-admin">
+        <Folder name="blog">
+          <Folder name="[id]">
+            <File name="route.ts" />
+          </Folder>
+          <File name="route.ts" />
+        </Folder>
+        <Folder name="blog-categories">
+          <Folder name="[id]">
+            <File name="route.ts" />
+          </Folder>
+          <File name="route.ts" />
+        </Folder>
+        <Folder name="conversations">
+          <Folder name="[id]">
+            <Folder name="reply">
+              <File name="route.ts" />
+            </Folder>
+            <File name="route.ts" />
+          </Folder>
+          <File name="route.ts" />
+        </Folder>
+        <Folder name="knowledge-base">
+          <File name="route.ts" />
+        </Folder>
+        <Folder name="legal">
+          <Folder name="[id]">
+            <Folder name="publish">
+              <File name="route.ts" />
+            </Folder>
+            <File name="route.ts" />
+          </Folder>
+          <File name="route.ts" />
+        </Folder>
+        <Folder name="support-tickets">
+          <Folder name="[id]">
+            <File name="route.ts" />
+          </Folder>
+          <File name="route.ts" />
+        </Folder>
+        <Folder name="users">
+          <File name="route.ts" />
+        </Folder>
+      </Folder>
+      <Folder name="support">
+        <Folder name="chat">
+          <File name="route.ts" />
+        </Folder>
+        <Folder name="conversations">
+          <Folder name="[id]">
+            <File name="route.ts" />
+          </Folder>
+          <File name="route.ts" />
+        </Folder>
+        <Folder name="transcribe">
+          <File name="route.ts" />
+        </Folder>
+        <Folder name="voice">
+          <Folder name="stt">
+            <File name="route.ts" />
+          </Folder>
+          <File name="route.ts" />
+        </Folder>
+      </Folder>
+      <Folder name="upload">
+        <File name="route.ts" />
+      </Folder>
+      <Folder name="user">
+        <Folder name="activity">
+          <File name="route.ts" />
+        </Folder>
+        <Folder name="avatar">
+          <File name="route.ts" />
+        </Folder>
+        <Folder name="delete-account">
+          <File name="route.ts" />
+        </Folder>
+        <Folder name="notifications">
+          <File name="route.ts" />
+        </Folder>
+        <Folder name="onboarding">
+          <File name="route.ts" />
+        </Folder>
+        <Folder name="profile">
+          <File name="route.ts" />
+        </Folder>
+      </Folder>
+      <Folder name="waitlist">
+        <File name="route.ts" />
+      </Folder>
+      <Folder name="webhooks">
+        <Folder name="creem">
+          <File name="route.ts" />
+        </Folder>
+        <Folder name="dodo">
+          <File name="route.ts" />
+        </Folder>
+        <Folder name="lemon-squeezy">
+          <File name="route.ts" />
+        </Folder>
+        <Folder name="polar">
+          <File name="route.ts" />
+        </Folder>
+        <Folder name="stripe">
+          <File name="route.ts" />
+        </Folder>
+      </Folder>
+    </Folder>
+    <Folder name="auth">
+      <Folder name="callback">
+        <File name="route.ts" />
+      </Folder>
+      <Folder name="confirm">
+        <File name="route.ts" />
+      </Folder>
+    </Folder>
+    <Folder name="docs">
+      <Folder name="[[...slug]]">
+        <File name="page.tsx" />
+      </Folder>
+      <File name="layout.tsx" />
+    </Folder>
+    <File name="error.tsx" />
+    <File name="favicon.ico" />
+    <File name="global-error.tsx" />
+    <File name="globals.css" />
+    <File name="layout.config.tsx" />
+    <File name="layout.tsx" />
+    <File name="not-found.tsx" />
+    <File name="robots.ts" />
+    <File name="sitemap.ts" />
+  </Folder>
+  <Folder name="components (Reusable React components, UI elements, and sections)">
+    <Folder name="auth">
+      <Folder name="common">
+        <File name="auth-pages-branding.tsx" />
+        <File name="oauth-buttons.tsx" />
+        <File name="password-strength-meter.tsx" />
+        <File name="testimonial-carousel.tsx" />
+      </Folder>
+      <Folder name="forms">
+        <File name="forgot-password-form.tsx" />
+        <File name="login-form.tsx" />
+        <File name="mfa-challenge-form.tsx" />
+        <File name="reset-password-form.tsx" />
+        <File name="signup-form.tsx" />
+        <File name="waitlist-signup-form.tsx" />
+      </Folder>
+    </Folder>
+    <Folder name="dashboard">
+      <Folder name="affiliate">
+        <File name="application-card.tsx" />
+        <File name="payout-history.tsx" />
+        <File name="referral-link.tsx" />
+        <File name="stats-grid.tsx" />
+      </Folder>
+      <Folder name="billing">
+        <File name="billing-page.tsx" />
+      </Folder>
+      <Folder name="charts">
+        <File name="activity-chart.tsx" />
+        <File name="analytics-cards.tsx" />
+        <File name="dynamic-charts.tsx" />
+        <File name="overview-chart.tsx" />
+      </Folder>
+      <Folder name="common">
+        <File name="dashboard-background.tsx" />
+        <File name="dashboard-sidebar.tsx" />
+        <File name="sidebar-main-nav.tsx" />
+        <File name="siderbar-user-nav.tsx" />
+      </Folder>
+      <Folder name="organization">
+        <File name="create-org-dialog.tsx" />
+        <File name="invite-card.tsx" />
+        <File name="invite-member-dialog.tsx" />
+        <File name="org-settings-tabs.tsx" />
+        <File name="org-switcher.tsx" />
+        <File name="organization-dashboard.tsx" />
+        <File name="team-member-list.tsx" />
+      </Folder>
+      <Folder name="projects">
+        <File name="project-detail-client.tsx" />
+        <File name="projects-client.tsx" />
+      </Folder>
+      <Folder name="settings">
+        <File name="activity-logs-card.tsx" />
+        <File name="api-keys-card.tsx" />
+        <File name="avatar-upload.tsx" />
+        <File name="mfa-settings.tsx" />
+        <File name="notifications-settings.tsx" />
+        <File name="passkey-settings.tsx" />
+        <File name="password-settings.tsx" />
+        <File name="profile-settings.tsx" />
+        <File name="security-settings.tsx" />
+        <File name="settings-skeleton.tsx" />
+      </Folder>
+      <Folder name="stats">
+        <File name="overview-stats.tsx" />
+      </Folder>
+      <Folder name="tables">
+        <File name="recent-sales.tsx" />
+      </Folder>
+    </Folder>
+    <Folder name="global">
+      <File name="footer.tsx" />
+      <File name="header.tsx" />
+      <File name="json-ld.tsx" />
+      <File name="locale-switcher.tsx" />
+      <File name="newsletter-form.tsx" />
+      <File name="theme-toggle.tsx" />
+    </Folder>
+    <Folder name="marketing">
+      <Folder name="blog">
+        <File name="blog-card.tsx" />
+        <File name="blog-hero.tsx" />
+        <File name="blog-search.tsx" />
+        <File name="copy-link-button.tsx" />
+      </Folder>
+      <Folder name="common">
+        <File name="code-browser.tsx" />
+        <File name="digital-products-section.tsx" />
+        <File name="pricing-section.tsx" />
+        <File name="section-header.tsx" />
+        <File name="section-skeleton.tsx" />
+      </Folder>
+      <Folder name="contact">
+        <File name="contact-form.tsx" />
+      </Folder>
+      <Folder name="interactive">
+        <File name="guest-checkout-modal.tsx" />
+      </Folder>
+      <Folder name="landing">
+        <File name="below-fold-sections.tsx" />
+        <File name="clients-logos-section.tsx" />
+        <File name="comparison-section.tsx" />
+        <File name="developer-experience-section.tsx" />
+        <File name="faq-section.tsx" />
+        <File name="features-section.tsx" />
+        <File name="hero-section.tsx" />
+        <File name="problems-section.tsx" />
+        <File name="roi-calculator-section.tsx" />
+        <File name="testimonials-section.tsx" />
+      </Folder>
+      <Folder name="system">
+        <File name="system-status.tsx" />
+      </Folder>
+    </Folder>
+    <Folder name="providers">
+      <File name="analytics-provider.tsx" />
+      <File name="csrf-provider.tsx" />
+      <File name="motion-provider.tsx" />
+      <File name="theme-provider.tsx" />
+    </Folder>
+    <Folder name="super-admin">
+      <Folder name="affiliates">
+        <File name="affiliates-client.tsx" />
+      </Folder>
+      <Folder name="blog">
+        <File name="post-editor.tsx" />
+      </Folder>
+      <Folder name="common">
+        <File name="impersonation-banner.tsx" />
+        <File name="page-shell.tsx" />
+        <File name="stats-card.tsx" />
+        <File name="support-notification-toast.tsx" />
+      </Folder>
+      <Folder name="contacts">
+        <File name="contact-detail-view.tsx" />
+        <File name="contacts-table.tsx" />
+      </Folder>
+      <Folder name="conversations">
+        <File name="conversation-viewer.tsx" />
+        <File name="conversations-list.tsx" />
+        <File name="conversations-panel.tsx" />
+      </Folder>
+      <Folder name="knowledge-base">
+        <File name="category-filter.tsx" />
+        <File name="document-card.tsx" />
+        <File name="document-editor-dialog.tsx" />
+        <File name="knowledge-base-manager.tsx" />
+      </Folder>
+      <Folder name="layout">
+        <File name="super-admin-sidebar.tsx" />
+      </Folder>
+      <Folder name="newsletter">
+        <File name="newsletter-table.tsx" />
+      </Folder>
+      <Folder name="organizations">
+        <File name="org-detail-sheet.tsx" />
+        <File name="organizations-table.tsx" />
+      </Folder>
+      <Folder name="security">
+        <File name="security-events-table.tsx" />
+        <File name="security-stats.tsx" />
+        <File name="time-range-filter.tsx" />
+      </Folder>
+      <Folder name="users">
+        <File name="users-table.tsx" />
+      </Folder>
+      <Folder name="waitlist">
+        <File name="waitlist-table.tsx" />
+      </Folder>
+    </Folder>
+    <Folder name="support">
+      <Folder name="dashboard">
+        <File name="chat-search.tsx" />
+        <File name="create-ticket-dialog.tsx" />
+        <File name="ticket-detail.tsx" />
+        <File name="ticket-list.tsx" />
+        <File name="ticket-reply-form.tsx" />
+      </Folder>
+      <Folder name="public">
+        <File name="chat-home.tsx" />
+        <File name="chat-input.tsx" />
+        <File name="chat-messages.tsx" />
+        <File name="chat-widget.tsx" />
+        <File name="lazy-chat-widget.tsx" />
+      </Folder>
+    </Folder>
+    <Folder name="ui">
+      <File name="accordion.tsx" />
+      <File name="alert-dialog.tsx" />
+      <File name="alert.tsx" />
+      <File name="animated-text.tsx" />
+      <File name="aspect-ratio.tsx" />
+      <File name="avatar.tsx" />
+      <File name="back-to-top.tsx" />
+      <File name="badge.tsx" />
+      <File name="breadcrumb.tsx" />
+      <File name="button-group.tsx" />
+      <File name="button.tsx" />
+      <File name="calendar.tsx" />
+      <File name="card.tsx" />
+      <File name="carousel.tsx" />
+      <File name="chart.tsx" />
+      <File name="checkbox.tsx" />
+      <File name="collapsible.tsx" />
+      <File name="command.tsx" />
+      <File name="context-menu.tsx" />
+      <File name="dialog.tsx" />
+      <File name="drawer.tsx" />
+      <File name="dropdown-menu.tsx" />
+      <File name="empty.tsx" />
+      <File name="field.tsx" />
+      <File name="floating-label-input.tsx" />
+      <File name="form.tsx" />
+      <File name="glow-card.tsx" />
+      <File name="hover-card.tsx" />
+      <File name="input-group.tsx" />
+      <File name="input-otp.tsx" />
+      <File name="input.tsx" />
+      <File name="item.tsx" />
+      <File name="kbd.tsx" />
+      <File name="label.tsx" />
+      <File name="menubar.tsx" />
+      <File name="navigation-menu.tsx" />
+      <File name="pagination.tsx" />
+      <File name="popover.tsx" />
+      <File name="progress.tsx" />
+      <File name="radio-group.tsx" />
+      <File name="resizable.tsx" />
+      <File name="scroll-area.tsx" />
+      <File name="select.tsx" />
+      <File name="separator.tsx" />
+      <File name="sheet.tsx" />
+      <File name="sidebar.tsx" />
+      <File name="skeleton.tsx" />
+      <File name="slider.tsx" />
+      <File name="sonner.tsx" />
+      <File name="spinner.tsx" />
+      <File name="switch.tsx" />
+      <File name="table.tsx" />
+      <File name="tabs.tsx" />
+      <File name="textarea.tsx" />
+      <File name="toggle-group.tsx" />
+      <File name="toggle.tsx" />
+      <File name="tooltip.tsx" />
+    </Folder>
+  </Folder>
+  <Folder name="content (Markdown/MDX content for documentation and site pages)">
+    <File name="account.mdx" />
+    <File name="affiliate.mdx" />
+    <File name="ai-chat.mdx" />
+    <File name="billing.mdx" />
+    <File name="dashboard.mdx" />
+    <File name="faq.mdx" />
+    <File name="getting-started.mdx" />
+    <File name="index.mdx" />
+    <File name="meta.json" />
+    <File name="organizations.mdx" />
+    <File name="projects.mdx" />
+    <File name="security-and-privacy.mdx" />
+    <File name="tickets.mdx" />
+  </Folder>
+  <Folder name="docs (Detailed project documentation files)">
+    <Folder name="ai">
+      <File name="AI_AGENT_READINESS.md" />
+      <File name="AI_AND_VOICE.md" />
+      <File name="GRAPHIFY.md" />
+    </Folder>
+    <Folder name="architecture">
+      <File name="ARCHITECTURE.md" />
+      <File name="AUTHENTICATION.md" />
+      <File name="BACKEND.md" />
+      <File name="DATABASE.md" />
+      <File name="EMAIL.md" />
+      <File name="FRONTEND.md" />
+      <File name="PAYMENTS.md" />
+      <File name="WEBHOOKS_SETUP.md" />
+    </Folder>
+    <Folder name="getting-started">
+      <File name="CUSTOMIZATION.md" />
+      <File name="ENVIRONMENT_VARIABLES.md" />
+      <File name="GETTING_STARTED.md" />
+      <File name="TROUBLESHOOTING_GUIDE.md" />
+    </Folder>
+    <Folder name="operations">
+      <File name="DEPLOYMENT.md" />
+      <File name="SUPPORT_SYSTEM.md" />
+      <File name="WORKFLOWS.md" />
+    </Folder>
+    <Folder name="security">
+      <File name="GRACEFUL_SHUTDOWN.md" />
+      <File name="LLM_SECURITY.md" />
+      <File name="OWASP_2025.md" />
+      <File name="SECURITY_AUDIT.md" />
+      <File name="SUPPLY_CHAIN_SECURITY.md" />
+      <File name="THREAT_MODEL.md" />
+    </Folder>
+    <File name="GOD_LEVEL_PROMPTS.md" />
+    <File name="PRICING.md" />
+  </Folder>
+  <Folder name="graphify-out (Graphify knowledge graph outputs and AST data)">
+    <Folder name="cache" />
+    <File name="graph.html" />
+    <File name="graph.json" />
+    <File name="GRAPH_REPORT.md" />
+  </Folder>
+  <Folder name="hooks (Custom React hooks for shared logic)">
+    <File name="use-chat.ts" />
+    <File name="use-mobile.ts" />
+  </Folder>
+  <Folder name="lib (Utility functions, database clients, and shared libraries)">
+    <Folder name="actions">
+      <File name="action-wrapper.ts" />
+      <File name="error-handler.ts" />
+    </Folder>
+    <Folder name="activity">
+      <File name="index.ts" />
+    </Folder>
+    <Folder name="affiliate">
+      <File name="internal.ts" />
+    </Folder>
+    <Folder name="ai">
+      <Folder name="providers">
+        <File name="anthropic.ts" />
+        <File name="deepseek.ts" />
+        <File name="gemini.ts" />
+        <File name="openai.ts" />
+      </Folder>
+      <File name="context.ts" />
+      <File name="conversations.ts" />
+      <File name="embeddings.ts" />
+      <File name="index.ts" />
+      <File name="legal.ts" />
+      <File name="types.ts" />
+    </Folder>
+    <Folder name="analytics">
+      <Folder name="providers">
+        <File name="datafast.ts" />
+        <File name="google.ts" />
+        <File name="mixpanel.ts" />
+        <File name="pirsch.ts" />
+        <File name="plausible.ts" />
+        <File name="posthog.ts" />
+        <File name="umami.ts" />
+        <File name="vemetric.ts" />
+        <File name="vercel.ts" />
+      </Folder>
+      <File name="api-usage.ts" />
+      <File name="consent.ts" />
+      <File name="index.ts" />
+      <File name="types.ts" />
+    </Folder>
+    <Folder name="api">
+      <File name="openapi.ts" />
+    </Folder>
+    <Folder name="api-keys">
+      <File name="index.ts" />
+    </Folder>
+    <Folder name="auth">
+      <File name="client.ts" />
+      <File name="csrf.ts" />
+      <File name="middleware.ts" />
+      <File name="org-auth.ts" />
+      <File name="server.ts" />
+    </Folder>
+    <Folder name="billing">
+      <File name="usage.ts" />
+    </Folder>
+    <Folder name="blog">
+      <File name="index.ts" />
+    </Folder>
+    <Folder name="config">
+      <File name="app.ts" />
+      <File name="cache.ts" />
+      <File name="environment.ts" />
+      <File name="pricing.ts" />
+      <File name="products.ts" />
+    </Folder>
+    <Folder name="constants">
+      <File name="api-routes.ts" />
+      <File name="breakpoints.ts" />
+      <File name="chart-colors.ts" />
+      <File name="mock-data.ts" />
+      <File name="onboarding.ts" />
+      <File name="storage.ts" />
+    </Folder>
+    <Folder name="db">
+      <Folder name="schema">
+        <File name="_drizzle.ts" />
+        <File name="_relations.ts" />
+        <File name="activity.ts" />
+        <File name="affiliates.ts" />
+        <File name="auth.ts" />
+        <File name="billing.ts" />
+        <File name="blog.ts" />
+        <File name="legal.ts" />
+        <File name="marketing.ts" />
+        <File name="notifications.ts" />
+        <File name="organizations.ts" />
+        <File name="projects.ts" />
+        <File name="security.ts" />
+        <File name="support.ts" />
+        <File name="users.ts" />
+        <File name="webhooks.ts" />
+      </Folder>
+      <File name="drizzle.ts" />
+      <File name="index.ts" />
+      <File name="schema.ts" />
+    </Folder>
+    <Folder name="docs">
+      <File name="source.ts" />
+    </Folder>
+    <Folder name="downloads">
+      <File name="index.ts" />
+    </Folder>
+    <Folder name="email">
+      <Folder name="providers">
+        <File name="brevo.ts" />
+        <File name="postmark.ts" />
+        <File name="resend.ts" />
+        <File name="sendgrid.ts" />
+      </Folder>
+      <Folder name="templates">
+        <Folder name="components">
+          <File name="base-layout.tsx" />
+        </Folder>
+        <File name="contact-notification.tsx" />
+        <File name="credits-low.tsx" />
+        <File name="onboarding-day3.tsx" />
+        <File name="org-member-joined.tsx" />
+        <File name="password-reset.tsx" />
+        <File name="payment-failed.tsx" />
+        <File name="payment-receipt.tsx" />
+        <File name="purchase-confirmation.tsx" />
+        <File name="subscription-confirmed.tsx" />
+        <File name="trial-expiring.tsx" />
+        <File name="waitlist-approved.tsx" />
+        <File name="weekly-digest.tsx" />
+        <File name="welcome.tsx" />
+      </Folder>
+      <File name="content.ts" />
+      <File name="index.ts" />
+      <File name="types.ts" />
+    </Folder>
+    <Folder name="i18n">
+      <File name="inject-global-values.ts" />
+      <File name="request.ts" />
+      <File name="routing.ts" />
+    </Folder>
+    <Folder name="invoices">
+      <File name="index.ts" />
+      <File name="pdf.tsx" />
+      <File name="service.ts" />
+      <File name="types.ts" />
+    </Folder>
+    <Folder name="jobs">
+      <Folder name="handlers">
+        <File name="cleanup-sessions.ts" />
+        <File name="cleanup-webauthn.ts" />
+        <File name="email-digest.ts" />
+        <File name="reset-usage.ts" />
+        <File name="subscription-reminder.ts" />
+        <File name="trial-expiring.ts" />
+      </Folder>
+      <File name="config.ts" />
+      <File name="index.ts" />
+      <File name="types.ts" />
+    </Folder>
+    <Folder name="legal-generator">
+      <File name="index.ts" />
+    </Folder>
+    <Folder name="payments">
+      <Folder name="providers">
+        <File name="creem.ts" />
+        <File name="dodo.ts" />
+        <File name="lemon-squeezy.ts" />
+        <File name="polar.ts" />
+        <File name="stripe.ts" />
+      </Folder>
+      <File name="db-sync.ts" />
+      <File name="index.ts" />
+      <File name="readiness.ts" />
+      <File name="types.ts" />
+      <File name="utils.ts" />
+      <File name="webhook-handler.ts" />
+    </Folder>
+    <Folder name="qstash">
+      <Folder name="handlers">
+        <File name="cleanup-sessions.ts" />
+        <File name="cleanup-webauthn.ts" />
+        <File name="email-digest.ts" />
+        <File name="reset-usage.ts" />
+        <File name="subscription-reminder.ts" />
+        <File name="trial-expiring.ts" />
+      </Folder>
+      <File name="index.ts" />
+      <File name="receiver.ts" />
+    </Folder>
+    <Folder name="ratelimit">
+      <File name="index.ts" />
+      <File name="with-rate-limit.ts" />
+    </Folder>
+    <Folder name="realtime">
+      <File name="broadcast.ts" />
+    </Folder>
+    <Folder name="rpc">
+      <Folder name="routers">
+        <File name="billing.ts" />
+        <File name="developer.ts" />
+        <File name="health.ts" />
+        <File name="super-admin.ts" />
+        <File name="support.ts" />
+        <File name="user.ts" />
+      </Folder>
+      <File name="client.ts" />
+      <File name="router.ts" />
+      <File name="server.ts" />
+    </Folder>
+    <Folder name="security">
+      <File name="alerts.ts" />
+      <File name="crypto.ts" />
+      <File name="redirects.ts" />
+      <File name="ssrf.ts" />
+      <File name="xss.ts" />
+    </Folder>
+    <Folder name="seo">
+      <File name="index.ts" />
+    </Folder>
+    <Folder name="services">
+      <File name="account-deletion.ts" />
+    </Folder>
+    <Folder name="storage">
+      <File name="upload.ts" />
+    </Folder>
+    <Folder name="supabase">
+      <File name="admin.ts" />
+      <File name="client.ts" />
+      <File name="server.ts" />
+    </Folder>
+    <Folder name="super-admin">
+      <File name="impersonation-cookie.ts" />
+      <File name="impersonation.ts" />
+      <File name="index.ts" />
+    </Folder>
+    <Folder name="system">
+      <File name="health.ts" />
+      <File name="logger.ts" />
+      <File name="sentry.ts" />
+    </Folder>
+    <Folder name="trigger">
+      <Folder name="handlers">
+        <File name="cleanup-sessions.ts" />
+        <File name="cleanup-webauthn.ts" />
+        <File name="email-digest.ts" />
+        <File name="reset-usage.ts" />
+        <File name="subscription-reminder.ts" />
+        <File name="trial-expiring.ts" />
+      </Folder>
+      <File name="index.ts" />
+    </Folder>
+    <Folder name="types">
+      <File name="action-result.ts" />
+    </Folder>
+    <Folder name="validations">
+      <File name="index.ts" />
+      <File name="query.ts" />
+      <File name="user.ts" />
+    </Folder>
+    <Folder name="voice">
+      <Folder name="providers">
+        <File name="elevenlabs.ts" />
+        <File name="murf.ts" />
+      </Folder>
+      <File name="index.ts" />
+      <File name="types.ts" />
+    </Folder>
+    <Folder name="webhooks">
+      <File name="logs.ts" />
+    </Folder>
+    <File name="config.ts" />
+    <File name="utils.ts" />
+  </Folder>
+  <Folder name="locales (Internationalization/i18n translation strings and configs)">
+    <Folder name="emails">
+      <File name="en.ts" />
+      <File name="es.ts" />
+      <File name="fr.ts" />
+    </Folder>
+    <Folder name="frontend">
+      <Folder name="auth">
+        <Folder name="header">
+          <File name="en.ts" />
+          <File name="es.ts" />
+          <File name="fr.ts" />
+        </Folder>
+        <File name="en.ts" />
+        <File name="es.ts" />
+        <File name="fr.ts" />
+      </Folder>
+      <Folder name="billing">
+        <File name="en.ts" />
+        <File name="es.ts" />
+        <File name="fr.ts" />
+      </Folder>
+      <Folder name="common">
+        <File name="en.ts" />
+        <File name="es.ts" />
+        <File name="fr.ts" />
+      </Folder>
+      <Folder name="dashboard">
+        <File name="en.ts" />
+        <File name="es.ts" />
+        <File name="fr.ts" />
+      </Folder>
+      <Folder name="form">
+        <File name="en.ts" />
+        <File name="es.ts" />
+        <File name="fr.ts" />
+      </Folder>
+      <Folder name="legal">
+        <File name="en.ts" />
+        <File name="es.ts" />
+        <File name="fr.ts" />
+      </Folder>
+      <Folder name="marketing">
+        <File name="en.ts" />
+        <File name="es.ts" />
+        <File name="fr.ts" />
+      </Folder>
+      <Folder name="navigation">
+        <File name="en.ts" />
+        <File name="es.ts" />
+        <File name="fr.ts" />
+      </Folder>
+      <Folder name="onboarding">
+        <File name="en.ts" />
+        <File name="es.ts" />
+        <File name="fr.ts" />
+      </Folder>
+      <Folder name="pages">
+        <File name="en.ts" />
+        <File name="es.ts" />
+        <File name="fr.ts" />
+      </Folder>
+      <Folder name="projects">
+        <File name="en.ts" />
+        <File name="es.ts" />
+        <File name="fr.ts" />
+      </Folder>
+      <Folder name="super-admin">
+        <File name="en.ts" />
+        <File name="es.ts" />
+        <File name="fr.ts" />
+      </Folder>
+      <Folder name="support">
+        <File name="en.ts" />
+        <File name="es.ts" />
+        <File name="fr.ts" />
+      </Folder>
+      <File name="en.ts" />
+      <File name="es.ts" />
+      <File name="fr.ts" />
+    </Folder>
+  </Folder>
+  <Folder name="packages (Internal monorepo packages or shared modules)">
+    <Folder name="setup-wizard">
+      <Folder name="src">
+        <Folder name="__tests__">
+          <File name="env-parser.test.ts" />
+          <File name="errors.test.ts" />
+          <File name="exec.test.ts" />
+          <File name="generator.test.ts" />
+          <File name="installer.test.ts" />
+          <File name="launcher.test.ts" />
+          <File name="package-manager.test.ts" />
+          <File name="preflight.test.ts" />
+          <File name="secrets.test.ts" />
+          <File name="state-machine.test.ts" />
+          <File name="state.test.ts" />
+          <File name="validator.test.ts" />
+        </Folder>
+        <File name="env-parser.ts" />
+        <File name="errors.ts" />
+        <File name="exec.ts" />
+        <File name="generator.ts" />
+        <File name="index.ts" />
+        <File name="installer.ts" />
+        <File name="messages.ts" />
+        <File name="package-manager.ts" />
+        <File name="preflight.ts" />
+        <File name="prompts.ts" />
+        <File name="secrets.ts" />
+        <File name="state-machine.ts" />
+        <File name="state.ts" />
+        <File name="types.ts" />
+        <File name="validator.ts" />
+      </Folder>
+      <File name="launcher.mjs" />
+      <File name="package-lock.json" />
+      <File name="package.json" />
+      <File name="README.md" />
+      <File name="tsconfig.json" />
+      <File name="vitest.config.ts" />
+    </Folder>
+  </Folder>
+  <Folder name="public (Static assets like images, fonts, and icons)">
+    <Folder name="clients">
+      <Folder name="avatars">
+        <File name="1.webp" />
+        <File name="2.webp" />
+        <File name="3.webp" />
+        <File name="4.webp" />
+        <File name="5.webp" />
+        <File name="6.webp" />
+      </Folder>
+      <Folder name="logos">
+        <File name="logo-1.png" />
+        <File name="logo-2.png" />
+        <File name="logo-3.png" />
+        <File name="logo-4.png" />
+        <File name="logo-5.png" />
+        <File name="logo-6.png" />
+      </Folder>
+    </Folder>
+    <File name="bot-avatar.png" />
+    <File name="dashboard-mockup-light.png" />
+    <File name="dashboard-mockup.png" />
+    <File name="file.svg" />
+    <File name="globe.svg" />
+    <File name="grid.svg" />
+    <File name="logo-light.png" />
+    <File name="logo.png" />
+    <File name="next.svg" />
+    <File name="sidebar-icon-light.png" />
+    <File name="sidebar-icon.png" />
+    <File name="vercel.svg" />
+    <File name="window.svg" />
+  </Folder>
+  <Folder name="scripts (Automation, build, and utility scripts)">
+    <Folder name="reports" />
+    <File name="find-missing-locale-keys.ts" />
+    <File name="find-missing-translations.ts" />
+    <File name="security-config-check.ts" />
+  </Folder>
+  <Folder name="supabase (Supabase migrations, configurations, and edge functions)">
+    <File name="schema.sql" />
+  </Folder>
+  <Folder name="tests (End-to-end and integration tests)">
+    <Folder name="e2e">
+      <File name="account-deletion.spec.ts" />
+      <File name="admin.spec.ts" />
+      <File name="auth.setup.ts" />
+      <File name="auth.spec.ts" />
+      <File name="billing.spec.ts" />
+      <File name="checkout.spec.ts" />
+      <File name="example.spec.ts" />
+      <File name="fixtures.ts" />
+      <File name="mfa.spec.ts" />
+      <File name="org-invite.spec.ts" />
+      <File name="passkeys.spec.ts" />
+    </Folder>
+    <Folder name="unit">
+      <Folder name="actions">
+        <File name="affiliate-registration.test.ts" />
+        <File name="auth.test.ts" />
+        <File name="billing.test.ts" />
+        <File name="delete-project.test.ts" />
+        <File name="mfa.test.ts" />
+        <File name="passkeys.test.ts" />
+        <File name="super-admin-affiliates.test.ts" />
+      </Folder>
+      <Folder name="ai">
+        <File name="conversations.test.ts" />
+      </Folder>
+      <Folder name="api">
+        <Folder name="billing">
+          <Folder name="portal">
+            <File name="route.test.ts" />
+          </Folder>
+        </Folder>
+        <Folder name="dashboard">
+          <File name="stats.test.ts" />
+        </Folder>
+        <Folder name="super-admin">
+          <File name="knowledge-base.test.ts" />
+        </Folder>
+        <Folder name="user">
+          <Folder name="activity">
+            <File name="route.test.ts" />
+          </Folder>
+          <File name="avatar.test.ts" />
+        </Folder>
+        <File name="affiliate-track-route.test.ts" />
+        <File name="openapi-spec.test.ts" />
+        <File name="routes.test.ts" />
+        <File name="upload.test.ts" />
+        <File name="user-profile.test.ts" />
+      </Folder>
+      <Folder name="app">
+        <Folder name="actions">
+          <Folder name="super-admin">
+            <File name="users.test.ts" />
+          </Folder>
+        </Folder>
+      </Folder>
+      <Folder name="auth">
+        <File name="csrf-validation.test.ts" />
+        <File name="csrf.test.ts" />
+        <File name="middleware-csrf-expiry.test.ts" />
+        <File name="middleware.test.ts" />
+      </Folder>
+      <Folder name="i18n">
+        <File name="inject-global-values.test.ts" />
+      </Folder>
+      <Folder name="payments">
+        <File name="creem-webhook.test.ts" />
+        <File name="db-sync-purchase.test.ts" />
+        <File name="dodo-webhook.test.ts" />
+        <File name="get-payment-provider-type.test.ts" />
+        <File name="lemon-squeezy-webhook.test.ts" />
+        <File name="one-time-checkout.test.ts" />
+        <File name="payment-utils.test.ts" />
+        <File name="polar-webhook.test.ts" />
+        <File name="product-name-mapping.test.ts" />
+        <File name="provider-factory.test.ts" />
+        <File name="stripe-webhook.test.ts" />
+      </Folder>
+      <Folder name="performance">
+        <File name="pricing-section.test.ts" />
+        <File name="query-projections.test.ts" />
+      </Folder>
+      <Folder name="security">
+        <File name="audit-regressions.test.ts" />
+        <File name="crypto.test.ts" />
+        <File name="redirects.test.ts" />
+        <File name="security-headers.test.ts" />
+        <File name="ssrf.test.ts" />
+        <File name="url-validator.test.ts" />
+        <File name="xss.test.ts" />
+      </Folder>
+      <Folder name="services">
+        <File name="account-deletion.test.ts" />
+        <File name="action-error-handler.test.ts" />
+        <File name="affiliate-internal.test.ts" />
+        <File name="affiliate-ui-contract.test.ts" />
+        <File name="ai-embedding-fallback.test.ts" />
+        <File name="ai-embeddings.test.ts" />
+        <File name="ai-provider-factory.test.ts" />
+        <File name="ai.test.ts" />
+        <File name="analytics.test.ts" />
+        <File name="api-keys.test.ts" />
+        <File name="billing-usage.test.ts" />
+        <File name="blog.test.ts" />
+        <File name="downloads.test.ts" />
+        <File name="email-content.test.ts" />
+        <File name="email-providers.test.ts" />
+        <File name="email.test.ts" />
+        <File name="legal-generator.test.ts" />
+        <File name="organization.test.ts" />
+        <File name="payment-provider-health.test.ts" />
+        <File name="qstash-signature.test.ts" />
+        <File name="qstash.test.ts" />
+        <File name="rate-limit-check.test.ts" />
+        <File name="ratelimit.test.ts" />
+        <File name="seat-limits.test.ts" />
+        <File name="uptime-formatted.test.ts" />
+      </Folder>
+      <Folder name="super-admin">
+        <File name="impersonation.test.ts" />
+      </Folder>
+      <Folder name="utils">
+        <File name="admin-schemas.test.ts" />
+        <File name="client-ip.test.ts" />
+        <File name="concurrency.test.ts" />
+        <File name="config-env.test.ts" />
+        <File name="config-pricing.test.ts" />
+        <File name="format-compact-currency.test.ts" />
+        <File name="format-context-ai.test.ts" />
+        <File name="format-currency.test.ts" />
+        <File name="onboarding-constants.test.ts" />
+        <File name="pricing-config.test.ts" />
+        <File name="query-params.test.ts" />
+        <File name="seo-metadata.test.ts" />
+        <File name="utils.test.ts" />
+        <File name="validation-schemas.test.ts" />
+        <File name="validations.test.ts" />
+      </Folder>
+      <Folder name="validations">
+        <File name="project-schemas.test.ts" />
+      </Folder>
+    </Folder>
+  </Folder>
+  <Folder name="tools (Development and operational tools)">
+    <File name="type-check.mjs" />
+  </Folder>
+  <File name=".env.example (Environment variables template)" />
+  <File name=".env.local (Local environment variables)" />
+  <File name=".gitignore (Specifies intentionally untracked files to ignore)" />
+  <File name=".graphifyignore (Exclusions for Graphify knowledge graph)" />
+  <File name=".npmrc (NPM package manager configuration)" />
+  <File name="AGENTS.md (Documentation for AI agents and their capabilities)" />
+  <File name="CHANGELOG.md (Documenting new features & bug fixes for each version of Vibe44)" />
+  <File name="CLAUDE.md (Instructions and guidelines for Claude AI interactions)" />
+  <File name="components.json (Configuration for shadcn/ui components)" />
+  <File name="drizzle.config.ts (Drizzle ORM configuration for database schemas)" />
+  <File name="eslint.config.mjs (ESLint configuration for code linting rules)" />
+  <File name="instrumentation-client.ts (Client-side observability and telemetry setup)" />
+  <File name="instrumentation.ts (Next.js server-side instrumentation hook)" />
+  <File name="LICENSE.md (Project open-source or proprietary license terms)" />
+  <File name="mdx-components.tsx (Custom React components mapping for MDX files)" />
+  <File name="next.config.ts (Next.js framework configuration options)" />
+  <File name="package.json (Project metadata, scripts, and dependency definitions)" />
+  <File name="playwright.config.ts (Playwright end-to-end testing configuration)" />
+  <File name="postcss.config.mjs (PostCSS configuration, mainly for Tailwind CSS)" />
+  <File name="proxy.ts (Custom API or proxy server logic setup)" />
+  <File name="README.md (Main project overview, setup instructions, and details)" />
+  <File name="sbom.json (Software Bill of Materials listing dependencies and licenses)" />
+  <File name="sentry.edge.config.ts (Sentry error tracking configuration for edge runtime)" />
+  <File name="sentry.server.config.ts (Sentry error tracking configuration for server runtime)" />
+  <File name="source.config.ts (Fumadocs source configuration for content fetching)" />
+  <File name="trigger.config.ts (Trigger.dev configuration for background jobs)" />
+  <File name="tsconfig.json (TypeScript compiler configuration)" />
+  <File name="vitest.config.ts (Vitest configuration for unit testing)" />
+</Files>
+
+---
+
+---
+
+_Copyright © {YYYY} Vibe44. Built with ❤️ by [Scale with Alap](https://scalewithalap.com)._
