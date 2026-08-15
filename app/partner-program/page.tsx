@@ -233,15 +233,15 @@ export default function AffiliatePage() {
             <MagneticButton>
               <button
                 onClick={() => setIsModalOpen(true)}
-                className="group text-lg relative bg-linear-to-r from-accent to-[#a855f7] dark:to-[#00e0ff]/80 text-background px-5 py-2.5 md:px-7 md:py-3.5 font-heading font-semibold rounded-full overflow-hidden transition-all duration-300 hover:-translate-y-0.5 hover:scale-105 hover:shadow-[0_0_30px_rgba(143,0,255,0.45)] dark:hover:shadow-[0_0_30px_rgba(0,224,255,0.45)] block cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-background w-full sm:w-auto text-center"
+                className="group text-lg relative bg-linear-to-r from-accent to-[#a855f7] dark:to-[#00e0ff]/80 text-background px-5 py-2.5 md:px-7 md:py-3.5 font-heading font-semibold rounded-xl leading-none overflow-hidden transition-all duration-300 hover:-translate-y-0.5 hover:scale-105 hover:shadow-[0_0_30px_rgba(143,0,255,0.45)] dark:hover:shadow-[0_0_30px_rgba(0,224,255,0.45)] block cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-background w-full sm:w-auto text-center"
               >
                 {/* Animated Sheen Overlay */}
                 <div className="absolute inset-0 bg-linear-to-r from-transparent via-white/20 to-transparent translate-x-[-150%] group-hover:translate-x-[150%] transition-transform duration-1000 ease-in-out" />
-                <span className="relative z-10 flex items-center justify-center gap-2 cursor-pointer">
-                  <span className="block md:hidden relative z-10">
+                <span className="relative z-10 flex items-center justify-center gap-2 cursor-pointer leading-none">
+                  <span className="block md:hidden relative z-10 leading-none">
                     Apply Now — It's Free🔥
                   </span>
-                  <span className="hidden md:block cursor-pointer relative z-10">
+                  <span className="hidden md:block cursor-pointer relative z-10 leading-none">
                     Apply Now — It's Free 🔥
                   </span>
                 </span>
@@ -250,11 +250,11 @@ export default function AffiliatePage() {
             <MagneticButton>
               <a
                 href="#calculator"
-                className="group relative text-sm md:text-base px-5 py-2.5 md:px-7 md:py-3.5 font-heading font-semibold rounded-full cursor-pointer overflow-hidden flex items-center justify-center gap-2 transition-all duration-300 hover:-translate-y-0.5 hover:scale-105 hover:shadow-xl hover:shadow-foreground/10 active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-background border border-foreground/15 dark:border-white/15 bg-slate-100/80 dark:bg-zinc-950/45 hover:bg-slate-100/95 dark:hover:bg-zinc-950/80 hover:border-accent/40 dark:hover:border-accent/40 backdrop-blur-xl text-foreground w-full sm:w-auto"
+                className="group relative text-sm md:text-base px-5 py-2.5 md:px-7 md:py-3.5 font-heading font-semibold rounded-xl leading-none cursor-pointer overflow-hidden flex items-center justify-center gap-2 transition-all duration-300 hover:-translate-y-0.5 hover:scale-105 hover:shadow-xl hover:shadow-foreground/10 active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-background border border-foreground/15 dark:border-white/15 bg-slate-100/80 dark:bg-zinc-950/45 hover:bg-slate-100/95 dark:hover:bg-zinc-950/80 hover:border-accent/40 dark:hover:border-accent/40 backdrop-blur-xl text-foreground w-full sm:w-auto"
               >
                 {/* Shine effect */}
                 <div className="absolute inset-0 bg-linear-to-r from-transparent via-foreground/5 to-transparent translate-x-[-150%] group-hover:translate-x-[150%] transition-transform duration-1500 ease-in-out" />
-                <span className="relative flex items-center gap-2 cursor-pointer group-hover:text-accent transition-all duration-100">
+                <span className="relative flex items-center gap-2 cursor-pointer group-hover:text-accent transition-all duration-100 leading-none">
                   <DollarSign className="w-4.5 h-4.5" />
                   See What You Could Earn
                 </span>
@@ -1344,8 +1344,8 @@ export default function AffiliatePage() {
             spotlightColor="290 100% 60%"
           >
             {/* Decorative background elements */}
-            <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-accent/10 rounded-full blur-[100px] -translate-y-1/2 translate-x-1/2 pointer-events-none" />
-            <div className="absolute bottom-0 left-0 w-[500px] h-[500px] bg-accent/10 rounded-full blur-[100px] translate-y-1/2 -translate-x-1/2 pointer-events-none" />
+            <div className="absolute top-0 right-0 w-125 h-125 bg-accent/10 rounded-full blur-[100px] -translate-y-1/2 translate-x-1/2 pointer-events-none" />
+            <div className="absolute bottom-0 left-0 w-125 h-125 bg-accent/10 rounded-full blur-[100px] translate-y-1/2 -translate-x-1/2 pointer-events-none" />
 
             <div className="relative z-10">
               {/* Two-column layout: Copy left, Action right */}
@@ -1394,11 +1394,11 @@ export default function AffiliatePage() {
                 </div>
 
                 {/* Right: CTA Action Area */}
-                <div className="flex flex-col items-center gap-2 md:gap-4 md:min-w-[250px] mt-0 md:mt-10">
+                <div className="flex flex-col items-center gap-2 md:gap-4 md:min-w-62.5 mt-0 md:mt-10">
                   <MagneticButton>
                     <button
                       onClick={() => setIsModalOpen(true)}
-                      className="group w-full md:w-auto px-6 py-3 md:px-8 md:py-4 bg-accent text-background font-heading font-semibold text-md md:text-lg rounded-full hover:bg-accent/90 active:scale-[0.98] transition-all flex items-center justify-center gap-2 shadow-md md:shadow-xl shadow-accent/20 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent cursor-pointer"
+                      className="group w-full md:w-auto px-6 py-3 md:px-8 md:py-4 bg-accent text-background font-heading font-semibold text-md md:text-lg rounded-xl leading-none hover:bg-accent/90 active:scale-[0.98] transition-all flex items-center justify-center gap-2 shadow-md md:shadow-xl shadow-accent/20 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent cursor-pointer"
                     >
                       Start Earning 44% Today
                       <ExternalLink className="w-5 h-5 group-hover:translate-x-1 transition-transform" />

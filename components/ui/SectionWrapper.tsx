@@ -64,7 +64,7 @@ export function SectionWrapper({
     <div
       ref={ref}
       id={id}
-      className={`py-4 md:py-8 section-contain section-animate relative ${className}`}
+      className={`py-4 md:py-8 section-contain section-animate section-deferred relative ${className}`}
     >
       {children}
     </div>

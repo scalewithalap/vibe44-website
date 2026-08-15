@@ -487,7 +487,7 @@ export const LogoMarquee = memo(function LogoMarquee() {
                     <div className="relative w-4 h-4 md:w-6 md:h-6 flex items-center justify-center">
                       {logo.icon}
                     </div>
-                    <span className="text-sm sm:text-lg md:text-xl font-heading font-bold text-muted group-hover/logo:text-accent transition-all duration-500 whitespace-nowrap">
+                    <span className="text-sm sm:text-lg md:text-xl font-heading font-bold text-muted group-hover/logo:text-accent transition-colors duration-300 whitespace-nowrap">
                       {logo.name}
                     </span>
                   </div>

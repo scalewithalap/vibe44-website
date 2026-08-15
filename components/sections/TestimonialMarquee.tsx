@@ -117,7 +117,7 @@ function TestimonialCard({
   index: number;
 }) {
   return (
-    <div className="testimonial-card shrink-0 w-[240px] sm:w-[280px] md:w-[360px] p-3 sm:p-4 md:p-5 rounded-2xl bg-accent/5 border border-border/80 hover:border-accent/30 transition-all duration-300 group/card hover:bg-foreground/4">
+    <div className="testimonial-card shrink-0 w-60 sm:w-70 md:w-90 p-3 sm:p-4 md:p-5 rounded-2xl bg-accent/5 border border-border/80 hover:border-accent/30 transition-[border-color,background-color] duration-300 group/card hover:bg-foreground/4">
       {/* Stars */}
       <div className="flex gap-0.5 mb-2 md:mb-3">
         {Array.from({ length: testimonial.rating }).map((_, i) => (

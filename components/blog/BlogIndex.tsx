@@ -148,7 +148,7 @@ export function BlogIndex({ posts }: BlogIndexProps) {
               <button
                 key={category}
                 onClick={() => setSelectedCategory(category)}
-                className={`relative px-2 py-0.5 md:px-4 md:py-1.5 text-xs md:text-sm border border-muted/30 hover:border-accent font-heading font-bold uppercase tracking-wider rounded-full transition-all duration-300 active:scale-95 cursor-pointer shrink-0 ${
+                className={`relative px-2 py-1 md:px-4 md:py-2 text-xs md:text-sm border border-muted/30 hover:border-accent font-heading font-bold uppercase tracking-wider rounded-xl leading-none transition-all duration-300 active:scale-95 cursor-pointer shrink-0 ${
                   isActive
                     ? "text-background dark:text-background"
                     : "text-muted/90 hover:text-accent"
@@ -157,11 +157,11 @@ export function BlogIndex({ posts }: BlogIndexProps) {
                 {isActive && (
                   <motion.div
                     layoutId="activeCategory"
-                    className="absolute inset-0 bg-accent rounded-full -z-10 shadow-md shadow-accent/20"
-                    transition={{ type: "spring", stiffness: 380, damping: 28 }}
+                    className="absolute inset-0 bg-accent rounded-xl -z-10 shadow-md shadow-accent/20"
+                    transition={{ type: "spring", stiffness: 380, damping: 30 }}
                   />
                 )}
-                <span className="relative z-10 cursor-pointer">{category}</span>
+                <span className="relative z-10">{category}</span>
               </button>
             );
           })}
@@ -198,7 +198,7 @@ export function BlogIndex({ posts }: BlogIndexProps) {
               {/* Cover Image Container */}
               <Link
                 href={featuredPost.url}
-                className="lg:col-span-7 relative aspect-16/10 lg:aspect-auto lg:h-[400px] rounded-2xl overflow-hidden bg-muted cursor-pointer block group/img border border-muted/30"
+                className="lg:col-span-7 relative aspect-16/10 lg:aspect-auto lg:h-100 rounded-2xl overflow-hidden bg-muted cursor-pointer block group/img border border-muted/30"
               >
                 {featuredPost.coverImage ? (
                   <Image
@@ -421,9 +421,9 @@ export function BlogIndex({ posts }: BlogIndexProps) {
             <div className="flex justify-center pt-4">
               <button
                 onClick={() => setVisibleCount((prev) => prev + 6)}
-                className="group relative px-8 py-3.5 text-sm font-heading font-bold uppercase tracking-widest text-muted/90 hover:text-accent border border-muted/30 hover:border-accent rounded-full transition-all duration-300 active:scale-95 cursor-pointer backdrop-blur-xs overflow-hidden shadow-sm"
+                className="group relative px-8 py-3.5 text-sm font-heading font-bold uppercase tracking-widest text-muted/90 hover:text-accent border border-muted/30 hover:border-accent rounded-xl leading-none transition-all duration-300 active:scale-95 cursor-pointer backdrop-blur-xs overflow-hidden shadow-sm"
               >
-                <span className="relative z-10 flex items-center gap-2 cursor-pointer">
+                <span className="relative z-10 flex items-center gap-2 cursor-pointer leading-none">
                   Load More Articles
                   <ArrowDownIcon className="w-4 h-4 transition-transform group-hover:translate-x-1 duration-300" />
                 </span>

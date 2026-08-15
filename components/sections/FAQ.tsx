@@ -87,10 +87,10 @@ export function FAQ() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
       />
       <div className="text-center mb-6 md:mb-8 mx-auto">
-        <h3 className="text-xs md:text-sm font-heading text-muted mb-2 tracking-widest uppercase flex items-center justify-center gap-2">
+        <p className="text-xs md:text-sm font-heading text-muted mb-2 tracking-widest uppercase flex items-center justify-center gap-2">
           <span className="w-2 h-2 md:w-2.5 md:h-2.5 rounded-full bg-orange-600 dark:bg-orange-400 animate-pulse shadow-[0_0_8px_rgba(249,115,22,0.5)]" />
           FAQ
-        </h3>
+        </p>
         <h2 className="text-3xl md:text-5xl font-heading mb-2 leading-[1.05] font-semibold px-2">
           <ShinyText text="No Secrets Kept." className="text-foreground" />{" "}
           <span className="text-gradient">Just Crystal Clear Answers.</span>

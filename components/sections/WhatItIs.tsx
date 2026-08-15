@@ -17,10 +17,10 @@ export function WhatItIs() {
   return (
     <section className="relative py-8 md:py-12 px-2 md:px-28 max-w-8xl mx-auto overflow-hidden">
       <div className="text-center mb-6 md:mb-8 mx-auto">
-        <h3 className="text-xs md:text-sm font-heading text-muted mb-2 md:mb-3 tracking-widest uppercase flex items-center justify-center gap-2">
+        <p className="text-xs md:text-sm font-heading text-muted mb-2 md:mb-3 tracking-widest uppercase flex items-center justify-center gap-2">
           <span className="w-2 h-2 md:w-2.5 md:h-2.5 rounded-full bg-orange-600 dark:bg-orange-400 animate-pulse shadow-[0_0_8px_rgba(249,115,22,0.5)]" />
           THE FOUNDATION
-        </h3>
+        </p>
         <h2 className="text-2xl sm:text-3xl md:text-5xl font-heading mb-2 leading-[1.05] font-semibold px-4">
           <ShinyText
             text="Enterprise-Grade Stack."
@@ -56,9 +56,9 @@ export function WhatItIs() {
                 <div className="w-12 h-12 rounded-xl bg-blue-500/10 border border-blue-500/20 flex items-center justify-center mb-4 shadow-sm">
                   <Layout className="w-6 h-6 text-blue-500" />
                 </div>
-                <h4 className="text-2xl font-medium text-foreground mb-3 font-heading">
+                <h3 className="text-2xl font-medium text-foreground mb-3 font-heading">
                   Next.js 16+ App Router
-                </h4>
+                </h3>
                 <p className="text-muted leading-relaxed max-w-full font-body">
                   Built on Next.js 16 (App Router) and strict TypeScript 6, the
                   app uses React Server Components to minimize client JavaScript
@@ -230,9 +230,9 @@ export function WhatItIs() {
               <div className="w-12 h-12 rounded-xl bg-green-500/10 border border-green-500/20 flex items-center justify-center mb-4 relative z-10 shadow-sm">
                 <Database className="w-6 h-6 text-green-500" />
               </div>
-              <h4 className="text-xl font-medium text-foreground mb-3 relative z-10 font-heading">
+              <h3 className="text-xl font-medium text-foreground mb-3 relative z-10 font-heading">
                 Supabase, Postgres, & Drizzle ORM
-              </h4>
+              </h3>
               <p className="text-muted leading-relaxed relative z-10 font-body">
                 Fully typed PostgreSQL 15 database, Supabase Auth, and real-time
                 subscriptions out of the box. It includes Row-Level Security
@@ -262,9 +262,9 @@ export function WhatItIs() {
               <div className="w-12 h-12 rounded-xl bg-purple-500/10 border border-purple-500/20 flex items-center justify-center mb-4 relative z-10 shadow-sm">
                 <CreditCard className="w-6 h-6 text-purple-500" />
               </div>
-              <h4 className="text-lg font-medium text-foreground mb-3 relative z-10 font-heading">
+              <h3 className="text-lg font-medium text-foreground mb-3 relative z-10 font-heading">
                 Universal Payments
-              </h4>
+              </h3>
               <p className="text-sm text-muted leading-relaxed relative z-10 font-body">
                 Swappable with a single environment variable across 5 providers:
                 Stripe, Lemon Squeezy, Polar, Dodo Payments, and Creem.
@@ -292,9 +292,9 @@ export function WhatItIs() {
               <div className="w-12 h-12 rounded-xl bg-red-500/10 border border-red-500/20 flex items-center justify-center mb-4 relative z-10 shadow-sm">
                 <Mail className="w-6 h-6 text-red-500" />
               </div>
-              <h4 className="text-lg font-medium text-foreground mb-3 relative z-10 font-heading">
+              <h3 className="text-lg font-medium text-foreground mb-3 relative z-10 font-heading">
                 Universal Emails
-              </h4>
+              </h3>
               <p className="text-sm text-muted leading-relaxed relative z-10 font-body">
                 13 fully designed, i18n-ready React Email templates that work
                 seamlessly across 4 swappable providers including Resend.
@@ -322,9 +322,9 @@ export function WhatItIs() {
               <div className="w-12 h-12 rounded-xl bg-yellow-500/10 border border-yellow-500/20 flex items-center justify-center mb-4 relative z-10 shadow-sm">
                 <ShieldCheck className="w-6 h-6 text-yellow-500" />
               </div>
-              <h4 className="text-lg font-medium text-foreground mb-3 relative z-10 font-heading">
+              <h3 className="text-lg font-medium text-foreground mb-3 relative z-10 font-heading">
                 Secure Admin Panel
-              </h4>
+              </h3>
               <p className="text-sm text-muted leading-relaxed relative z-10 font-body">
                 17-module super-admin panel and multi-tenancy RBAC. Fully OWASP
                 2025 compliant with edge rate limiting and circuit breakers.
@@ -352,9 +352,9 @@ export function WhatItIs() {
               <div className="w-12 h-12 rounded-xl bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center mb-4 relative z-10 shadow-sm">
                 <Clock className="w-6 h-6 text-emerald-500" />
               </div>
-              <h4 className="text-lg font-medium text-foreground mb-3 relative z-10 font-heading">
+              <h3 className="text-lg font-medium text-foreground mb-3 relative z-10 font-heading">
                 Universal Background Jobs
-              </h4>
+              </h3>
               <p className="text-sm text-muted leading-relaxed relative z-10 font-body">
                 Decoupled transport logic into swappable Upstash QStash and
                 Trigger.dev adapters with unified dependency health checks.
@@ -383,9 +383,9 @@ export function WhatItIs() {
               <div className="w-12 h-12 rounded-xl bg-cyan-500/10 border border-cyan-500/20 flex items-center justify-center mb-4 relative z-10 shadow-sm">
                 <Cpu className="w-6 h-6 text-cyan-500" />
               </div>
-              <h4 className="text-xl font-medium text-foreground mb-3 relative z-10 font-heading">
+              <h3 className="text-xl font-medium text-foreground mb-3 relative z-10 font-heading">
                 AI, Voice & Live MCP Docs
-              </h4>
+              </h3>
               <p className="text-muted leading-relaxed relative z-10 font-body">
                 Universal AI adapter ready for major LLMs (like Claude, OpenAI,
                 etc.), voice support (TTS/STT), and a live Model Context

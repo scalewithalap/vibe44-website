@@ -332,7 +332,7 @@ export function Header() {
           >
             <button
               onClick={() => setIsDropdownOpen(!isDropdownOpen)}
-              className={`group relative px-6 py-2 transition-all duration-200 z-10 active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent rounded-full no-underline flex items-center gap-2 ${
+              className={`group relative px-6 py-2 transition-all duration-200 z-10 active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent rounded-xl leading-none no-underline flex items-center gap-2 ${
                 isDropdownOpen ||
                 (activeSection &&
                   ![
@@ -462,7 +462,7 @@ export function Header() {
           >
             <button
               onClick={() => setIsDocsOpen(!isDocsOpen)}
-              className={`group relative px-4 py-2 transition-all duration-200 z-10 active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent rounded-full no-underline flex items-center gap-1.5 ${
+              className={`group relative px-4 py-2 transition-all duration-200 z-10 active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent rounded-xl leading-none no-underline flex items-center gap-1.5 ${
                 isDocsOpen ||
                 (activeSection &&
                   ["docs", "faq", "mcp", "contact", "blog"].includes(
@@ -604,11 +604,12 @@ export function Header() {
         <div className="w-auto flex items-center justify-end gap-2 md:gap-4 pointer-events-auto">
           <CheckoutLink
             productId={process.env.NEXT_PUBLIC_CREEM_PRODUCT_ID_STARTER!}
+            ariaLabel="Launch Your AI SaaS"
           >
-            <button className="hidden sm:flex hover:scale-105 items-center gap-1 text-xs md:text-sm font-heading font-semibold bg-accent text-background rounded-full px-4 md:px-6 py-2 md:py-2.5 hover:opacity-90 active:scale-95 transition-all shadow-lg shadow-foreground/10 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-background">
+            <span className="hidden sm:flex hover:scale-105 items-center justify-center gap-1 text-xs md:text-sm font-heading font-semibold bg-accent text-background rounded-xl leading-none px-4 md:px-6 py-2.5 md:py-3 hover:opacity-90 active:scale-95 transition-all shadow-lg shadow-foreground/10 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-background">
               Launch Your AI SaaS
               <LucideRocket className="h-4 w-4" />
-            </button>
+            </span>
           </CheckoutLink>
           <div
             className="relative hidden md:flex items-center"
@@ -716,7 +717,7 @@ export function Header() {
           <Link
             href="/#pricing"
             onClick={(e) => scrollToSection(e, "pricing")}
-            className="sm:hidden flex items-center gap-1.5 px-3 py-2 bg-accent text-background text-[10px] font-heading font-extrabold uppercase tracking-wider rounded-full shadow-lg shadow-accent/20 active:scale-95 transition-all"
+            className="sm:hidden flex items-center gap-1.5 px-4 py-2 bg-accent text-background text-sm font-heading font-bold rounded-lg shadow-lg shadow-accent/20 active:scale-95 transition-all"
           >
             Get Started
             <LucideRocket className="w-3.5 h-3.5" />
@@ -725,7 +726,7 @@ export function Header() {
           {/* Mobile Menu Toggle */}
           <button
             onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
-            className="md:hidden p-2 text-muted hover:text-foreground transition-colors"
+            className="md:hidden p-2 text-muted hover:text-foreground transition-colors rounded-xl leading-none"
             aria-label="Toggle Mobile Menu"
           >
             {isMobileMenuOpen ? (
@@ -765,7 +766,7 @@ export function Header() {
                         key={item.id}
                         href={`/#${item.id}`}
                         onClick={(e) => scrollToSection(e, item.id)}
-                        className={`block px-2 py-1 rounded-lg text-base transition-colors ${
+                        className={`block px-2 py-1 rounded-lg text-base leading-tight transition-colors ${
                           activeSection === item.id
                             ? "text-accent font-semibold"
                             : "text-muted hover:text-accent"
@@ -859,13 +860,14 @@ export function Header() {
               <div className="mt-4 space-y-3">
                 <CheckoutLink
                   productId={process.env.NEXT_PUBLIC_CREEM_PRODUCT_ID_STARTER!}
+                  ariaLabel="Get Lifetime Access for only $197"
                 >
-                  <button className="group relative flex items-center text-center justify-center w-full px-2 py-3 bg-accent text-background font-heading font-bold rounded-full overflow-hidden shadow-lg shadow-accent/15 transition-all cursor-pointer">
+                  <span className="group relative flex items-center text-center justify-center w-full px-2 py-3 bg-accent text-background font-heading font-bold rounded-xl leading-none overflow-hidden shadow-lg shadow-accent/15 transition-all cursor-pointer">
                     <span className="relative z-10 cursor-pointer font-heading">
                       Get Lifetime Access for only $197 🔥
                     </span>
                     <div className="absolute inset-0 bg-white/10 opacity-0 group-hover:opacity-100 transition-opacity" />
-                  </button>
+                  </span>
                 </CheckoutLink>
               </div>
 

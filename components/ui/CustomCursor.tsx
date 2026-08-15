@@ -61,12 +61,14 @@ export function CustomCursor() {
     <>
       <div
         ref={innerRef}
-        className="custom-cursor-inner fixed top-0 left-0 w-4 h-4 bg-accent rounded-full pointer-events-none z-9999 dark:mix-blend-difference hidden md:block"
+        className="custom-cursor-inner fixed top-0 left-0 w-3.5 h-3.5 bg-accent/80 rounded-full pointer-events-none z-9999 will-change-transform hidden md:block"
+        style={{ transform: "translate3d(-100px, -100px, 0)" }}
         aria-hidden="true"
       />
       <div
         ref={outerRef}
-        className="custom-cursor-outer fixed top-0 left-0 w-8 h-8 border border-accent rounded-full pointer-events-none z-9998 hidden md:block"
+        className="custom-cursor-outer fixed top-0 left-0 w-7 h-7 border border-accent/40 rounded-full pointer-events-none z-9998 will-change-transform transition-transform duration-75 ease-out hidden md:block"
+        style={{ transform: "translate3d(-100px, -100px, 0)" }}
         aria-hidden="true"
       />
     </>

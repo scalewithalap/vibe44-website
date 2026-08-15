@@ -77,13 +77,13 @@ export function CookieNotice() {
               <div className="flex flex-col sm:flex-row gap-3">
                 <button
                   onClick={handleAccept}
-                  className="flex-1 px-4 py-2.5 bg-accent text-background font-semibold rounded-full hover:bg-accent/90 transition-colors text-sm font-heading cursor-pointer"
+                  className="flex-1 px-4 py-2.5 bg-accent text-background font-semibold rounded-xl leading-none hover:bg-accent/90 transition-colors text-sm font-heading cursor-pointer"
                 >
                   Accept All
                 </button>
                 <button
                   onClick={handleDecline}
-                  className="flex-1 px-4 py-2.5 bg-white/5 text-foreground font-medium rounded-full hover:bg-white/10 border border-white/10 transition-colors text-sm font-heading cursor-pointer"
+                  className="flex-1 px-4 py-2.5 bg-white/5 text-foreground font-medium rounded-xl leading-none hover:bg-white/10 border border-white/10 transition-colors text-sm font-heading cursor-pointer"
                 >
                   Essential Only
                 </button>

@@ -9,7 +9,7 @@ export function Footer() {
   return (
     <footer className="z-500 md:z-95 pt-12 md:pt-16 pb-6 md:pb-8 px-2 md:px-6 border-t border-border/50 bg-background relative overflow-hidden">
       <div className="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-3xl h-px bg-linear-to-r from-transparent via-accent/50 to-transparent" />
-      <div className="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-xl h-[100px] bg-accent/10 blur-[100px] pointer-events-none" />
+      <div className="absolute top-0 left-1/2 -translate-x-1/2 w-full max-w-xl h-25 bg-accent/10 blur-[100px] pointer-events-none" />
 
       <div className="md:px-24 px-1 max-w-8xl mx-auto grid grid-cols-2 sm:grid-cols-6 md:grid-cols-14 gap-4 md:gap-8 mb-6 md:mb-10 relative z-10">
         <div className="col-span-3 md:col-span-4 flex flex-col items-center sm:items-start mb-4 md:mb-0">
@@ -44,7 +44,7 @@ export function Footer() {
               target="_blank"
               rel="noopener noreferrer"
               aria-label="X"
-              className="w-10 h-10 rounded-full bg-foreground/3 border border-border/50 flex items-center justify-center text-muted hover:text-accent hover:border-accent/50 hover:bg-accent/5 transition-all active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+              className="w-10 h-10 rounded-xl leading-none bg-foreground/3 border border-border/50 flex items-center justify-center text-muted hover:text-accent hover:border-accent/50 hover:bg-accent/5 transition-all active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
             >
               <span
                 className="w-4 h-4 bg-current cursor-pointer"
@@ -65,7 +65,7 @@ export function Footer() {
               target="_blank"
               rel="noopener noreferrer"
               aria-label="LinkedIn"
-              className="w-10 h-10 rounded-full bg-foreground/3 border border-border/50 flex items-center justify-center text-muted hover:text-accent hover:border-accent/50 hover:bg-accent/5 transition-all active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+              className="w-10 h-10 rounded-xl leading-none bg-foreground/3 border border-border/50 flex items-center justify-center text-muted hover:text-accent hover:border-accent/50 hover:bg-accent/5 transition-all active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
             >
               <Linkedin className="w-4 h-4 cursor-pointer" aria-hidden="true" />
             </Link>
@@ -74,7 +74,7 @@ export function Footer() {
               target="_blank"
               rel="noopener noreferrer"
               aria-label="GitHub"
-              className="w-10 h-10 rounded-full bg-foreground/3 border border-border/50 flex items-center justify-center text-muted hover:text-accent hover:border-accent/50 hover:bg-accent/5 transition-all active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+              className="w-10 h-10 rounded-xl leading-none bg-foreground/3 border border-border/50 flex items-center justify-center text-muted hover:text-accent hover:border-accent/50 hover:bg-accent/5 transition-all active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
             >
               <Github className="w-4 h-4 cursor-pointer" aria-hidden="true" />
             </Link>
@@ -83,7 +83,7 @@ export function Footer() {
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Instagram"
-              className="w-10 h-10 rounded-full bg-foreground/3 border border-border/50 flex items-center justify-center text-muted hover:text-accent hover:border-accent/50 hover:bg-accent/5 transition-all active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+              className="w-10 h-10 rounded-xl leading-none bg-foreground/3 border border-border/50 flex items-center justify-center text-muted hover:text-accent hover:border-accent/50 hover:bg-accent/5 transition-all active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
             >
               <span
                 className="w-4 h-4 bg-current cursor-pointer"
@@ -104,7 +104,7 @@ export function Footer() {
               target="_blank"
               rel="noopener noreferrer"
               aria-label="YouTube"
-              className="w-10 h-10 rounded-full bg-foreground/3 border border-border/50 flex items-center justify-center text-muted hover:text-accent hover:border-accent/50 hover:bg-accent/5 transition-all active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+              className="w-10 h-10 rounded-xl leading-none bg-foreground/3 border border-border/50 flex items-center justify-center text-muted hover:text-accent hover:border-accent/50 hover:bg-accent/5 transition-all active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
             >
               <span
                 className="w-4 h-4 bg-current cursor-pointer"
@@ -125,7 +125,7 @@ export function Footer() {
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Threads"
-              className="w-10 h-10 rounded-full bg-foreground/3 border border-border/50 flex items-center justify-center text-muted hover:text-accent hover:border-accent/50 hover:bg-accent/5 transition-all active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+              className="w-10 h-10 rounded-xl leading-none bg-foreground/3 border border-border/50 flex items-center justify-center text-muted hover:text-accent hover:border-accent/50 hover:bg-accent/5 transition-all active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
             >
               <span
                 className="w-4 h-4 bg-current cursor-pointer"
@@ -168,6 +168,7 @@ export function Footer() {
                 style={{ height: "40px", width: "auto" }}
               />
             </Link>
+
             <Link
               href="https://peerlist.io/scalewithalap/project/vibe44--ship-your-ai-saas-in-days"
               target="_blank"
@@ -179,18 +180,20 @@ export function Footer() {
                 alt="Vibe44 - Ship Your AI SaaS in Days"
                 width={245}
                 height={72}
-                src="/peerlist-dark.svg"
+                src="https://peerlist.io/api/v1/projects/embed/PRJHKKD9QPLQR7BPN1DOB9B6PM8BPE?showUpvote=true&theme=dark"
                 className="object-contain hidden dark:block"
                 style={{ height: "40px", width: "auto" }}
+                unoptimized
               />
               {/* Light mode badge */}
               <Image
                 alt="Vibe44 - Ship Your AI SaaS in Days"
                 width={245}
                 height={72}
-                src="/peerlist-light.svg"
+                src="https://peerlist.io/api/v1/projects/embed/PRJHKKD9QPLQR7BPN1DOB9B6PM8BPE?showUpvote=true&theme=light"
                 className="object-contain block dark:hidden"
                 style={{ height: "40px", width: "auto" }}
+                unoptimized
               />
             </Link>
             <Link
@@ -217,149 +220,6 @@ export function Footer() {
                 className="object-contain block dark:hidden"
                 style={{ height: "40px", width: "auto" }}
               />
-            </Link>
-            {/* Dark Tiny Startups */}
-            <Link
-              href="https://www.tinystartups.com/startup/vibe44"
-              target="_blank"
-              rel="dofollow noopener noreferrer"
-              className="hover:scale-[1.02] transition-transform duration-200 shrink-0 cursor-pointer hidden dark:inline-flex"
-              style={{
-                alignItems: "center",
-                gap: "7px",
-                padding: "7px 11px 7px 9px",
-                borderRadius: "7px",
-                textDecoration: "none",
-                fontFamily: "'Inter',system-ui,sans-serif",
-                background:
-                  "linear-gradient(#0E0B1F,#0E0B1F) padding-box,linear-gradient(90deg,#3525E6,#D81FE0,#22B8F0) border-box",
-                border: "1px solid transparent",
-                color: "#fff",
-              }}
-            >
-              <svg width="26" height="26" viewBox="0 0 100 100">
-                <defs>
-                  <linearGradient id="tsg-dark" x1=".1" y1="0" x2=".9" y2="1">
-                    <stop offset="0%" stopColor="#3525E6" />
-                    <stop offset="55%" stopColor="#D81FE0" />
-                    <stop offset="100%" stopColor="#22B8F0" />
-                  </linearGradient>
-                </defs>
-                <path
-                  d="M50 6C52 32 68 48 94 50C68 52 52 68 50 94C48 68 32 52 6 50C32 48 48 32 50 6Z"
-                  fill="url(#tsg-dark)"
-                />
-              </svg>
-              <span
-                style={{
-                  display: "flex",
-                  flexDirection: "column",
-                  lineHeight: "1.15",
-                }}
-              >
-                <span
-                  style={{
-                    fontFamily: "monospace",
-                    fontSize: "4.5px",
-                    fontWeight: 600,
-                    letterSpacing: "0.18em",
-                    textTransform: "uppercase",
-                    color: "rgba(255,255,255,0.55)",
-                  }}
-                >
-                  Launched on
-                </span>
-                <span
-                  style={{
-                    fontSize: "10.5px",
-                    fontWeight: 800,
-                    letterSpacing: "-0.025em",
-                    color: "#fff",
-                  }}
-                >
-                  Tiny Startups
-                </span>
-                <span
-                  style={{
-                    fontSize: "5px",
-                    color: "rgba(255,255,255,0.55)",
-                    marginTop: "2px",
-                  }}
-                >
-                  tinystartups.com
-                </span>
-              </span>
-            </Link>
-            {/* Light Tiny Startups */}
-            <Link
-              href="https://www.tinystartups.com/startup/vibe44"
-              target="_blank"
-              rel="dofollow noopener noreferrer"
-              className="hover:scale-[1.02] transition-transform duration-200 shrink-0 cursor-pointer inline-flex dark:hidden"
-              style={{
-                alignItems: "center",
-                gap: "7px",
-                padding: "7px 11px 7px 9px",
-                borderRadius: "7px",
-                textDecoration: "none",
-                fontFamily: "'Inter',system-ui,sans-serif",
-                background:
-                  "linear-gradient(#fff,#fff) padding-box,linear-gradient(90deg,#3525E6,#D81FE0,#22B8F0) border-box",
-                border: "1px solid transparent",
-                color: "#0E0B1F",
-              }}
-            >
-              <svg width="26" height="26" viewBox="0 0 100 100">
-                <defs>
-                  <linearGradient id="tsg-light" x1=".1" y1="0" x2=".9" y2="1">
-                    <stop offset="0%" stopColor="#3525E6" />
-                    <stop offset="55%" stopColor="#D81FE0" />
-                    <stop offset="100%" stopColor="#22B8F0" />
-                  </linearGradient>
-                </defs>
-                <path
-                  d="M50 6C52 32 68 48 94 50C68 52 52 68 50 94C48 68 32 52 6 50C32 48 48 32 50 6Z"
-                  fill="url(#tsg-light)"
-                />
-              </svg>
-              <span
-                style={{
-                  display: "flex",
-                  flexDirection: "column",
-                  lineHeight: "1.15",
-                }}
-              >
-                <span
-                  style={{
-                    fontFamily: "monospace",
-                    fontSize: "4.5px",
-                    fontWeight: 600,
-                    letterSpacing: "0.18em",
-                    textTransform: "uppercase",
-                    color: "#6A6585",
-                  }}
-                >
-                  Launched on
-                </span>
-                <span
-                  style={{
-                    fontSize: "10.5px",
-                    fontWeight: 800,
-                    letterSpacing: "-0.025em",
-                  }}
-                >
-                  Tiny Startups
-                </span>
-                <span
-                  style={{
-                    fontSize: "5px",
-                    color: "#6A6585",
-                    marginTop: "2px",
-                  }}
-                >
-                  tinystartups.com
-                </span>
-              </span>
             </Link>
             <Link
               href="https://dang.ai/tool/vibe44-ship-your-ai-saas-this-weekend-ai-saas-starter-kit"
@@ -435,82 +295,6 @@ export function Footer() {
               />
             </Link>
             <Link
-              href="https://twelve.tools"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="hover:scale-[1.02] transition-transform duration-200 shrink-0 cursor-pointer"
-            >
-              {/* Dark mode badge */}
-              <Image
-                alt="Featured on Twelve Tools"
-                width={100}
-                height={27}
-                src="https://twelve.tools/badge1-dark.svg"
-                className="object-contain hidden dark:block"
-                style={{ height: "40px", width: "auto" }}
-              />
-              {/* Light mode badge */}
-              <Image
-                alt="Featured on Twelve Tools"
-                width={100}
-                height={27}
-                src="https://twelve.tools/badge1-white.svg"
-                className="object-contain block dark:hidden"
-                style={{ height: "40px", width: "auto" }}
-              />
-            </Link>
-            <Link
-              href="https://dododirectory.com"
-              target="_blank"
-              rel="dofollow noopener noreferrer"
-              className="hover:scale-[1.02] transition-transform duration-200 shrink-0 cursor-pointer"
-            >
-              {/* Dark mode badge */}
-              <Image
-                alt="Featured on DodoDirectory"
-                width={192}
-                height={52}
-                src="https://dododirectory.com/badge-dark.png"
-                className="object-contain hidden dark:block"
-                style={{ height: "40px", width: "auto" }}
-              />
-              {/* Light mode badge */}
-              <Image
-                alt="Featured on DodoDirectory"
-                width={192}
-                height={52}
-                src="https://dododirectory.com/badge-light.png"
-                className="object-contain block dark:hidden"
-                style={{ height: "40px", width: "auto" }}
-              />
-            </Link>
-            <Link
-              href="https://dailypings.com/p/vibe44"
-              target="_blank"
-              rel="dofollow noopener noreferrer"
-              title="Featured on DailyPings"
-              className="hover:scale-[1.02] transition-transform duration-200 shrink-0 cursor-pointer"
-            >
-              {/* Dark mode badge */}
-              <Image
-                alt="Featured on DailyPings"
-                src="/dailypings-dark.svg"
-                className="object-contain hidden dark:block"
-                width={89}
-                height={16}
-                style={{ height: "40px", width: "auto" }}
-              />
-              {/* Light mode badge */}
-              <Image
-                alt="Featured on DailyPings"
-                src="/dailypings-light.svg"
-                className="object-contain block dark:hidden"
-                width={89}
-                height={16}
-                style={{ height: "40px", width: "auto" }}
-              />
-            </Link>
-            <Link
               href="https://trylaunch.ai/launch/vibe44"
               target="_blank"
               rel="dofollow noopener noreferrer"
@@ -536,22 +320,48 @@ export function Footer() {
               />
             </Link>
             <Link
-              href="https://boilerplates4saas.com"
+              href="https://www.foundrlist.com/product/vibe44shipyouraisaasthisweekend?utm_source=badge&amp;utm_medium=embed"
               target="_blank"
-              rel="noopener noreferrer"
+              rel="dofollow noopener noreferrer"
               className="hover:scale-[1.02] transition-transform duration-200 shrink-0 cursor-pointer"
             >
               <Image
-                src="https://boilerplates4saas.com/featured.png"
-                alt="Featured on Boilerplates 4 SaaS"
-                width={192}
-                height={63}
-                className="rounded-lg object-contain"
+                src="https://www.foundrlist.com/api/badge/vibe44shipyouraisaasthisweekend"
+                alt="Featured on FoundrList"
+                width={75}
+                height={24}
                 style={{ height: "40px", width: "auto" }}
               />
             </Link>
             <Link
-              href="https://openhunts.com"
+              href="https://dailypings.com/p/vibe44"
+              target="_blank"
+              rel="dofollow noopener noreferrer"
+              title="Featured on DailyPings"
+              className="hover:scale-[1.02] transition-transform duration-200 shrink-0 cursor-pointer"
+            >
+              {/* Dark mode badge */}
+              <Image
+                alt="Featured on DailyPings"
+                src="/dailypings-dark.svg"
+                className="object-contain hidden dark:block"
+                width={89}
+                height={16}
+                style={{ height: "44px", width: "auto" }}
+              />
+              {/* Light mode badge */}
+              <Image
+                alt="Featured on DailyPings"
+                src="/dailypings-light.svg"
+                className="object-contain block dark:hidden"
+                width={89}
+                height={16}
+                style={{ height: "44px", width: "auto" }}
+              />
+            </Link>
+
+            <Link
+              href="https://openhunts.com/projects/vibe44"
               target="_blank"
               title="OpenHunts Club"
               rel="noopener noreferrer"
@@ -566,27 +376,13 @@ export function Footer() {
                 style={{ height: "40px", width: "auto" }}
               />
             </Link>
-            <Link
-              href="https://www.foundrlist.com/product/vibe44shipyouraisaasthisweekend?utm_source=badge&amp;utm_medium=embed"
-              target="_blank"
-              rel="dofollow noopener noreferrer"
-              className="hover:scale-[1.02] transition-transform duration-200 shrink-0 cursor-pointer"
-            >
-              <Image
-                src="https://www.foundrlist.com/api/badge/vibe44shipyouraisaasthisweekend"
-                alt="Featured on FoundrList"
-                width={75}
-                height={24}
-                style={{ height: "40px", width: "auto" }}
-              />
-            </Link>
           </div>
         </div>
 
         <div className="col-span-1 md:col-span-2 sm:ml-2">
-          <h4 className="font-heading font-medium text-sm md:text-base text-foreground mb-4 underline underline-offset-2">
+          <h3 className="font-heading font-medium text-sm md:text-base text-foreground mb-4 underline underline-offset-2">
             Product
-          </h4>
+          </h3>
           <ul className="space-y-4 text-sm md:text-base text-muted font-body">
             <li>
               <Link
@@ -637,9 +433,9 @@ export function Footer() {
         </div>
 
         <div className="col-span-1 md:col-span-2 sm:-ml-4 md:-ml-2">
-          <h4 className="font-heading text-sm md:text-base font-medium text-foreground mb-4 underline underline-offset-2">
+          <h3 className="font-heading text-sm md:text-base font-medium text-foreground mb-4 underline underline-offset-2">
             Resources
-          </h4>
+          </h3>
           <ul className="space-y-4 text-sm md:text-base text-muted font-body">
             <li>
               <Link
@@ -681,9 +477,9 @@ export function Footer() {
         </div>
 
         <div className="col-span-1 md:col-span-2 sm:-ml-8">
-          <h4 className="font-heading font-medium text-sm md:text-base text-foreground mb-4 underline underline-offset-2">
+          <h3 className="font-heading font-medium text-sm md:text-base text-foreground mb-4 underline underline-offset-2">
             Legal
-          </h4>
+          </h3>
           <ul className="space-y-4 text-sm md:text-base text-muted font-body">
             <li>
               <Link
@@ -725,9 +521,9 @@ export function Footer() {
         </div>
 
         <div className="col-span-3 sm:col-span-6 md:col-span-4 mt-4 md:mt-0 w-full">
-          <h4 className="font-heading font-medium text-foreground mb-2 md:mb-4 text-center md:text-left underline underline-offset-2">
+          <h3 className="font-heading font-medium text-foreground mb-2 md:mb-4 text-center md:text-left underline underline-offset-2">
             Subscribe to Vibe44 Newsletter
-          </h4>
+          </h3>
           <p className="text-sm text-muted font-body mb-2 md:mb-4 text-center md:text-left">
             Stay ahead of your competitors. Get product updates, exclusive
             discounts, and the latest AI news, tips & tricks delivered directly
@@ -742,7 +538,7 @@ export function Footer() {
           Copyright © {new Date().getFullYear()} Vibe44. Built with ❤️ by{" "}
           <Link
             href="https://scalewithalap.com"
-            className="text-accent transition-colors hover:underline"
+            className="text-accent underline underline-offset-2 font-medium transition-colors hover:text-foreground"
             target="_blank"
           >
             a passionate builder

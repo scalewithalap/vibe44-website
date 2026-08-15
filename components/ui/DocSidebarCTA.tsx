@@ -17,8 +17,8 @@ export function DocSidebarCTA() {
         <CheckoutLink
           productId={process.env.NEXT_PUBLIC_CREEM_PRODUCT_ID_STARTER!}
         >
-          <button className="flex items-center justify-between w-full mt-2 py-2 px-4 text-md font-heading font-semibold bg-accent text-background rounded-lg hover:bg-foreground hover:text-background transition-all duration-200 active:scale-[0.98] group/btn cursor-pointer">
-            <span className="cursor-pointer">Get Started</span>
+          <button className="flex items-center justify-between w-full mt-2 py-2.5 px-4 text-md font-heading font-semibold bg-accent text-background rounded-xl leading-none hover:bg-foreground hover:text-background transition-all duration-200 active:scale-[0.98] group/btn cursor-pointer">
+            <span className="cursor-pointer leading-none">Get Started</span>
             <ArrowRight className="w-3.5 h-3.5 group-hover/btn:translate-x-1 transition-transform" />
           </button>
         </CheckoutLink>

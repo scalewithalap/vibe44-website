@@ -54,10 +54,10 @@ export function Features() {
   return (
     <section className="relative py-8 md:py-12 px-2 md:px-28 max-w-8xl mx-auto overflow-hidden">
       <div className="text-center mb-6 md:mb-8 mx-auto">
-        <h3 className="text-xs md:text-sm font-heading text-muted mb-2 md:mb-3 tracking-widest uppercase flex items-center justify-center gap-2">
+        <p className="text-xs md:text-sm font-heading text-muted mb-2 md:mb-3 tracking-widest uppercase flex items-center justify-center gap-2">
           <span className="w-2 h-2 md:w-2.5 md:h-2.5 rounded-full bg-orange-600 dark:bg-orange-400 animate-pulse shadow-[0_0_8px_rgba(249,115,22,0.5)]" />
           DISTINCT FEATURES
-        </h3>
+        </p>
         <h2 className="text-2xl sm:text-4xl md:text-5xl font-heading mb-2 leading-[1.05] font-semibold px-4">
           <ShinyText
             text="Ship Faster than Others."
@@ -96,9 +96,9 @@ export function Features() {
                     <div className="w-12 h-12 rounded-xl bg-background border md:border-border flex items-center justify-center mb-3 md:mb-4 shadow-sm group-hover:scale-110 md:group-hover:border-accent/30 border-accent/30 shadow-accent/20 md:group-hover:shadow-accent/20 transition-all duration-250">
                       <Icon className="w-6 h-6 text-accent md:text-foreground md:group-hover:text-accent md:transition-colors md:duration-250" />
                     </div>
-                    <h4 className="text-xl font-heading font-semibold mb-1.5 md:mb-3 text-accent">
+                    <h3 className="text-xl font-heading font-semibold mb-1.5 md:mb-3 text-accent">
                       {feature.title}
-                    </h4>
+                    </h3>
                     <p className="text-muted text-md font-body">
                       {feature.description}
                     </p>

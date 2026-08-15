@@ -199,16 +199,16 @@ export function InteractiveTree({ onWatchVideo }: InteractiveTreeProps) {
                   node.path.startsWith("app/");
 
                 return isNearTop ? (
-                  <div className="absolute text-left left-[16px] top-full mt-2.5 z-50 hidden group-hover/item:block w-max max-w-[280px] px-4 py-1.5 rounded-lg bg-[#0c0c0e] dark:bg-[#ffffff] border border-zinc-800/80 dark:border-slate-200/80 text-zinc-200 dark:text-slate-800 text-[12px] sm:text-xs shadow-xl animate-in fade-in slide-in-from-top-1 duration-200 pointer-events-none select-none font-medium tracking-normal">
+                  <div className="absolute text-left left-4 top-full mt-2.5 z-50 hidden group-hover/item:block w-max max-w-70 px-4 py-1.5 rounded-lg bg-[#0c0c0e] dark:bg-[#ffffff] border border-zinc-800/80 dark:border-slate-200/80 text-zinc-200 dark:text-slate-800 text-[12px] sm:text-xs shadow-xl animate-in fade-in slide-in-from-top-1 duration-200 pointer-events-none select-none font-medium tracking-normal">
                     <span>{node.description}</span>
                     {/* Speech Bubble Arrow pointing UP */}
-                    <div className="absolute top-[-5px] left-6 w-2 h-2 rotate-45 bg-[#0c0c0e] dark:bg-[#ffffff] border-l border-t border-zinc-800/80 dark:border-slate-200/80" />
+                    <div className="absolute -top-1.25 left-6 w-2 h-2 rotate-45 bg-[#0c0c0e] dark:bg-[#ffffff] border-l border-t border-zinc-800/80 dark:border-slate-200/80" />
                   </div>
                 ) : (
-                  <div className="absolute text-left left-[16px] bottom-full mb-2.5 z-50 hidden group-hover/item:block w-max max-w-[280px] px-4 py-1.5 rounded-lg bg-[#0c0c0e] dark:bg-[#ffffff] border border-zinc-800/80 dark:border-slate-200/80 text-zinc-200 dark:text-slate-800 text-[12px] sm:text-xs shadow-xl animate-in fade-in slide-in-from-bottom-1 duration-200 pointer-events-none select-none font-medium tracking-normal">
+                  <div className="absolute text-left left-4 bottom-full mb-2.5 z-50 hidden group-hover/item:block w-max max-w-70 px-4 py-1.5 rounded-lg bg-[#0c0c0e] dark:bg-[#ffffff] border border-zinc-800/80 dark:border-slate-200/80 text-zinc-200 dark:text-slate-800 text-[12px] sm:text-xs shadow-xl animate-in fade-in slide-in-from-bottom-1 duration-200 pointer-events-none select-none font-medium tracking-normal">
                     <span>{node.description}</span>
                     {/* Speech Bubble Arrow pointing DOWN */}
-                    <div className="absolute bottom-[-5px] left-6 w-2 h-2 rotate-45 bg-[#0c0c0e] dark:bg-[#ffffff] border-r border-b border-zinc-800/80 dark:border-slate-200/80" />
+                    <div className="absolute -bottom-1.25 left-6 w-2 h-2 rotate-45 bg-[#0c0c0e] dark:bg-[#ffffff] border-r border-b border-zinc-800/80 dark:border-slate-200/80" />
                   </div>
                 );
               })()}
@@ -254,9 +254,9 @@ export function InteractiveTree({ onWatchVideo }: InteractiveTreeProps) {
         </div>
 
         {/* Main Dual-pane Window */}
-        <div className="flex flex-col md:flex-row items-stretch min-h-0 md:min-h-[460px] md:h-[520px]">
+        <div className="flex flex-col md:flex-row items-stretch min-h-0 md:min-h-115 md:h-130">
           {/* Left Explorer Pane - Taller on mobile/tablet, auto on desktop */}
-          <div className="w-full md:w-[400px] shrink-0 flex-none md:flex-initial md:border-r border-muted/50 dark:border-muted/30 bg-slate-50 dark:bg-background p-2 sm:p-4 h-[550px] sm:h-[850px] md:h-auto overflow-y-scroll custom-scrollbar">
+          <div className="w-full md:w-100 shrink-0 flex-none md:flex-initial md:border-r border-muted/50 dark:border-muted/30 bg-slate-50 dark:bg-background p-2 sm:p-4 h-137.5 sm:h-212.5 md:h-auto overflow-y-scroll custom-scrollbar">
             <div className="flex flex-col w-full gap-0.5">
               {renderTree(PROJECT_TREE)}
             </div>
@@ -269,12 +269,12 @@ export function InteractiveTree({ onWatchVideo }: InteractiveTreeProps) {
               <div className="flex-1 flex items-stretch gap-4 overflow-hidden">
                 {/* Simulated Line Numbers */}
                 <div
-                  className={`text-right select-none pr-1.5 border-r shrink-0 font-light flex flex-col gap-0.5 transition-colors duration-200 overflow-hidden border-muted/25 dark:border-muted/15 ${isDark ? "text-zinc-600" : "text-slate-400"}`}
+                  className={`text-right select-none pr-1.5 border-r shrink-0 font-medium flex flex-col gap-0.5 transition-colors duration-200 overflow-hidden border-muted/25 dark:border-muted/15 ${isDark ? "text-zinc-400" : "text-slate-600"}`}
                 >
                   {CODE_SNIPPET.split("\n").map((_, i) => (
                     <div
                       key={i}
-                      className="h-5 flex items-center justify-end min-w-[20px]"
+                      className="h-5 flex items-center justify-end min-w-5"
                     >
                       {i + 1}
                     </div>
@@ -325,7 +325,7 @@ export function InteractiveTree({ onWatchVideo }: InteractiveTreeProps) {
             <span className="text-muted shrink-0 hidden sm:inline-block font-semibold text-[10px] sm:text-sm">
               {activeContext.type === "folder" ? "Directory" : "File"}:
             </span>
-            <span className="font-mono text-[10px] sm:text-sm bg-foreground/10 px-1.5 py-0.5 rounded-md text-foreground font-semibold shrink-0 max-w-[120px] sm:max-w-none truncate">
+            <span className="font-mono text-[10px] sm:text-sm bg-foreground/10 px-1.5 py-0.5 rounded-md text-foreground font-semibold shrink-0 max-w-30 sm:max-w-none truncate">
               {activeContext.path}
             </span>
             <span className="text-muted text-[10px] sm:text-sm truncate font-medium border-l border-border/80 pl-2">
@@ -336,9 +336,9 @@ export function InteractiveTree({ onWatchVideo }: InteractiveTreeProps) {
           {/* Pulsing Glowing Demo Video Action Button */}
           <button
             onClick={onWatchVideo}
-            className="hidden md:inline-flex group relative cursor-pointer items-center gap-1.5 px-3 py-1.5 rounded-md text-xs sm:text-sm font-heading font-bold uppercase tracking-wider border border-accent/30 bg-background hover:bg-slate-100 dark:hover:bg-zinc-900 hover:border-accent/60 text-accent transition-all duration-300 shadow-[0_0_12px_rgba(249,115,22,0.15)] dark:shadow-[0_0_12px_rgba(249,115,22,0.1)] hover:scale-105 active:scale-95 focus:outline-none focus:ring-1 focus:ring-accent"
+            className="hidden md:inline-flex group relative cursor-pointer items-center justify-center gap-1.5 px-3.5 py-2 rounded-xl leading-none text-xs sm:text-sm font-heading font-bold uppercase tracking-wider border border-accent/30 bg-background hover:bg-slate-100 dark:hover:bg-zinc-900 hover:border-accent/60 text-accent transition-all duration-300 shadow-[0_0_12px_rgba(249,115,22,0.15)] dark:shadow-[0_0_12px_rgba(249,115,22,0.1)] hover:scale-105 active:scale-95 focus:outline-none focus:ring-1 focus:ring-accent"
           >
-            <span className="relative flex items-center gap-1.5 cursor-pointer">
+            <span className="relative flex items-center gap-1.5 leading-none cursor-pointer">
               <Play className="w-3 h-3 fill-accent/10" />
               <span className="cursor-pointer">Watch Demo Video</span>
             </span>
@@ -350,7 +350,7 @@ export function InteractiveTree({ onWatchVideo }: InteractiveTreeProps) {
       {onWatchVideo && (
         <button
           onClick={onWatchVideo}
-          className="flex items-center justify-center md:hidden mt-4 text-md font-heading font-semibold text-accent hover:underline gap-1 cursor-pointer transition-colors active:scale-95 duration-200"
+          className="flex items-center justify-center md:hidden mt-4 text-md font-heading font-semibold text-accent hover:underline gap-1 cursor-pointer transition-colors active:scale-95 duration-200 rounded-xl leading-none px-4 py-2"
         >
           <Play className="w-4 h-4" />
           Watch Demo Video

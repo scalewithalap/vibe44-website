@@ -99,7 +99,7 @@ export function BlogShare({ url, title }: BlogShareProps) {
           href={shareLinks.x}
           target="_blank"
           rel="noopener noreferrer"
-          className="w-9 h-9 rounded-full bg-foreground/3 border border-border/50 flex items-center justify-center text-muted hover:text-accent hover:border-accent/40 hover:bg-accent/5 transition-all active:scale-95 cursor-pointer"
+          className="w-9 h-9 rounded-xl leading-none bg-foreground/3 border border-border/50 flex items-center justify-center text-muted hover:text-accent hover:border-accent/40 hover:bg-accent/5 transition-all active:scale-95 cursor-pointer"
           aria-label="Share on X"
         >
           <TwitterIcon className="w-4 h-4 cursor-pointer" />
@@ -110,7 +110,7 @@ export function BlogShare({ url, title }: BlogShareProps) {
           href={shareLinks.linkedin}
           target="_blank"
           rel="noopener noreferrer"
-          className="w-9 h-9 rounded-full bg-foreground/3 border border-border/50 flex items-center justify-center text-muted hover:text-accent hover:border-accent/40 hover:bg-accent/5 transition-all active:scale-95 cursor-pointer"
+          className="w-9 h-9 rounded-xl leading-none bg-foreground/3 border border-border/50 flex items-center justify-center text-muted hover:text-accent hover:border-accent/40 hover:bg-accent/5 transition-all active:scale-95 cursor-pointer"
           aria-label="Share on LinkedIn"
         >
           <LinkedinIcon className="w-4 h-4 cursor-pointer" />
@@ -121,7 +121,7 @@ export function BlogShare({ url, title }: BlogShareProps) {
           href={shareLinks.hn}
           target="_blank"
           rel="noopener noreferrer"
-          className="w-9 h-9 rounded-full bg-foreground/3 border border-border/50 flex items-center justify-center text-muted hover:text-accent hover:border-accent/40 hover:bg-accent/5 transition-all active:scale-95 cursor-pointer"
+          className="w-9 h-9 rounded-xl leading-none bg-foreground/3 border border-border/50 flex items-center justify-center text-muted hover:text-accent hover:border-accent/40 hover:bg-accent/5 transition-all active:scale-95 cursor-pointer"
           aria-label="Share on Hacker News"
         >
           <HackerNewsIcon className="w-4.5 h-4.5 cursor-pointer" />
@@ -132,7 +132,7 @@ export function BlogShare({ url, title }: BlogShareProps) {
           href={shareLinks.reddit}
           target="_blank"
           rel="noopener noreferrer"
-          className="w-9 h-9 rounded-full bg-foreground/3 border border-border/50 flex items-center justify-center text-muted hover:text-accent hover:border-accent/40 hover:bg-accent/5 transition-all active:scale-95 cursor-pointer"
+          className="w-9 h-9 rounded-xl leading-none bg-foreground/3 border border-border/50 flex items-center justify-center text-muted hover:text-accent hover:border-accent/40 hover:bg-accent/5 transition-all active:scale-95 cursor-pointer"
           aria-label="Share on Reddit"
         >
           <RedditIcon className="w-4 h-4 cursor-pointer" />
@@ -143,7 +143,7 @@ export function BlogShare({ url, title }: BlogShareProps) {
           href={shareLinks.facebook}
           target="_blank"
           rel="noopener noreferrer"
-          className="w-9 h-9 rounded-full bg-foreground/3 border border-border/50 flex items-center justify-center text-muted hover:text-accent hover:border-accent/40 hover:bg-accent/5 transition-all active:scale-95 cursor-pointer"
+          className="w-9 h-9 rounded-xl leading-none bg-foreground/3 border border-border/50 flex items-center justify-center text-muted hover:text-accent hover:border-accent/40 hover:bg-accent/5 transition-all active:scale-95 cursor-pointer"
           aria-label="Share on Facebook"
         >
           <FacebookIcon className="w-4 h-4 cursor-pointer" />
@@ -154,7 +154,7 @@ export function BlogShare({ url, title }: BlogShareProps) {
           href={shareLinks.whatsapp}
           target="_blank"
           rel="noopener noreferrer"
-          className="w-9 h-9 rounded-full bg-foreground/3 border border-border/50 flex items-center justify-center text-muted hover:text-accent hover:border-accent/40 hover:bg-accent/5 transition-all active:scale-95 cursor-pointer"
+          className="w-9 h-9 rounded-xl leading-none bg-foreground/3 border border-border/50 flex items-center justify-center text-muted hover:text-accent hover:border-accent/40 hover:bg-accent/5 transition-all active:scale-95 cursor-pointer"
           aria-label="Share on WhatsApp"
         >
           <WhatsAppIcon className="w-4 h-4 cursor-pointer" />
@@ -163,7 +163,7 @@ export function BlogShare({ url, title }: BlogShareProps) {
         {/* Copy Link */}
         <button
           onClick={handleCopyLink}
-          className="w-9 h-9 rounded-full bg-foreground/3 border border-border/50 flex items-center justify-center text-muted hover:text-accent hover:border-accent/40 hover:bg-accent/5 transition-all active:scale-95 cursor-pointer relative"
+          className="w-9 h-9 rounded-xl leading-none bg-foreground/3 border border-border/50 flex items-center justify-center text-muted hover:text-accent hover:border-accent/40 hover:bg-accent/5 transition-all active:scale-95 cursor-pointer relative"
           aria-label="Copy article link"
         >
           {copied ? (

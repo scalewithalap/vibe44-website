@@ -33,7 +33,7 @@ export function NotebookLMBonus() {
                 href="https://notebooklm.google.com/notebook/084ac97b-a905-43ec-bf1e-720e8738dce7"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center justify-center gap-2 w-full py-3 px-4 bg-accent text-background rounded-full font-heading font-semibold hover:bg-foreground transition-all active:scale-[0.98] group"
+                className="flex items-center justify-center gap-2 w-full py-3 px-4 bg-accent text-background rounded-xl leading-none font-heading font-semibold hover:bg-foreground transition-all active:scale-[0.98] group"
               >
                 Explore Vibe44 Notebook
                 <ExternalLink className="w-4 h-4" />
@@ -52,7 +52,7 @@ export function NotebookLMBonus() {
         initial={{ opacity: 0, scale: 0.8 }}
         animate={{ opacity: 1, scale: 1 }}
         onClick={() => setIsOpen(!isOpen)}
-        className={`fixed bottom-4 right-4 z-1000 p-2.5 rounded-full shadow-lg transition-all active:scale-95 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-background ${
+        className={`fixed bottom-4 right-4 z-1000 p-2.5 rounded-xl leading-none shadow-lg transition-all active:scale-95 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-background ${
           isOpen
             ? "bg-background text-foreground border border-muted/90 md:p-2"
             : "bg-accent text-background md:py-2 md:px-4"

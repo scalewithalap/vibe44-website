@@ -702,7 +702,7 @@ export function Contact() {
                     type="submit"
                     disabled={status !== "idle" && status !== "error"}
                     aria-disabled={status !== "idle" && status !== "error"}
-                    className="w-full hover:scale-105 px-6 bg-accent text-background font-heading font-semibold py-3 rounded-full hover:bg-foreground/90 active:scale-[0.98] transition-all disabled:opacity-70 disabled:cursor-not-allowed flex justify-center items-center gap-2 shadow-lg shadow-foreground/10 hover:shadow-foreground/20 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-background"
+                    className="w-full hover:scale-105 px-6 bg-accent text-background font-heading font-semibold py-3 rounded-xl leading-none hover:bg-foreground/90 active:scale-[0.98] transition-all disabled:opacity-70 disabled:cursor-not-allowed flex justify-center items-center gap-2 shadow-lg shadow-foreground/10 hover:shadow-foreground/20 cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-background"
                   >
                     <span
                       aria-live="assertive"

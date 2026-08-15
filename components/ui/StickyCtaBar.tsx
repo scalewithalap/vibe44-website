@@ -64,18 +64,18 @@ export function StickyCtaBar() {
 
           {/* CTA button */}
           <div className="flex items-center gap-1.5 sm:gap-2 shrink-0">
-            <CheckoutLink productId={process.env.NEXT_PUBLIC_CREEM_PRODUCT_ID_STARTER!}>
-              <button
-                className="px-3 sm:px-6 py-2 sm:py-2.5 bg-linear-to-r from-accent to-rose-600 dark:to-orange-500 text-background text-xs sm:text-base font-heading font-bold rounded-full hover:scale-105 active:scale-95 transition-all shadow-lg shadow-orange-500/25 dark:shadow-cyan-500/25 whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500 dark:focus-visible:ring-cyan-400 cursor-pointer flex items-center justify-center group/btn"
-              >
-                <span className="hidden sm:inline cursor-pointer">
+            <CheckoutLink
+              productId={process.env.NEXT_PUBLIC_CREEM_PRODUCT_ID_STARTER!}
+            >
+              <button className="px-3 sm:px-6 py-2 sm:py-2.5 bg-linear-to-r from-accent to-rose-600 dark:to-orange-500 text-background text-xs sm:text-base font-heading font-bold rounded-xl leading-none hover:scale-105 active:scale-95 transition-all shadow-lg shadow-orange-500/25 dark:shadow-cyan-500/25 whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-orange-500 dark:focus-visible:ring-cyan-400 cursor-pointer flex items-center justify-center group/btn">
+                <span className="hidden sm:inline cursor-pointer leading-none">
                   Starting at $197 Only
-                  <span className="group-hover/btn:translate-x-2 transition-transform inline-block ml-1">
+                  <span className="group-hover/btn:translate-x-2 transition-transform inline-block ml-1 -mr-1.5">
                     →
                   </span>
                 </span>
-                <span className="sm:hidden flex items-center">
-                  Buy Now 
+                <span className="sm:hidden flex items-center leading-none">
+                  Buy Now
                   <span className="group-hover/btn:translate-x-2 transition-transform inline-block ml-1">
                     →
                   </span>
@@ -84,7 +84,7 @@ export function StickyCtaBar() {
             </CheckoutLink>
             <button
               onClick={() => setIsDismissed(true)}
-              className="p-1.5 text-muted hover:text-foreground transition-colors rounded-full hover:bg-foreground/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
+              className="p-1.5 text-muted hover:text-foreground transition-colors rounded-xl leading-none hover:bg-foreground/10 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent"
               aria-label="Dismiss sticky bar"
             >
               <X className="w-4 h-4" />

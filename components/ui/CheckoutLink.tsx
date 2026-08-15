@@ -7,7 +7,7 @@ function getCheckoutHref(productId: string) {
 
 export function CheckoutLink({
   productId,
-  ariaLabel,
+  ariaLabel = "Get started with Vibe44",
   className,
   onClick,
   children,

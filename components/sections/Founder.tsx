@@ -100,9 +100,9 @@ export function Founder() {
               <Link
                 href="https://zeroheadache.co/"
                 target="_blank"
-                className="group text-md md:text-lg relative bg-accent border border-accent text-background px-4 py-2 md:px-6 md:py-2.5 font-heading font-semibold rounded-full overflow-hidden transition-all duration-300 hover:-translate-y-0.5 hover:scale-105 hover:shadow-xl hover:shadow-foreground/10 block cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-background w-full sm:w-auto text-center"
+                className="group text-md md:text-lg relative bg-accent border border-accent text-background px-4 py-2.5 md:px-6 md:py-3.5 font-heading font-semibold rounded-xl leading-none overflow-hidden transition-all duration-300 hover:-translate-y-0.5 hover:scale-105 hover:shadow-xl hover:shadow-foreground/10 block cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-background w-full sm:w-auto text-center"
               >
-                <span className="flex items-center gap-2 cursor-pointer">
+                <span className="flex items-center justify-center gap-2 cursor-pointer leading-none">
                   Visit Zero Headache
                   <ExternalLink className="w-4 h-4" />
                 </span>
@@ -112,12 +112,12 @@ export function Founder() {
               <Link
                 href="https://scalewithalap.com/"
                 target="_blank"
-                className="group relative text-sm md:text-base px-4 py-2 md:px-6 md:py-3 font-heading font-semibold rounded-full cursor-pointer overflow-hidden flex items-center justify-center gap-2 transition-all duration-300 hover:-translate-y-0.5 hover:scale-105 hover:shadow-xl hover:shadow-foreground/10 active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-background border border-foreground/35 bg-background/5 hover:bg-background/50 hover:border-accent/80 backdrop-blur-xl text-foreground w-full sm:w-auto"
+                className="group relative text-sm md:text-base px-4 py-2.5 md:px-6 md:py-3.5 font-heading font-semibold rounded-xl leading-none cursor-pointer overflow-hidden flex items-center justify-center gap-2 transition-all duration-300 hover:-translate-y-0.5 hover:scale-105 hover:shadow-xl hover:shadow-foreground/10 active:scale-95 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-background border border-foreground/35 bg-background/5 hover:bg-background/50 hover:border-accent/80 backdrop-blur-xl text-foreground w-full sm:w-auto"
               >
                 {/* Shine effect */}
                 <div className="absolute inset-0 bg-linear-to-r from-transparent via-foreground/10 to-transparent translate-x-[-150%] group-hover:translate-x-[150%] transition-transform duration-1500 ease-in-out" />
 
-                <span className="relative flex items-center gap-2 cursor-pointer group-hover:text-accent transition-all duration-100">
+                <span className="relative flex items-center gap-2 cursor-pointer group-hover:text-accent transition-all duration-100 leading-none">
                   Explore My Portfolio
                   <ExternalLink className="w-4 h-4" />
                 </span>

@@ -99,7 +99,7 @@ export function ExitIntent() {
                       }
                       onClick={() => setIsOpen(false)}
                     >
-                      <button className="group flex items-center text-2xl justify-center gap-2 w-full p-4 bg-accent text-background font-heading font-bold rounded-full shadow-xl shadow-accent/20 hover:opacity-90 active:scale-[0.98] transition-all cursor-pointer">
+                      <button className="group flex items-center text-2xl justify-center gap-2 w-full p-4 bg-accent text-background font-heading font-bold rounded-xl leading-none shadow-xl shadow-accent/20 hover:opacity-90 active:scale-[0.98] transition-all cursor-pointer">
                         Secure Launch Price — $197
                         <ExternalLink className="w-5 h-5" />
                       </button>

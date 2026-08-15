@@ -104,10 +104,10 @@ export function Pricing() {
     <section className="relative py-8 md:py-12 px-2 md:px-28 max-w-8xl mx-auto overflow-hidden">
       {/* Section Header */}
       <div className="text-center mb-4 md:mb-16 mx-auto">
-        <h3 className="text-xs md:text-sm font-heading text-muted mb-2 md:mb-3 tracking-widest uppercase flex items-center justify-center gap-2">
+        <p className="text-xs md:text-sm font-heading text-muted mb-2 md:mb-3 tracking-widest uppercase flex items-center justify-center gap-2">
           <span className="w-2 h-2 md:w-2.5 md:h-2.5 rounded-full bg-orange-600 dark:bg-orange-400 animate-pulse shadow-[0_0_8px_rgba(249,115,22,0.5)]" />
           SIMPLE PRICING
-        </h3>
+        </p>
         <h2 className="text-2xl sm:text-3xl md:text-5xl font-heading mb-2 leading-[1.05] font-semibold px-2">
           <ShinyText text="Pay Once." className="text-foreground" />{" "}
           <span className="text-gradient">
@@ -125,8 +125,8 @@ export function Pricing() {
       <div className="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-8xl mx-auto items-stretch">
         {/* Starter */}
         <div className="h-fit">
-          <div className="h-full flex flex-col transition-all duration-500 hover:-translate-y-2 hover:shadow-2xl hover:shadow-foreground/5 hover:z-20 relative rounded-[24px] group">
-            <div className="absolute inset-0 bg-linear-to-b from-foreground/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 rounded-[24px] pointer-events-none" />
+          <div className="h-full flex flex-col transition-all duration-500 hover:-translate-y-2 hover:shadow-2xl hover:shadow-foreground/5 hover:z-20 relative rounded-3xl group">
+            <div className="absolute inset-0 bg-linear-to-b from-foreground/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 rounded-3xl pointer-events-none" />
             <BorderGlow
               backgroundColor="var(--background)"
               glowColor="220 100% 60%"
@@ -232,7 +232,7 @@ export function Pricing() {
                   >
                     <button
                       aria-label="Get Starter plan for $197"
-                      className="w-full py-3 rounded-full border border-border bg-foreground/5 hover:bg-foreground/10 active:scale-[0.98] transition-all text-foreground font-heading font-bold text-lg cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent shadow-sm shadow-black/5 flex items-center justify-center gap-2 group/btn"
+                      className="w-full py-3 rounded-xl leading-none border border-border bg-foreground/5 hover:bg-foreground/10 active:scale-[0.98] transition-all text-foreground font-heading font-bold text-lg cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent shadow-sm shadow-black/5 flex items-center justify-center gap-2 group/btn"
                     >
                       Start Building Today
                       <span className="group-hover/btn:translate-x-2 transition-transform">
@@ -251,14 +251,14 @@ export function Pricing() {
 
         {/* Growth */}
         <div className="h-full">
-          <div className="h-full flex flex-col relative z-20 transition-all duration-500 md:-translate-y-8 hover:scale-[1.01] hover:shadow-2xl hover:shadow-accent/20 group rounded-[24px]">
+          <div className="h-full flex flex-col relative z-20 transition-all duration-500 md:-translate-y-8 hover:scale-[1.01] hover:shadow-2xl hover:shadow-accent/20 group rounded-3xl">
             <div className="absolute -top-3 left-1/2 -translate-x-1/2 z-30">
               <div className="absolute inset-0 bg-linear-to-r from-accent to-purple-500 blur-md opacity-40 rounded-full" />
               <div className="relative bg-linear-to-r from-accent to-purple-500 text-background text-xs font-heading font-extrabold px-4 py-1.5 rounded-full uppercase tracking-widest flex items-center gap-1.5 shadow-xl shadow-black/20">
                 <StarsIcon className="animate-pulse w-3 h-3" /> BEST SELLER
               </div>
             </div>
-            <div className="absolute inset-0 bg-linear-to-b from-accent/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 rounded-[24px] pointer-events-none" />
+            <div className="absolute inset-0 bg-linear-to-b from-accent/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 rounded-3xl pointer-events-none" />
             <BorderGlow
               backgroundColor="var(--background)"
               glowColor="280 100% 60%"
@@ -372,7 +372,7 @@ export function Pricing() {
                     <MagneticButton>
                       <button
                         aria-label="Get Growth plan for $497"
-                        className="w-full py-3 rounded-full border font-bold border-border bg-linear-to-r from-accent to-purple-600 active:scale-[0.98] transition-all text-background font-heading text-lg cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent shadow-sm shadow-black/5 flex items-center justify-center gap-2 group/btn"
+                        className="w-full py-3 rounded-xl leading-none border font-bold border-border bg-linear-to-r from-accent to-purple-600 active:scale-[0.98] transition-all text-background font-heading text-lg cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent shadow-sm shadow-black/5 flex items-center justify-center gap-2 group/btn"
                       >
                         Scale Fast — Get Growth
                         <span className="group-hover/btn:translate-x-2 transition-transform">
@@ -392,8 +392,8 @@ export function Pricing() {
 
         {/* Agency */}
         <div className="h-fit">
-          <div className="h-full flex flex-col transition-all duration-500 hover:-translate-y-2 hover:shadow-2xl hover:shadow-foreground/5 hover:z-20 relative rounded-[24px] group">
-            <div className="absolute inset-0 bg-linear-to-b from-foreground/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 rounded-[24px] pointer-events-none" />
+          <div className="h-full flex flex-col transition-all duration-500 hover:-translate-y-2 hover:shadow-2xl hover:shadow-foreground/5 hover:z-20 relative rounded-3xl group">
+            <div className="absolute inset-0 bg-linear-to-b from-foreground/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 rounded-3xl pointer-events-none" />
             <BorderGlow
               backgroundColor="var(--background)"
               glowColor="220 100% 60%"
@@ -478,7 +478,7 @@ export function Pricing() {
                   ].map((item, i) => (
                     <li
                       key={i}
-                      className={`flex gap-3 items-start py-2.25 px-2 -mx-2 rounded-xl hover:bg-foreground/3 transition-all duration-200 group/item cursor-default`}
+                      className="flex gap-3 items-start py-2.25 px-2 -mx-2 rounded-xl hover:bg-foreground/3 transition-all duration-200 group/item cursor-default"
                     >
                       <div
                         className={`shrink-0 w-6.5 h-6.5 rounded-lg flex items-center justify-center transition-all duration-200 ${item.bonus ? "bg-amber-500/10 text-amber-600 dark:text-amber-400 ring-1 ring-amber-500/20 group-hover/item:bg-amber-500/15" : item.highlight ? "bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 ring-1 ring-emerald-500/20 group-hover/item:bg-emerald-500/15" : "bg-foreground/4 text-muted group-hover/item:text-foreground group-hover/item:bg-foreground/8 ring-1 ring-white/5"}`}
@@ -500,7 +500,7 @@ export function Pricing() {
                   >
                     <button
                       aria-label="Get Agency plan for $997"
-                      className="w-full py-3 rounded-full border border-border/50 bg-foreground/5 hover:bg-foreground/10 active:scale-[0.98] transition-all text-foreground font-heading font-bold text-lg cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent shadow-sm shadow-black/5 flex items-center justify-center gap-2 group/btn"
+                      className="w-full py-3 rounded-xl leading-none border border-border/50 bg-foreground/5 hover:bg-foreground/10 active:scale-[0.98] transition-all text-foreground font-heading font-bold text-lg cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent shadow-sm shadow-black/5 flex items-center justify-center gap-2 group/btn"
                     >
                       Empower Your Team
                       <span className="group-hover/btn:translate-x-2 transition-transform">
@@ -605,9 +605,9 @@ export function Pricing() {
                   <MagneticButton>
                     <button
                       aria-label="Book consulting call for $101"
-                      className="w-full px-6 py-3 rounded-full border border-border bg-linear-to-r from-accent to-purple-600 active:scale-[0.98] transition-all text-background font-heading font-bold text-lg cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent shadow-sm shadow-black/5 flex items-center justify-center gap-2 group/btn"
+                      className="w-full px-6 py-3 rounded-xl leading-none border border-border bg-linear-to-r from-accent to-purple-600 active:scale-[0.98] transition-all text-background font-heading font-bold text-lg cursor-pointer focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent shadow-sm shadow-black/5 flex items-center justify-center gap-2 group/btn"
                     >
-                      <span className="flex items-center gap-1.5 cursor-pointer">
+                      <span className="flex items-center gap-1.5 leading-none cursor-pointer">
                         Book Your Call <PhoneCall className="w-4 h-4" />
                       </span>
                     </button>
@@ -639,7 +639,7 @@ export function Pricing() {
             Compare Plans & Custom Builds
           </h3>
         </div>
-        <table className="w-full text-left border-collapse min-w-[800px]">
+        <table className="w-full text-left border-collapse min-w-200">
           <thead>
             <tr>
               <th className="p-4 border-b border-border/50 text-muted font-medium w-1/4">

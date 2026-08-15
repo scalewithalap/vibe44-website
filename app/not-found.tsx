@@ -87,7 +87,7 @@ export default function NotFound() {
             <MagneticButton>
               <Link
                 href="/"
-                className="group text-sm md:text-base relative bg-accent border border-accent text-background px-6 py-3 font-heading font-semibold rounded-full overflow-hidden transition-all duration-300 hover:-translate-y-0.5 hover:scale-105 hover:shadow-xl hover:shadow-foreground/10 flex items-center justify-center gap-2 cursor-pointer w-full sm:w-auto"
+                className="group text-sm md:text-base relative bg-accent border border-accent text-background px-6 py-3 font-heading font-semibold rounded-xl leading-none overflow-hidden transition-all duration-300 hover:-translate-y-0.5 hover:scale-105 hover:shadow-xl hover:shadow-foreground/10 flex items-center justify-center gap-2 cursor-pointer w-full sm:w-auto"
               >
                 <Home className="w-4 h-4" />
                 Go Back Home
@@ -98,7 +98,7 @@ export default function NotFound() {
             <MagneticButton>
               <Link
                 href="/docs"
-                className="group relative text-sm md:text-base px-6 py-3 font-heading font-semibold rounded-full cursor-pointer overflow-hidden flex items-center justify-center gap-2 transition-all duration-300 hover:-translate-y-0.5 hover:scale-105 hover:shadow-xl hover:shadow-foreground/10 active:scale-95 border border-foreground/35 bg-background/5 hover:bg-background/50 hover:border-accent/80 backdrop-blur-xl text-foreground w-full sm:w-auto"
+                className="group relative text-sm md:text-base px-6 py-3 font-heading font-semibold rounded-xl leading-none cursor-pointer overflow-hidden flex items-center justify-center gap-2 transition-all duration-300 hover:-translate-y-0.5 hover:scale-105 hover:shadow-xl hover:shadow-foreground/10 active:scale-95 border border-foreground/35 bg-background/5 hover:bg-background/50 hover:border-accent/80 backdrop-blur-xl text-foreground w-full sm:w-auto"
               >
                 <HelpCircle className="w-4 h-4 group-hover:text-accent transition-colors duration-200" />
                 Explore the Docs

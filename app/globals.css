@@ -717,6 +717,8 @@ aside .flex.items-center.border.bg-fd-secondary\/50.pe-0 > * {
 ::view-transition-new(root) {
   animation: none;
   mix-blend-mode: normal;
+  will-change: clip-path;
+  transform: translateZ(0);
 }
 ::view-transition-old(root) {
   z-index: 1;

@@ -391,7 +391,7 @@ export function PartnerApplicationModal({
             <button
               onClick={onClose}
               disabled={loading}
-              className="p-1.5 rounded-lg border border-border/50 text-muted hover:text-accent hover:border-accent/40 active:scale-95 transition-all cursor-pointer"
+              className="p-1.5 rounded-xl leading-none border border-border/50 text-muted hover:text-accent hover:border-accent/40 active:scale-95 transition-all cursor-pointer"
             >
               <X className="w-5 h-5" />
             </button>
@@ -452,7 +452,7 @@ export function PartnerApplicationModal({
                   <div className="pt-4 w-full max-w-sm">
                     <button
                       onClick={onClose}
-                      className="w-full py-3.5 bg-accent text-background font-heading font-bold rounded-full active:scale-[0.98] transition-all hover:bg-accent/95 shadow-md shadow-accent/20 cursor-pointer"
+                      className="w-full py-3.5 bg-accent text-background font-heading font-bold rounded-xl leading-none active:scale-[0.98] transition-all hover:bg-accent/95 shadow-md shadow-accent/20 cursor-pointer"
                     >
                       Awesome, Thank You!
                     </button>
@@ -897,7 +897,7 @@ export function PartnerApplicationModal({
                           }
                           rows={3}
                           placeholder="I plan to create an in-depth video course on shipping dynamic AI apps with Next.js and showcase Vibe44 as the boilerplate. I will also promote it in my weekly dev newsletter..."
-                          className={`w-full px-4 py-3 rounded-xl border bg-background/50 focus:ring-1 focus:outline-none transition-all placeholder:text-muted/40 font-body text-md min-h-[90px] ${
+                          className={`w-full px-4 py-3 rounded-xl border bg-background/50 focus:ring-1 focus:outline-none transition-all placeholder:text-muted/40 font-body text-md min-h-22.5 ${
                             errors.promotePlan
                               ? "border-rose-500/50 focus:border-rose-500 focus:ring-rose-500"
                               : "border-border/80 dark:border-muted/20 focus:border-accent focus:ring-accent"
@@ -1010,7 +1010,7 @@ export function PartnerApplicationModal({
                             }
                             rows={2}
                             placeholder="I drove over $5k in revenue for Supabase's launch event, and generated 200+ affiliate sales for a React template course last year."
-                            className="w-full px-4 py-3 rounded-xl border border-border/80 dark:border-muted/20 bg-background/50 focus:border-accent focus:ring-1 focus:ring-accent focus:outline-none transition-all placeholder:text-muted/40 font-body text-md min-h-[70px]"
+                            className="w-full px-4 py-3 rounded-xl border border-border/80 dark:border-muted/20 bg-background/50 focus:border-accent focus:ring-1 focus:ring-accent focus:outline-none transition-all placeholder:text-muted/40 font-body text-md min-h-17.5"
                           />
                         </div>
                       )}
@@ -1083,7 +1083,7 @@ export function PartnerApplicationModal({
                           }
                           rows={2}
                           placeholder="I am really excited about Vibe44's agent-native approach and look forward to building cool applications with it!"
-                          className="w-full px-4 py-3 rounded-xl border border-border/80 dark:border-muted/20 bg-background/50 focus:border-accent focus:ring-1 focus:ring-accent focus:outline-none transition-all placeholder:text-muted/40 font-body text-md min-h-[70px]"
+                          className="w-full px-4 py-3 rounded-xl border border-border/80 dark:border-muted/20 bg-background/50 focus:border-accent focus:ring-1 focus:ring-accent focus:outline-none transition-all placeholder:text-muted/40 font-body text-md min-h-17.5"
                         />
                       </div>
                     </motion.div>
@@ -1102,7 +1102,7 @@ export function PartnerApplicationModal({
                     type="button"
                     disabled={loading}
                     onClick={handleBack}
-                    className="flex items-center gap-1.5 px-4 py-2.5 text-sm sm:text-md font-heading font-semibold border border-border/80 dark:border-muted/20 text-muted rounded-full hover:text-foreground hover:bg-foreground/2 active:scale-95 transition-all cursor-pointer disabled:opacity-50"
+                    className="flex items-center gap-1.5 px-4 py-2.5 text-sm sm:text-md font-heading font-semibold border border-border/80 dark:border-muted/20 text-muted rounded-xl leading-none hover:text-foreground hover:bg-foreground/2 active:scale-95 transition-all cursor-pointer disabled:opacity-50"
                   >
                     <ChevronLeft className="w-4 h-4" />
                     Back
@@ -1115,7 +1115,7 @@ export function PartnerApplicationModal({
                   type="button"
                   onClick={onClose}
                   disabled={loading}
-                  className="px-4 py-2.5 text-sm sm:text-md font-heading font-semibold text-muted hover:text-foreground active:scale-95 transition-all cursor-pointer"
+                  className="px-4 py-2.5 text-sm sm:text-md font-heading font-semibold text-muted hover:text-foreground active:scale-95 transition-all cursor-pointer rounded-xl leading-none"
                 >
                   Cancel
                 </button>
@@ -1124,7 +1124,7 @@ export function PartnerApplicationModal({
                   <button
                     type="button"
                     onClick={handleNext}
-                    className="flex items-center gap-1.5 px-5 py-2.5 text-sm sm:text-md font-heading font-semibold bg-accent text-background rounded-full active:scale-[0.98] transition-all hover:bg-accent/90 shadow-md shadow-accent/10 cursor-pointer"
+                    className="flex items-center gap-1.5 px-5 py-2.5 text-sm sm:text-md font-heading font-semibold bg-accent text-background rounded-xl leading-none active:scale-[0.98] transition-all hover:bg-accent/90 shadow-md shadow-accent/10 cursor-pointer"
                   >
                     Next
                     <ChevronRight className="w-4 h-4" />
@@ -1134,7 +1134,7 @@ export function PartnerApplicationModal({
                     type="submit"
                     form="partner-application-form"
                     disabled={loading}
-                    className="flex items-center gap-2 px-6 py-2.5 text-sm sm:text-md font-heading font-bold bg-accent text-background rounded-full active:scale-[0.98] transition-all hover:bg-accent/90 shadow-md shadow-accent/20 cursor-pointer disabled:opacity-80"
+                    className="flex items-center gap-2 px-6 py-2.5 text-sm sm:text-md font-heading font-bold bg-accent text-background rounded-xl leading-none active:scale-[0.98] transition-all hover:bg-accent/90 shadow-md shadow-accent/20 cursor-pointer disabled:opacity-80"
                   >
                     {loading ? (
                       <>

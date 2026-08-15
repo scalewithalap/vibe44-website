@@ -145,7 +145,7 @@ export function NewsletterForm() {
           status === "invalid" ||
           !email
         }
-        className="w-full bg-accent text-background font-heading font-medium py-2.5 rounded-full hover:bg-foreground/90 active:scale-[0.98] transition-all text-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-background disabled:opacity-70 disabled:cursor-not-allowed flex items-center justify-center gap-2"
+        className="w-full bg-accent text-background font-heading font-medium py-2.5 rounded-xl leading-none hover:bg-foreground/90 active:scale-[0.98] transition-all text-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-background disabled:opacity-70 disabled:cursor-not-allowed flex items-center justify-center gap-2"
       >
         {status === "submitting" ? (
           <>

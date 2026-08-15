@@ -54,10 +54,10 @@ export function Pain() {
   return (
     <section className="relative py-8 md:py-12 px-2 md:px-28 max-w-8xl mx-auto overflow-hidden">
       <div className="text-center mb-6 md:mb-8 mx-auto">
-        <h3 className="text-xs md:text-sm font-heading text-muted mb-2 md:mb-3 tracking-widest uppercase flex items-center justify-center gap-2">
+        <p className="text-xs md:text-sm font-heading text-muted mb-2 md:mb-3 tracking-widest uppercase flex items-center justify-center gap-2">
           <span className="w-2 h-2 md:w-2.5 md:h-2.5 rounded-full bg-orange-600 dark:bg-orange-400 animate-pulse shadow-[0_0_8px_rgba(249,115,22,0.5)]" />
           THE REAL COST
-        </h3>
+        </p>
         <h2 className="text-2xl sm:text-4xl md:text-5xl font-heading mb-2 leading-[1.05] font-semibold max-w-full mx-auto px-4">
           <ShinyText
             text="12 Weeks of Grunt Work!"
@@ -119,9 +119,9 @@ export function Pain() {
                     aria-hidden="true"
                   />
                   <div className="w-full mb-0 md:mb-6">
-                    <h4 className="text-2xl md:text-3xl font-heading font-semibold text-accent md:mb-2">
+                    <h3 className="text-2xl md:text-3xl font-heading font-semibold text-accent md:mb-2">
                       The Opportunity Cost
-                    </h4>
+                    </h3>
                     <p className="text-muted text-lg leading-relaxed hidden md:inline font-body">
                       At $75/hr (mid-senior US rate), 12 weeks burns{" "}
                       <strong className="text-foreground font-heading">

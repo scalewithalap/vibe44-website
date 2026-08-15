@@ -142,13 +142,13 @@ export function WhyVibe44() {
   return (
     <section className="relative py-8 md:py-12 px-2 md:px-28 max-w-8xl mx-auto overflow-hidden">
       {/* Background Glow */}
-      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-accent/5 rounded-full blur-[120px] pointer-events-none -z-10" />
+      <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-200 h-200 bg-accent/5 rounded-full blur-[120px] pointer-events-none -z-10" />
 
       <div className="text-center mb-6 md:mb-8 mx-auto flex flex-col items-center">
-        <h3 className="text-xs md:text-sm font-heading text-muted mb-2 md:mb-3 tracking-widest uppercase flex items-center justify-center gap-2">
+        <p className="text-xs md:text-sm font-heading text-muted mb-2 md:mb-3 tracking-widest uppercase flex items-center justify-center gap-2">
           <span className="w-2 h-2 md:w-2.5 md:h-2.5 rounded-full bg-orange-600 dark:bg-orange-400 animate-pulse shadow-[0_0_8px_rgba(249,115,22,0.5)]" />
           THE VIBE44 ADVANTAGE
-        </h3>
+        </p>
         <h2 className="text-3xl sm:text-4xl md:text-5xl font-heading mb-2 leading-[1.05] font-semibold px-2">
           <ShinyText text="Built for Builders." className="text-foreground" />{" "}
           <span className="md:hidden inline">
@@ -183,9 +183,9 @@ export function WhyVibe44() {
                   >
                     <Icon className="w-6 h-6" />
                   </div>
-                  <h4 className="text-xl font-heading font-semibold mb-1.5 md:mb-3 text-foreground">
+                  <h3 className="text-xl font-heading font-semibold mb-1.5 md:mb-3 text-foreground">
                     {usp.title}
-                  </h4>
+                  </h3>
                   <p className="text-muted text-md font-body leading-relaxed">
                     {usp.desc}
                   </p>
@@ -209,10 +209,10 @@ export function WhyVibe44() {
 
             {/* Manifest Header */}
             <div className="text-center mb-4 md:mb-8 relative z-10 mt-2 md:mt-4">
-              <h4 className="text-3xl sm:text-4xl md:text-5xl font-heading font-semibold mb-2 px-4 md:px-2">
+              <h3 className="text-3xl sm:text-4xl md:text-5xl font-heading font-semibold mb-2 px-4 md:px-2">
                 Everything Ships on{" "}
                 <span className="text-gradient">Day One.</span>
-              </h4>
+              </h3>
               <p className="text-muted text-sm leading-snug md:text-lg font-body mx-auto max-w-full sm:max-w-xl md:max-w-3xl">
                 One license. One codebase. Every module listed below is
                 included, tested & production ready — no add-ons, no upsells.

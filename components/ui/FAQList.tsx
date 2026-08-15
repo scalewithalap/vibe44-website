@@ -15,7 +15,7 @@ export function FAQList({ faqs }: { faqs: { question: string; answer: string }[]
         >
           <button
             onClick={() => setOpenIndex(openIndex === i ? null : i)}
-            className="w-full px-3.5 md:px-6 py-2.5 md:py-4 text-left grid grid-cols-[1fr_auto] hover:text-accent/80 gap-4 items-center focus:outline-none focus-visible:ring-2 focus-visible:ring-accent cursor-pointer group active:scale-[0.99] transition-transform"
+            className="w-full px-3.5 md:px-6 py-2.5 md:py-4 text-left grid grid-cols-[1fr_auto] hover:text-accent/80 gap-4 items-center focus:outline-none focus-visible:ring-2 focus-visible:ring-accent cursor-pointer group active:scale-[0.99] transition-transform rounded-xl leading-none"
             aria-expanded={openIndex === i}
             aria-controls={`faq-answer-${i}`}
           >
@@ -25,7 +25,7 @@ export function FAQList({ faqs }: { faqs: { question: string; answer: string }[]
               {faq.question}
             </span>
             <div
-              className={`w-8 h-8 rounded-full flex items-center justify-center border transition-all duration-300 ${openIndex === i ? "bg-accent/10 border-accent/30 text-accent rotate-180" : "border-border/50 text-muted"}`}
+              className={`w-8 h-8 rounded-xl leading-none flex items-center justify-center border transition-all duration-300 ${openIndex === i ? "bg-accent/10 border-accent/30 text-accent rotate-180" : "border-border/50 text-muted"}`}
             >
               <svg
                 className="w-4 h-4"
