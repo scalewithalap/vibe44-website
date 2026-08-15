@@ -13,11 +13,12 @@ export async function GET() {
 > Vibe44 is a full-stack SaaS/AaaS boilerplate infra designed for solo builders, teams, and agencies to ship high-performance AI-powered products in a weekend.
 
 ## Details
-- **Tech Stack**: Next.js (App Router), Radix UI, Framer Motion, Tailwind CSS.
-- **AI Integration**: AI Chat, RAG Pipelines, ElevenLabs Voice capabilities.
-- **Affiliate & Auth**: Built-in affiliate tracking, RBAC, Multi-Tenancy.
-- **Supported Payment Gateways**: Stripe, LemonSqueezy, Creem, Razorpay, Dodo.
-- **E2E & Security**: Full Playwright test suite, pre-packaged OWASP security compliance audits.
+- **Tech Stack**: Next.js 16 (App Router), React 19, TypeScript, Tailwind CSS v4, Motion (Framer Motion), Radix UI.
+- **Database & Auth**: Supabase Auth (SSR, MFA, Row-Level Security), Drizzle ORM / PostgreSQL.
+- **AI Integration**: AI Chat, RAG Pipelines, ElevenLabs Voice capabilities, Google GenAI SDK.
+- **Universal Payment Adapter**: Switch between Stripe, Polar, Lemon Squeezy, Creem, and Dodo Payments via one environment variable.
+- **Affiliate & Growth**: Built-in affiliate tracking (44% commission system), RBAC, Multi-Tenancy.
+- **Developer Tools**: Public MCP Server (\`/mcp\`), Graphify visual code topology, 900+ test suite, OWASP security hardening.
 
 ## Links
 - [Full Documentation](/llms-full.txt): Complete, concatenated, single-page markdown reference of all documentation files for deep LLM scanning and context injection.
@@ -26,6 +27,7 @@ export async function GET() {
 - [Getting Started](/docs/getting-started): Setup and installation instructions (Node 20+, Supabase schema setup, setup-wizard details).
 - [Architecture & DB](/docs/architecture/architecture): Details on database models, layout styling standards, theme customizer details.
 - [AI Readiness](/docs/ai/ai-agent-readiness): How to prepare your codebase for automated agent codegen, styling rules, Claude integration.
+- [Partner Program](/partner-program): Join the 44% recurring lifetime commission affiliate program.
 - [Contact Support](/contact): Inquiries and direct developer support.
 
 ## Blog Articles

@@ -75,8 +75,37 @@ export async function generateMetadata(props: {
   const page = docsSource.getPage(params.slug);
   if (!page) notFound();
 
+  const docUrl = `https://vibe44.com${page.url}`;
+
   return {
-    title: page.data.title,
+    title: `${page.data.title} — Vibe44 Documentation`,
     description: page.data.description,
+    alternates: {
+      canonical: docUrl,
+    },
+    openGraph: {
+      title: `${page.data.title} — Vibe44 Documentation`,
+      description: page.data.description,
+      type: "article",
+      url: docUrl,
+      siteName: "Vibe44",
+      images: [
+        {
+          url: "/og.webp",
+          width: 1200,
+          height: 630,
+          alt: `${page.data.title} — Vibe44 Documentation`,
+          type: "image/webp",
+        },
+      ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      site: "@scalewithalap",
+      creator: "@scalewithalap",
+      title: `${page.data.title} — Vibe44 Documentation`,
+      description: page.data.description,
+      images: ["/og.webp"],
+    },
   };
 }

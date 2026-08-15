@@ -3,9 +3,38 @@ import Link from "next/link";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Terms of Service - Vibe44",
+  title: "Terms of Service — Vibe44",
   description:
-    "Terms and conditions governing the use of Vibe44 products and services.",
+    "Terms and conditions governing the use of Vibe44 products, commercial licenses, and services.",
+  alternates: {
+    canonical: "https://vibe44.com/terms-of-service",
+  },
+  openGraph: {
+    title: "Terms of Service — Vibe44",
+    description:
+      "Terms and conditions governing the use of Vibe44 products, commercial licenses, and services.",
+    url: "https://vibe44.com/terms-of-service",
+    type: "website",
+    siteName: "Vibe44",
+    images: [
+      {
+        url: "/og.webp",
+        width: 1200,
+        height: 630,
+        alt: "Terms of Service — Vibe44",
+        type: "image/webp",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    site: "@scalewithalap",
+    creator: "@scalewithalap",
+    title: "Terms of Service — Vibe44",
+    description:
+      "Terms and conditions governing the use of Vibe44 products and services.",
+    images: ["/og.webp"],
+  },
 };
 
 export default function TermsOfServicePage() {

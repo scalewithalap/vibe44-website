@@ -9,8 +9,37 @@ import { LogoMarquee } from "@/components/sections/LogoMarquee";
 import { SectionWrapper } from "@/components/ui/SectionWrapper";
 
 export const metadata = {
-  title: "Contact Us | Vibe44",
-  description: "Get in touch with the Vibe44 team.",
+  title: "Contact & Support — Vibe44",
+  description:
+    "Get in touch with the Vibe44 team for licensing, enterprise inquiries, architecture advice, or custom feature assistance.",
+  alternates: {
+    canonical: "https://vibe44.com/contact",
+  },
+  openGraph: {
+    title: "Contact & Support — Vibe44",
+    description:
+      "Get in touch with the Vibe44 team for licensing, architecture questions, or direct founder support.",
+    url: "https://vibe44.com/contact",
+    type: "website",
+    siteName: "Vibe44",
+    images: [
+      {
+        url: "/og.webp",
+        width: 1200,
+        height: 630,
+        alt: "Contact & Support — Vibe44",
+        type: "image/webp",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    site: "@scalewithalap",
+    creator: "@scalewithalap",
+    title: "Contact & Support — Vibe44",
+    description: "Get in touch with the Vibe44 team.",
+    images: ["/og.webp"],
+  },
 };
 
 export default function ContactPage() {

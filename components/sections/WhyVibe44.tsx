@@ -128,7 +128,7 @@ const MANIFEST_CATEGORIES = [
   {
     category: "DX & Quality",
     items: [
-      "900 automated tests",
+      "900+ automated tests",
       "CI/CD pipeline",
       "55+ Shadcn components",
       "Dark mode ready",

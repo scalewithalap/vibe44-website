@@ -92,7 +92,7 @@ export function FooterCta() {
                 { color: "bg-accent", label: "5 Payment Providers" },
                 { color: "bg-pink-500", label: "6 AI & Voice Providers" },
                 { color: "bg-accent", label: "17 Admin Modules" },
-                { color: "bg-green-500", label: "900 Passing Tests" },
+                { color: "bg-green-500", label: "900+ Passing Tests" },
                 { color: "bg-accent", label: "9 Analytics Providers" },
               ].map((stat, i) => (
                 <span key={i} className="flex items-center gap-2">

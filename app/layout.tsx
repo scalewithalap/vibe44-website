@@ -22,35 +22,91 @@ const fontBody = DM_Sans({
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://vibe44.com"),
-  title: "Ship Your AI SaaS in Days - Vibe44",
+  title: {
+    default: "Vibe44 — The 100% Agent-Native Next.js SaaS Boilerplate",
+    template: "%s | Vibe44",
+  },
   description:
-    "Stop building the same boring infra! Build the features that pay & ship in a weekend. Vibe44 is the 100% agent-native Next.js boilerplate that gives you everything you need to ship high-performance SaaS & AI-powered products fast.",
+    "The 100% agent-native Next.js starter kit to launch your AI SaaS or Startup and hit your first revenue milestone faster. Built on Next.js 16, Supabase, Drizzle ORM, and a Universal Payment Core.",
   keywords: [
     "Next.js boilerplate",
-    "SaaS starter kit",
     "AI SaaS boilerplate",
-    "React SaaS template",
+    "Next.js 16 starter kit",
+    "Agent-native boilerplate",
+    "SaaS starter kit",
+    "React 19 boilerplate",
     "Vibe44",
-    "SaaS boilerplates",
     "AaaS boilerplate",
-    "Next.js SaaS boilerplate",
-    "AaaS starter kit",
-    "AI SaaS starter kit",
+    "Universal Payment Adapter",
+    "Graphify knowledge graph",
+    "Supabase Auth RLS",
+    "Drizzle ORM SaaS",
+    "Model Context Protocol",
+    "MCP server Next.js",
   ],
+  authors: [{ name: "Alap Putatunda", url: "https://scalewithalap.com" }],
+  creator: "Alap Putatunda",
+  publisher: "Scale with Alap",
+  formatDetection: {
+    email: false,
+    address: false,
+    telephone: false,
+  },
+  alternates: {
+    canonical: "https://vibe44.com",
+    types: {
+      "text/plain": "https://vibe44.com/llms.txt",
+    },
+  },
   openGraph: {
     type: "website",
     locale: "en_US",
     url: "https://vibe44.com",
-    title: "Vibe44 - The agent-native Next.js SaaS Boilerplate",
-    description:
-      "Ship your AI SaaS in days, not months. The ultimate agent-native Next.js boilerplate.",
     siteName: "Vibe44",
+    title: "Vibe44 — The 100% Agent-Native Next.js SaaS Boilerplate",
+    description:
+      "Ship your AI SaaS this weekend. Stop building boring infra from scratch — Vibe44 provides production-ready Auth, Universal Payments, AI Chat + RAG, Voice, and a built-in MCP server.",
+    images: [
+      {
+        url: "/og.webp",
+        width: 1200,
+        height: 630,
+        alt: "Vibe44 — Ship Your SaaS this Weekend. 100% Agent-Native Next.js Boilerplate",
+        type: "image/webp",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Vibe44 - The agent-native Next.js Boilerplate",
+    site: "@scalewithalap",
+    creator: "@scalewithalap",
+    title: "Vibe44 — The 100% Agent-Native Next.js SaaS Boilerplate",
     description:
-      "Ship your AI SaaS in days, not months. The ultimate agent-native Next.js boilerplate.",
+      "Ship your AI SaaS this weekend. Production-ready Auth, Universal Payments, AI Chat + RAG, Voice, and built-in MCP Server.",
+    images: [
+      {
+        url: "/og.webp",
+        alt: "Vibe44 — Ship Your SaaS this Weekend",
+      },
+    ],
+  },
+  icons: {
+    icon: [
+      { url: "/favicon.ico" },
+      { url: "/logo-light.png", sizes: "192x192", type: "image/png" },
+    ],
+    apple: [{ url: "/logo-light.png", sizes: "180x180", type: "image/png" }],
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-video-preview": -1,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+    },
   },
 };
 
@@ -59,12 +115,37 @@ export default function RootLayout({
 }: {
   children: React.ReactNode;
 }) {
-  const jsonLd = {
+  const organizationJsonLd = {
     "@context": "https://schema.org",
     "@type": "Organization",
     name: "Vibe44",
+    legalName: "Scale with Alap",
     url: "https://vibe44.com",
     logo: "https://vibe44.com/logo-light.png",
+    image: "https://vibe44.com/og.webp",
+    founder: {
+      "@type": "Person",
+      name: "Alap Putatunda",
+      url: "https://scalewithalap.com",
+    },
+    sameAs: [
+      "https://x.com/scalewithalap",
+      "https://github.com/scalewithalap",
+      "https://www.linkedin.com/in/scalewithalap",
+      "https://www.youtube.com/@scalewithalap",
+    ],
+  };
+
+  const websiteJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    name: "Vibe44",
+    url: "https://vibe44.com",
+    potentialAction: {
+      "@type": "SearchAction",
+      target: "https://vibe44.com/docs?q={search_term_string}",
+      "query-input": "required name=search_term_string",
+    },
   };
 
   return (
@@ -77,7 +158,9 @@ export default function RootLayout({
       <head>
         <script
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify([organizationJsonLd, websiteJsonLd]),
+          }}
         />
         <script
           dangerouslySetInnerHTML={{
@@ -96,11 +179,7 @@ export default function RootLayout({
         className="bg-background text-foreground font-body antialiased selection:bg-blue-500/30 overflow-x-clip relative"
         suppressHydrationWarning
       >
-        <ThemeProvider
-          attribute="class"
-          defaultTheme="dark"
-          enableSystem
-        >
+        <ThemeProvider attribute="class" defaultTheme="dark" enableSystem>
           <SmoothScrollProvider>
             <Tooltip.Provider delayDuration={0}>
               <Preloader />

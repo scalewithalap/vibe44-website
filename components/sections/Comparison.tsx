@@ -59,7 +59,7 @@ export function Comparison() {
     },
     {
       name: "Test Coverage",
-      vibe: "900 tests included.",
+      vibe: "900+ unit tests included.",
       build: "Ongoing (your backlog).",
       other: "Minimal or none.",
     },

@@ -13,11 +13,11 @@
     "watch": "tsc -w"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.29.0",
-    "zod": "^3.23.8"
+    "@modelcontextprotocol/sdk": "^1.30.0",
+    "zod": "^4.4.3"
   },
   "devDependencies": {
-    "@types/node": "^20.19.40",
-    "typescript": "^5.4.5"
+    "@types/node": "^26.2.0",
+    "typescript": "^7.0.2"
   }
 }

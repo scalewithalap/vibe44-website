@@ -3,9 +3,38 @@ import Link from "next/link";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Cookie Policy - Vibe44",
+  title: "Cookie Policy — Vibe44",
   description:
     "Learn about the cookies Vibe44 uses, how to manage them, and your choices under GDPR and ePrivacy regulations.",
+  alternates: {
+    canonical: "https://vibe44.com/cookie-policy",
+  },
+  openGraph: {
+    title: "Cookie Policy — Vibe44",
+    description:
+      "Learn about the cookies Vibe44 uses, how to manage them, and your choices under GDPR and ePrivacy regulations.",
+    url: "https://vibe44.com/cookie-policy",
+    type: "website",
+    siteName: "Vibe44",
+    images: [
+      {
+        url: "/og.webp",
+        width: 1200,
+        height: 630,
+        alt: "Cookie Policy — Vibe44",
+        type: "image/webp",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    site: "@scalewithalap",
+    creator: "@scalewithalap",
+    title: "Cookie Policy — Vibe44",
+    description:
+      "Learn about the cookies Vibe44 uses, how to manage them, and your choices under GDPR and ePrivacy regulations.",
+    images: ["/og.webp"],
+  },
 };
 
 export default function CookiePolicyPage() {

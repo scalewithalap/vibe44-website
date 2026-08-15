@@ -649,770 +649,1208 @@
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\app\\error.tsx": {
     "mtime": 1786814969.603155,
-    "seen": 1786817536.217984,
+    "seen": 1786828668.9071488,
     "ast_hash": "530eb49ea7bb6bafb3be00dfd5afcae5",
     "semantic_hash": "530eb49ea7bb6bafb3be00dfd5afcae5"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\app\\not-found.tsx": {
     "mtime": 1786814977.5193627,
-    "seen": 1786817536.2179883,
+    "seen": 1786828668.9071548,
     "ast_hash": "5fdf3271f1f179d6f03047c905f4ff81",
     "semantic_hash": "5fdf3271f1f179d6f03047c905f4ff81"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\app\\partner-program\\page.tsx": {
     "mtime": 1786814959.5929134,
-    "seen": 1786817536.21799,
+    "seen": 1786828668.907157,
     "ast_hash": "671e04575d19587708e4de3dae46eeb2",
     "semantic_hash": "671e04575d19587708e4de3dae46eeb2"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\components\\blog\\BlogIndex.tsx": {
     "mtime": 1786815151.3710644,
-    "seen": 1786817536.2179909,
+    "seen": 1786828668.9071662,
     "ast_hash": "1df998734d746a7969039698a3254866",
     "semantic_hash": "1df998734d746a7969039698a3254866"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\components\\blog\\BlogShare.tsx": {
     "mtime": 1786814888.9111545,
-    "seen": 1786817536.2179925,
+    "seen": 1786828668.9071674,
     "ast_hash": "326ef47a9bccdbfc9faab4a0ef9f6cda",
     "semantic_hash": "326ef47a9bccdbfc9faab4a0ef9f6cda"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\components\\layout\\Footer.tsx": {
     "mtime": 1786816573.349149,
-    "seen": 1786817536.2179935,
+    "seen": 1786828668.9071717,
     "ast_hash": "899513eb4619bada3a7d24c657e9e026",
     "semantic_hash": "899513eb4619bada3a7d24c657e9e026"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\components\\layout\\Header.tsx": {
     "mtime": 1786814812.9561512,
-    "seen": 1786817536.2179945,
+    "seen": 1786828668.907173,
     "ast_hash": "8837c7c8f2da6a8a6f3a6cd3317763ef",
     "semantic_hash": "8837c7c8f2da6a8a6f3a6cd3317763ef"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\components\\providers\\SmoothScrollProvider.tsx": {
     "mtime": 1786817234.116892,
-    "seen": 1786817536.2179954,
+    "seen": 1786828668.9071755,
     "ast_hash": "cdee9c336649d5aa691aa068ca3e65f8",
     "semantic_hash": "cdee9c336649d5aa691aa068ca3e65f8"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\components\\sections\\Comparison.tsx": {
-    "mtime": 1786801939.2237759,
-    "seen": 1786817536.2179964,
-    "ast_hash": "adacf5f479ef7b8ff8eac9c871ab6cc0",
-    "semantic_hash": "adacf5f479ef7b8ff8eac9c871ab6cc0"
+    "mtime": 1786827809.0276842,
+    "seen": 1786828668.9071767,
+    "ast_hash": "06cbe6af51a66319a707e535303cb32a",
+    "semantic_hash": "06cbe6af51a66319a707e535303cb32a"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\components\\sections\\Contact.tsx": {
     "mtime": 1786814810.5812547,
-    "seen": 1786817536.2179973,
+    "seen": 1786828668.9071774,
     "ast_hash": "3bf1a7ed4cc650cf5d384b5f098b8808",
     "semantic_hash": "3bf1a7ed4cc650cf5d384b5f098b8808"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\components\\sections\\FAQ.tsx": {
     "mtime": 1786801947.5531473,
-    "seen": 1786817536.217998,
+    "seen": 1786828668.9071784,
     "ast_hash": "c273fe22253a29158cf2cff7139fed97",
     "semantic_hash": "c273fe22253a29158cf2cff7139fed97"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\components\\sections\\Features.tsx": {
     "mtime": 1786801952.2154028,
-    "seen": 1786817536.2179992,
+    "seen": 1786828668.9071796,
     "ast_hash": "06321a394dff4bac0aa2db7bb99a527e",
     "semantic_hash": "06321a394dff4bac0aa2db7bb99a527e"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\components\\sections\\FooterCta.tsx": {
-    "mtime": 1786815256.475381,
-    "seen": 1786817536.218,
-    "ast_hash": "58d7276db4e3bd8fc9047d5ebc4e2f41",
-    "semantic_hash": "58d7276db4e3bd8fc9047d5ebc4e2f41"
+    "mtime": 1786827800.088579,
+    "seen": 1786828668.9071805,
+    "ast_hash": "cef863353396930d747593ac78ef7c17",
+    "semantic_hash": "cef863353396930d747593ac78ef7c17"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\components\\sections\\Founder.tsx": {
     "mtime": 1786815454.8241103,
-    "seen": 1786817536.218001,
+    "seen": 1786828668.9071815,
     "ast_hash": "7839e331cbdc3397b02ad5e7889ad056",
     "semantic_hash": "7839e331cbdc3397b02ad5e7889ad056"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\components\\sections\\Hero.tsx": {
     "mtime": 1786814549.2651262,
-    "seen": 1786817536.2180018,
+    "seen": 1786828668.9071827,
     "ast_hash": "5cd4999d98a7adcb90933b939c99e3d7",
     "semantic_hash": "5cd4999d98a7adcb90933b939c99e3d7"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\components\\sections\\HowItWorks.tsx": {
     "mtime": 1786801843.0020044,
-    "seen": 1786817536.2180028,
+    "seen": 1786828668.9071834,
     "ast_hash": "1857b0b84d48f1e52f54aa410e9fa794",
     "semantic_hash": "1857b0b84d48f1e52f54aa410e9fa794"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\components\\sections\\LogoMarquee.tsx": {
     "mtime": 1786801962.700978,
-    "seen": 1786817536.2180037,
+    "seen": 1786828668.9071844,
     "ast_hash": "0b961c3aef858b45bcf9011c86d494a7",
     "semantic_hash": "0b961c3aef858b45bcf9011c86d494a7"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\components\\sections\\Pain.tsx": {
     "mtime": 1786801824.054834,
-    "seen": 1786817536.2180045,
+    "seen": 1786828668.9071856,
     "ast_hash": "459ba803d2aeede9707e6bb2c0dfe840",
     "semantic_hash": "459ba803d2aeede9707e6bb2c0dfe840"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\components\\sections\\PartnerApplicationModal.tsx": {
     "mtime": 1786814909.3257504,
-    "seen": 1786817536.2180054,
+    "seen": 1786828668.9071867,
     "ast_hash": "1befe3e99d7293d3935a595656b6c3e1",
     "semantic_hash": "1befe3e99d7293d3935a595656b6c3e1"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\components\\sections\\Pricing.tsx": {
     "mtime": 1786815348.5948243,
-    "seen": 1786817536.2180064,
+    "seen": 1786828668.9071877,
     "ast_hash": "4aad013c0f69e75f34c9fa8669363090",
     "semantic_hash": "4aad013c0f69e75f34c9fa8669363090"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\components\\sections\\ROI.tsx": {
     "mtime": 1786801916.1935701,
-    "seen": 1786817536.2180073,
+    "seen": 1786828668.9071884,
     "ast_hash": "ca639e43b4e5fcbbf40311fa47d2a593",
     "semantic_hash": "ca639e43b4e5fcbbf40311fa47d2a593"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\components\\sections\\TestimonialMarquee.tsx": {
     "mtime": 1786801966.8686874,
-    "seen": 1786817536.218008,
+    "seen": 1786828668.9071891,
     "ast_hash": "846a6b43a3c2533e52babd90b8dc8125",
     "semantic_hash": "846a6b43a3c2533e52babd90b8dc8125"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\components\\sections\\WhatItIs.tsx": {
     "mtime": 1786801904.6767714,
-    "seen": 1786817536.218009,
+    "seen": 1786828668.9071903,
     "ast_hash": "bef51a10bb3b381af01feca9f74a2416",
     "semantic_hash": "bef51a10bb3b381af01feca9f74a2416"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\components\\sections\\WhoItsFor.tsx": {
     "mtime": 1786801929.3455734,
-    "seen": 1786817536.2180102,
+    "seen": 1786828668.9071918,
     "ast_hash": "ccac07d4a4ae76632dcfa937eec94f90",
     "semantic_hash": "ccac07d4a4ae76632dcfa937eec94f90"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\components\\sections\\WhyVibe44.tsx": {
-    "mtime": 1786801893.1199787,
-    "seen": 1786817536.218011,
-    "ast_hash": "7931305c624003cac2a0852d273cd769",
-    "semantic_hash": "7931305c624003cac2a0852d273cd769"
+    "mtime": 1786827829.676997,
+    "seen": 1786828668.907193,
+    "ast_hash": "edb7231fe4d8f678594a6256129652f8",
+    "semantic_hash": "edb7231fe4d8f678594a6256129652f8"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\components\\ui\\Animations.tsx": {
     "mtime": 1786817252.7838905,
-    "seen": 1786817536.2180119,
+    "seen": 1786828668.9071958,
     "ast_hash": "f1b13a4605f8a8cebe87120bdb10d6ec",
     "semantic_hash": "f1b13a4605f8a8cebe87120bdb10d6ec"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\components\\ui\\CheckoutLink.tsx": {
     "mtime": 1786801727.8483431,
-    "seen": 1786817536.2180126,
+    "seen": 1786828668.9071977,
     "ast_hash": "831967e948c6c4e87edce78cf0d1c797",
     "semantic_hash": "831967e948c6c4e87edce78cf0d1c797"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\components\\ui\\CookieNotice.tsx": {
     "mtime": 1786814765.934527,
-    "seen": 1786817536.2180138,
+    "seen": 1786828668.9071991,
     "ast_hash": "4ac52b151d477d048f1aa94a53d1f449",
     "semantic_hash": "4ac52b151d477d048f1aa94a53d1f449"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\components\\ui\\CustomCursor.tsx": {
     "mtime": 1786817242.2776263,
-    "seen": 1786817536.2180145,
+    "seen": 1786828668.9072013,
     "ast_hash": "7e198c1e2c876131cdd888e1bf03a927",
     "semantic_hash": "7e198c1e2c876131cdd888e1bf03a927"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\components\\ui\\DocSidebarCTA.tsx": {
     "mtime": 1786814789.730564,
-    "seen": 1786817536.2180157,
+    "seen": 1786828668.9072027,
     "ast_hash": "e4985de608057add0d612618555c1b41",
     "semantic_hash": "e4985de608057add0d612618555c1b41"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\components\\ui\\ExitIntent.tsx": {
     "mtime": 1786814773.2865307,
-    "seen": 1786817536.2180166,
+    "seen": 1786828668.907204,
     "ast_hash": "26a2b79b6621eabae4cd857e00f8ff00",
     "semantic_hash": "26a2b79b6621eabae4cd857e00f8ff00"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\components\\ui\\FAQList.tsx": {
     "mtime": 1786814928.1591616,
-    "seen": 1786817536.2180212,
+    "seen": 1786828668.907205,
     "ast_hash": "dfc0592546c738de9f4276014cd39f10",
     "semantic_hash": "dfc0592546c738de9f4276014cd39f10"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\components\\ui\\InteractiveTree.tsx": {
     "mtime": 1786814557.45753,
-    "seen": 1786817536.2180219,
+    "seen": 1786828668.9072068,
     "ast_hash": "14cd06e9d06a293fac5700efa47636df",
     "semantic_hash": "14cd06e9d06a293fac5700efa47636df"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\components\\ui\\NewsletterForm.tsx": {
     "mtime": 1786814757.860982,
-    "seen": 1786817536.2180228,
+    "seen": 1786828668.9072104,
     "ast_hash": "eda11277b366a19bf51339580b329e2f",
     "semantic_hash": "eda11277b366a19bf51339580b329e2f"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\components\\ui\\NotebookLMBonus.tsx": {
     "mtime": 1786814782.3289876,
-    "seen": 1786817536.2180238,
+    "seen": 1786828668.9072113,
     "ast_hash": "8a7e60397de306885d5ae1a5152affd3",
     "semantic_hash": "8a7e60397de306885d5ae1a5152affd3"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\components\\ui\\ScrollToTop.tsx": {
     "mtime": 1786814897.192518,
-    "seen": 1786817536.2180247,
+    "seen": 1786828668.9072146,
     "ast_hash": "f94e5c1b0cc8919efcc792a7b564ca1d",
     "semantic_hash": "f94e5c1b0cc8919efcc792a7b564ca1d"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\components\\ui\\SectionWrapper.tsx": {
     "mtime": 1786802007.1265452,
-    "seen": 1786817536.2180254,
+    "seen": 1786828668.9072158,
     "ast_hash": "06d1e44a49d5276ed7954d53e8b3f295",
     "semantic_hash": "06d1e44a49d5276ed7954d53e8b3f295"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\components\\ui\\StickyCtaBar.tsx": {
     "mtime": 1786815229.6588552,
-    "seen": 1786817536.2180262,
+    "seen": 1786828668.9072185,
     "ast_hash": "a9f50091b02a84f073dc0483e1647a3d",
     "semantic_hash": "a9f50091b02a84f073dc0483e1647a3d"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\components\\ui\\ThemeToggle.tsx": {
     "mtime": 1786817374.5063233,
-    "seen": 1786817536.2180274,
+    "seen": 1786828668.9072201,
     "ast_hash": "28505ffefd5d1c84a44859cf0e3cc909",
     "semantic_hash": "28505ffefd5d1c84a44859cf0e3cc909"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\content\\ai\\meta.json": {
     "mtime": 1780355229.6178572,
-    "seen": 1786817536.2180283,
+    "seen": 1786828668.907223,
     "ast_hash": "5e3d9da86b797bb58680dd0c21b579b7",
     "semantic_hash": "5e3d9da86b797bb58680dd0c21b579b7"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\content\\architecture\\meta.json": {
     "mtime": 1777833571.9512792,
-    "seen": 1786817536.218029,
+    "seen": 1786828668.9072237,
     "ast_hash": "c5d0d2392f29bc4caedbdb8a14d8e206",
     "semantic_hash": "c5d0d2392f29bc4caedbdb8a14d8e206"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\content\\getting-started\\meta.json": {
     "mtime": 1779708134.229746,
-    "seen": 1786817536.2180297,
+    "seen": 1786828668.907225,
     "ast_hash": "8bae63fa59c3040d39f1423f7d761145",
     "semantic_hash": "8bae63fa59c3040d39f1423f7d761145"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\content\\introduction\\meta.json": {
     "mtime": 1777840159.7669122,
-    "seen": 1786817536.218031,
+    "seen": 1786828668.9072256,
     "ast_hash": "573b2b9c77aff33217132e093310c8c3",
     "semantic_hash": "573b2b9c77aff33217132e093310c8c3"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\content\\meta.json": {
     "mtime": 1780357297.279838,
-    "seen": 1786817536.218032,
+    "seen": 1786828668.9072263,
     "ast_hash": "642fa5f52670589ed7d919f9c71afe93",
     "semantic_hash": "642fa5f52670589ed7d919f9c71afe93"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\content\\operations\\meta.json": {
     "mtime": 1777833571.956581,
-    "seen": 1786817536.2180326,
+    "seen": 1786828668.907227,
     "ast_hash": "f891e7977c3a3e62d15b2e762ce3aad0",
     "semantic_hash": "f891e7977c3a3e62d15b2e762ce3aad0"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\content\\security\\meta.json": {
     "mtime": 1779014917.9753716,
-    "seen": 1786817536.2180336,
+    "seen": 1786828668.9072282,
     "ast_hash": "a981ad2ca09ff13776927f16db09f378",
     "semantic_hash": "a981ad2ca09ff13776927f16db09f378"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\metadata.json": {
     "mtime": 1777460088.0,
-    "seen": 1786817536.2180347,
+    "seen": 1786828668.9072402,
     "ast_hash": "83eb539175e84ed352f1426c3eee13c7",
     "semantic_hash": "83eb539175e84ed352f1426c3eee13c7"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\next.config.ts": {
     "mtime": 1786815755.5323038,
-    "seen": 1786817536.2180355,
+    "seen": 1786828668.9072409,
     "ast_hash": "cc9fddf301ee234d22178e0d94ef00cb",
     "semantic_hash": "cc9fddf301ee234d22178e0d94ef00cb"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\.agents\\skills\\component-architecture\\SKILL.md": {
     "mtime": 1777728801.4873035,
-    "seen": 1786817536.2180364,
+    "seen": 1786828668.9072452,
     "ast_hash": "fc2faa2cac1df88f7e75854db4f8f8c0",
     "semantic_hash": "fc2faa2cac1df88f7e75854db4f8f8c0"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\.agents\\skills\\ui-styling-standards\\SKILL.md": {
     "mtime": 1777835876.9835708,
-    "seen": 1786817536.2180376,
+    "seen": 1786828668.907246,
     "ast_hash": "c6f944e2138e96dc7fade5d85c112426",
     "semantic_hash": "c6f944e2138e96dc7fade5d85c112426"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\content\\ai\\ai-agent-readiness.mdx": {
     "mtime": 1780367994.779318,
-    "seen": 1786817536.2180383,
+    "seen": 1786828668.9072475,
     "ast_hash": "68907f76731ff2aa10dbb7613e7c5374",
     "semantic_hash": "68907f76731ff2aa10dbb7613e7c5374"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\content\\ai\\ai-and-voice.mdx": {
     "mtime": 1780367994.7859602,
-    "seen": 1786817536.2180395,
+    "seen": 1786828668.9072487,
     "ast_hash": "60732934a953c036275e7fb455ab9738",
     "semantic_hash": "60732934a953c036275e7fb455ab9738"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\content\\ai\\god-level-prompts.mdx": {
     "mtime": 1780367994.787369,
-    "seen": 1786817536.2180402,
+    "seen": 1786828668.9072495,
     "ast_hash": "d1b9a1d44936f114cd718d390abfeb4b",
     "semantic_hash": "d1b9a1d44936f114cd718d390abfeb4b"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\content\\ai\\graphify.mdx": {
     "mtime": 1780368451.7712255,
-    "seen": 1786817536.2180412,
+    "seen": 1786828668.9072502,
     "ast_hash": "c03b04c3fd5cca1401d2605a9bc1f102",
     "semantic_hash": "c03b04c3fd5cca1401d2605a9bc1f102"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\content\\architecture\\architecture.mdx": {
     "mtime": 1780368465.8527286,
-    "seen": 1786817536.2180421,
+    "seen": 1786828668.9072511,
     "ast_hash": "49d2c9b1e1e972ced0231d2136ff0373",
     "semantic_hash": "49d2c9b1e1e972ced0231d2136ff0373"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\content\\architecture\\authentication.mdx": {
     "mtime": 1780367994.7909021,
-    "seen": 1786817536.2180429,
+    "seen": 1786828668.9072523,
     "ast_hash": "a0db9b20cf4aa0d7d194c62e84e2cb38",
     "semantic_hash": "a0db9b20cf4aa0d7d194c62e84e2cb38"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\content\\architecture\\backend.mdx": {
     "mtime": 1780368471.6190515,
-    "seen": 1786817536.2180436,
+    "seen": 1786828668.907253,
     "ast_hash": "88fb3b6af615b6e38da26629c47722ea",
     "semantic_hash": "88fb3b6af615b6e38da26629c47722ea"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\content\\architecture\\database.mdx": {
     "mtime": 1780368473.905062,
-    "seen": 1786817536.2180448,
+    "seen": 1786828668.9072537,
     "ast_hash": "f85ec565acfa85103d995c3d0dd2c12d",
     "semantic_hash": "f85ec565acfa85103d995c3d0dd2c12d"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\content\\architecture\\email.mdx": {
     "mtime": 1780367994.7909021,
-    "seen": 1786817536.2180455,
+    "seen": 1786828668.9072545,
     "ast_hash": "cfc3d8e5125fe4cafbe1d37f83430d76",
     "semantic_hash": "cfc3d8e5125fe4cafbe1d37f83430d76"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\content\\architecture\\frontend.mdx": {
     "mtime": 1780367994.795722,
-    "seen": 1786817536.2180462,
+    "seen": 1786828668.9072554,
     "ast_hash": "ed357c342e6809ccb6df7838028174f5",
     "semantic_hash": "ed357c342e6809ccb6df7838028174f5"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\content\\architecture\\payments.mdx": {
     "mtime": 1780367994.796226,
-    "seen": 1786817536.2180471,
+    "seen": 1786828668.9072561,
     "ast_hash": "d1d43610d1d3e16cecb0d4033eb59053",
     "semantic_hash": "d1d43610d1d3e16cecb0d4033eb59053"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\content\\architecture\\webhooks-setup.mdx": {
     "mtime": 1780367994.7969868,
-    "seen": 1786817536.2180483,
+    "seen": 1786828668.9072568,
     "ast_hash": "da78efee9179d8ad7316c905d79abb73",
     "semantic_hash": "da78efee9179d8ad7316c905d79abb73"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\content\\getting-started\\changelog.mdx": {
-    "mtime": 1780367994.797956,
-    "seen": 1786817536.218049,
-    "ast_hash": "58fe658b9c53e6357b60e053177618bb",
-    "semantic_hash": "58fe658b9c53e6357b60e053177618bb"
+    "mtime": 1786827793.9184625,
+    "seen": 1786828668.9072578,
+    "ast_hash": "d46d81f559f37139a5e5f8d5f815c5b4",
+    "semantic_hash": "d46d81f559f37139a5e5f8d5f815c5b4"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\content\\getting-started\\customization.mdx": {
     "mtime": 1780368446.7374709,
-    "seen": 1786817536.2180526,
+    "seen": 1786828668.907259,
     "ast_hash": "0cfeafed66e394b1778f4596fe4b330c",
     "semantic_hash": "0cfeafed66e394b1778f4596fe4b330c"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\content\\getting-started\\environment-variables.mdx": {
     "mtime": 1780367994.7989805,
-    "seen": 1786817536.2180536,
+    "seen": 1786828668.9072597,
     "ast_hash": "b8382b6062c4d6b20a7916f854b526ea",
     "semantic_hash": "b8382b6062c4d6b20a7916f854b526ea"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\content\\getting-started\\getting-started.mdx": {
     "mtime": 1780367994.7994967,
-    "seen": 1786817536.2180543,
+    "seen": 1786828668.9072604,
     "ast_hash": "78d8ca882eadb6ad286f73be54fa1732",
     "semantic_hash": "78d8ca882eadb6ad286f73be54fa1732"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\content\\getting-started\\license.mdx": {
-    "mtime": 1780367994.7994967,
-    "seen": 1786817536.2180555,
-    "ast_hash": "b8be08cc838e2b073d3653c3fee7c558",
-    "semantic_hash": "b8be08cc838e2b073d3653c3fee7c558"
+    "mtime": 1786827775.4209116,
+    "seen": 1786828668.9072611,
+    "ast_hash": "f6de76a8627698fae1011b8e250469b1",
+    "semantic_hash": "f6de76a8627698fae1011b8e250469b1"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\content\\getting-started\\pricing.mdx": {
-    "mtime": 1781378974.8030035,
-    "seen": 1786817536.2180562,
-    "ast_hash": "94203265c55f80f8b59c5e514d588b29",
-    "semantic_hash": "94203265c55f80f8b59c5e514d588b29"
+    "mtime": 1786827810.586682,
+    "seen": 1786828668.9072623,
+    "ast_hash": "8442a46bf203d553b37aeea33a4a9250",
+    "semantic_hash": "8442a46bf203d553b37aeea33a4a9250"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\content\\getting-started\\setup-wizard.mdx": {
     "mtime": 1780367994.8020473,
-    "seen": 1786817536.218057,
+    "seen": 1786828668.9072633,
     "ast_hash": "da088d984421b42226af7a6310f0876f",
     "semantic_hash": "da088d984421b42226af7a6310f0876f"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\content\\getting-started\\troubleshooting-guide.mdx": {
     "mtime": 1780367994.802816,
-    "seen": 1786817536.2180576,
+    "seen": 1786828668.907264,
     "ast_hash": "5fdc13325205bf28c2efd40fbe09af7d",
     "semantic_hash": "5fdc13325205bf28c2efd40fbe09af7d"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\content\\index.mdx": {
     "mtime": 1780367994.802816,
-    "seen": 1786817536.2180588,
+    "seen": 1786828668.907265,
     "ast_hash": "6dc1783439f7aa89b3955cfbe5275bfb",
     "semantic_hash": "6dc1783439f7aa89b3955cfbe5275bfb"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\content\\introduction\\architecture.mdx": {
     "mtime": 1780368406.4126296,
-    "seen": 1786817536.2180595,
+    "seen": 1786828668.907266,
     "ast_hash": "a4ee54da4dde1734ee26fc6eb544b0bd",
     "semantic_hash": "a4ee54da4dde1734ee26fc6eb544b0bd"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\content\\introduction\\features.mdx": {
     "mtime": 1780367994.8045552,
-    "seen": 1786817536.2180605,
+    "seen": 1786828668.9072669,
     "ast_hash": "ef605852966fc70435e0c80ebf37b8b7",
     "semantic_hash": "ef605852966fc70435e0c80ebf37b8b7"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\content\\introduction\\why-vibe44.mdx": {
     "mtime": 1781377566.4049418,
-    "seen": 1786817536.2180612,
+    "seen": 1786828668.9072676,
     "ast_hash": "06726ab7798b9b2372b2f13e407e5765",
     "semantic_hash": "06726ab7798b9b2372b2f13e407e5765"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\content\\mcp.mdx": {
     "mtime": 1780913002.8419616,
-    "seen": 1786817536.2180624,
+    "seen": 1786828668.9072683,
     "ast_hash": "060b2980f88df3bb79c8513145cf443a",
     "semantic_hash": "060b2980f88df3bb79c8513145cf443a"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\content\\operations\\deployment.mdx": {
     "mtime": 1780367994.8080878,
-    "seen": 1786817536.2180634,
+    "seen": 1786828668.907269,
     "ast_hash": "7be3bf211284a80df7fb38f899091f8b",
     "semantic_hash": "7be3bf211284a80df7fb38f899091f8b"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\content\\operations\\support-system.mdx": {
     "mtime": 1780367994.8080878,
-    "seen": 1786817536.2180643,
+    "seen": 1786828668.90727,
     "ast_hash": "c058caacbb01a9f69b870f5643743f96",
     "semantic_hash": "c058caacbb01a9f69b870f5643743f96"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\content\\operations\\workflows.mdx": {
     "mtime": 1780367994.8090954,
-    "seen": 1786817536.2180653,
+    "seen": 1786828668.907271,
     "ast_hash": "1dd3ea9b0dba977e0272e23d6c362a52",
     "semantic_hash": "1dd3ea9b0dba977e0272e23d6c362a52"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\content\\security\\graceful-shutdown.mdx": {
     "mtime": 1780367994.8090954,
-    "seen": 1786817536.2180662,
+    "seen": 1786828668.9072716,
     "ast_hash": "fb2e1c06e6b7f2ec3c64d652347b6a67",
     "semantic_hash": "fb2e1c06e6b7f2ec3c64d652347b6a67"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\content\\security\\llm-security.mdx": {
     "mtime": 1780367994.8090954,
-    "seen": 1786817536.218067,
+    "seen": 1786828668.9072728,
     "ast_hash": "c4755e7e7ccfa4238680783881e9cb53",
     "semantic_hash": "c4755e7e7ccfa4238680783881e9cb53"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\content\\security\\owasp-2025.mdx": {
     "mtime": 1780368478.0664544,
-    "seen": 1786817536.2180676,
+    "seen": 1786828668.9072735,
     "ast_hash": "d4dde64b5bf07569bee33fef17e3dd47",
     "semantic_hash": "d4dde64b5bf07569bee33fef17e3dd47"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\content\\security\\security-audit.mdx": {
-    "mtime": 1780367994.8111243,
-    "seen": 1786817536.2180688,
-    "ast_hash": "0e6c2536be2c7941fafb1449777eb82d",
-    "semantic_hash": "0e6c2536be2c7941fafb1449777eb82d"
+    "mtime": 1786827762.9083748,
+    "seen": 1786828668.9072742,
+    "ast_hash": "26a0516c3ebb8e241cbe6a8bebf874c7",
+    "semantic_hash": "26a0516c3ebb8e241cbe6a8bebf874c7"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\content\\security\\supply-chain-security.mdx": {
     "mtime": 1780367994.8123336,
-    "seen": 1786817536.2180696,
+    "seen": 1786828668.9072752,
     "ast_hash": "9eb9dcdaa05c107d09a2b5858acfc245",
     "semantic_hash": "9eb9dcdaa05c107d09a2b5858acfc245"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\content\\security\\threat-model.mdx": {
     "mtime": 1780367994.8123336,
-    "seen": 1786817536.2180705,
+    "seen": 1786828668.907276,
     "ast_hash": "ceb22c4c173dcb6c83f5daebbb70490e",
     "semantic_hash": "ceb22c4c173dcb6c83f5daebbb70490e"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\mcp\\README.md": {
     "mtime": 1780361306.9851556,
-    "seen": 1786817536.2180712,
+    "seen": 1786828668.907277,
     "ast_hash": "0039bd40b0628810d8df3ce01b2ef359",
     "semantic_hash": "0039bd40b0628810d8df3ce01b2ef359"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\posts\\build-vs-buy-what-is-the-cost-to-build-a-nextjs-saas.mdx": {
     "mtime": 1781408477.2288103,
-    "seen": 1786817536.2180722,
+    "seen": 1786828668.907278,
     "ast_hash": "3ef7aa5bd00dcd0fcad731d476e483e1",
     "semantic_hash": "3ef7aa5bd00dcd0fcad731d476e483e1"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\posts\\from-idea-to-paying-users-in-a-weekend-an-ai-agent-driven-building-system.mdx": {
     "mtime": 1781408479.4703276,
-    "seen": 1786817536.218073,
+    "seen": 1786828668.907279,
     "ast_hash": "11e87f0d9a71ff26f1dc4c75541a750e",
     "semantic_hash": "11e87f0d9a71ff26f1dc4c75541a750e"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\posts\\how-to-cut-claude-code-token-usage-with-a-knowledge-graph.mdx": {
     "mtime": 1781408437.6491137,
-    "seen": 1786817536.2180738,
+    "seen": 1786828668.90728,
     "ast_hash": "a42ac91c1ac3d7a88fb7c9da76b2ca31",
     "semantic_hash": "a42ac91c1ac3d7a88fb7c9da76b2ca31"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\posts\\how-to-optimize-your-saas-for-chatgpt-in-2026.mdx": {
     "mtime": 1781410907.2540967,
-    "seen": 1786817536.2180746,
+    "seen": 1786828668.907281,
     "ast_hash": "b403c7eeb023a69100dd67b252d62e6e",
     "semantic_hash": "b403c7eeb023a69100dd67b252d62e6e"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\posts\\how-to-ship-an-ai-powered-saas-in-a-weekend.mdx": {
     "mtime": 1781408481.4887094,
-    "seen": 1786817536.2180753,
+    "seen": 1786828668.9072816,
     "ast_hash": "82d54d3d2022b9a836599e99cc148384",
     "semantic_hash": "82d54d3d2022b9a836599e99cc148384"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\posts\\one-codebase-multiple-llms-how-to-setup-a-provider-agnostic-ai-adapter.mdx": {
     "mtime": 1781408483.5093458,
-    "seen": 1786817536.2180765,
+    "seen": 1786828668.9072824,
     "ast_hash": "2b293d006e37422a6b06f0dfa86cc325",
     "semantic_hash": "2b293d006e37422a6b06f0dfa86cc325"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\posts\\row-level-security-at-scale-how-to-enforce-rls-across-32-supabase-tables.mdx": {
     "mtime": 1781408523.363423,
-    "seen": 1786817536.2180772,
+    "seen": 1786828668.9072835,
     "ast_hash": "c838daeb8bc249280fdff5c73bbf25c0",
     "semantic_hash": "c838daeb8bc249280fdff5c73bbf25c0"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\posts\\ssrf-the-silent-saas-killer-how-to-harden-outbound-requests-in-next.js.mdx": {
     "mtime": 1781408532.8473754,
-    "seen": 1786817536.2180781,
+    "seen": 1786828668.9072845,
     "ast_hash": "144677201bfdfe7b97396df4528236cc",
     "semantic_hash": "144677201bfdfe7b97396df4528236cc"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\posts\\stop-hardcoding-stripe-how-to-build-a-universal-payment-adapter-for-nextjs.mdx": {
     "mtime": 1781408528.227762,
-    "seen": 1786817536.218079,
+    "seen": 1786828668.907286,
     "ast_hash": "7602e6710d1890f2705fdfe47cc477b5",
     "semantic_hash": "7602e6710d1890f2705fdfe47cc477b5"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\posts\\the-owasp-top-10-2025-checklist-for-saas-how-to-actually-cover-it.mdx": {
     "mtime": 1781408431.1179705,
-    "seen": 1786817536.2180798,
+    "seen": 1786828668.907287,
     "ast_hash": "e94afd2d76ead289bb608fd7658e3e7a",
     "semantic_hash": "e94afd2d76ead289bb608fd7658e3e7a"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\posts\\the-production-readiness-checklist-27-things-your-saas-needs-before-launch.mdx": {
     "mtime": 1781408433.6146255,
-    "seen": 1786817536.2180808,
+    "seen": 1786828668.9072878,
     "ast_hash": "35aaa0518c119c9e4d094487289fb681",
     "semantic_hash": "35aaa0518c119c9e4d094487289fb681"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\posts\\what-is-an-agent-native-codebase-why-do-ai-agents-always-hallucinates.mdx": {
     "mtime": 1781408474.8654494,
-    "seen": 1786817536.2180812,
+    "seen": 1786828668.9072888,
     "ast_hash": "febb9ada5ad8c22cfd5f3a1e5c9db311",
     "semantic_hash": "febb9ada5ad8c22cfd5f3a1e5c9db311"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\public\\alap.webp": {
     "mtime": 1778532441.8773093,
-    "seen": 1786817536.2180822,
+    "seen": 1786828668.9072914,
     "ast_hash": "501d73124f7c651ab144858055259faf",
     "semantic_hash": "501d73124f7c651ab144858055259faf"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\public\\curved-arrow.png": {
     "mtime": 1778296713.552145,
-    "seen": 1786817536.2180834,
+    "seen": 1786828668.9072924,
     "ast_hash": "94aa98ab66a37c3d22ffc15bb1ea29b7",
     "semantic_hash": "94aa98ab66a37c3d22ffc15bb1ea29b7"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\public\\dailypings-dark.svg": {
     "mtime": 1780600783.0789416,
-    "seen": 1786817536.218084,
+    "seen": 1786828668.907293,
     "ast_hash": "8d2abe7247214009963d44621a50db99",
     "semantic_hash": "8d2abe7247214009963d44621a50db99"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\public\\dailypings-light.svg": {
     "mtime": 1780600795.252609,
-    "seen": 1786817536.2180848,
+    "seen": 1786828668.9072943,
     "ast_hash": "004afb575546706c6142f0914632493f",
     "semantic_hash": "004afb575546706c6142f0914632493f"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\public\\hero-preview-dark.webp": {
     "mtime": 1778295140.618752,
-    "seen": 1786817536.218086,
+    "seen": 1786828668.907295,
     "ast_hash": "0516404dd44903c6e27a3b5972a2b4bf",
     "semantic_hash": "0516404dd44903c6e27a3b5972a2b4bf"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\public\\hero-preview-light.webp": {
     "mtime": 1778295138.2153778,
-    "seen": 1786817536.2180867,
+    "seen": 1786828668.9072957,
     "ast_hash": "2a44480481b49519fbd51f3b163ffc7f",
     "semantic_hash": "2a44480481b49519fbd51f3b163ffc7f"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\public\\logo-dark.png": {
     "mtime": 1777460088.0,
-    "seen": 1786817536.2180877,
+    "seen": 1786828668.9072964,
     "ast_hash": "f4ffcf8cde04ebeab157e6073c5618c6",
     "semantic_hash": "f4ffcf8cde04ebeab157e6073c5618c6"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\public\\logo-light.png": {
     "mtime": 1777460088.0,
-    "seen": 1786817536.2180884,
+    "seen": 1786828668.9072976,
     "ast_hash": "b54398f4f1c9862426c70a3031c88884",
     "semantic_hash": "b54398f4f1c9862426c70a3031c88884"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\public\\placeholder.webp": {
     "mtime": 1780687954.0364742,
-    "seen": 1786817536.218089,
+    "seen": 1786828668.9072993,
     "ast_hash": "c5ac2dcebd365c1aaab1f7333012b000",
     "semantic_hash": "c5ac2dcebd365c1aaab1f7333012b000"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\public\\posts\\build-vs-buy.webp": {
     "mtime": 1780868131.547814,
-    "seen": 1786817536.21809,
+    "seen": 1786828668.9073,
     "ast_hash": "b80945f467c2b2ad4e7d1fddb411c3b1",
     "semantic_hash": "b80945f467c2b2ad4e7d1fddb411c3b1"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\public\\posts\\cut-claude-code-token-usage-with-graphify.webp": {
     "mtime": 1780856320.0,
-    "seen": 1786817536.218091,
+    "seen": 1786828668.907301,
     "ast_hash": "6214ed03017b4aa5cfc2890ac500af67",
     "semantic_hash": "6214ed03017b4aa5cfc2890ac500af67"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\public\\posts\\from-idea-to-paying-users-in-a-weekend.webp": {
     "mtime": 1780872145.1603634,
-    "seen": 1786817536.2180917,
+    "seen": 1786828668.907302,
     "ast_hash": "a7664503af1a20e43431dcf6ab35d9d0",
     "semantic_hash": "a7664503af1a20e43431dcf6ab35d9d0"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\public\\posts\\how-to-optimize-your-saas-for-chatgpt.webp": {
     "mtime": 1781411602.9117587,
-    "seen": 1786817536.218093,
+    "seen": 1786828668.9073026,
     "ast_hash": "19b797cffbf362d6c38671d05267153b",
     "semantic_hash": "19b797cffbf362d6c38671d05267153b"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\public\\posts\\one-codebase-multiple-llms.webp": {
     "mtime": 1780860882.8679798,
-    "seen": 1786817536.2180939,
+    "seen": 1786828668.9073033,
     "ast_hash": "fe2efb5d08e5e422eef216384afc1823",
     "semantic_hash": "fe2efb5d08e5e422eef216384afc1823"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\public\\posts\\owasp-top-10-2025-checklist-for-saas.webp": {
     "mtime": 1780856320.0,
-    "seen": 1786817536.2180946,
+    "seen": 1786828668.9073043,
     "ast_hash": "abe55d98b68fd083fcc0d13df578a446",
     "semantic_hash": "abe55d98b68fd083fcc0d13df578a446"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\public\\posts\\row-level-security-at-scale.webp": {
     "mtime": 1780864908.31104,
-    "seen": 1786817536.2180955,
+    "seen": 1786828668.9073052,
     "ast_hash": "e585ac6b1b56f95fe76062579a42b45c",
     "semantic_hash": "e585ac6b1b56f95fe76062579a42b45c"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\public\\posts\\ship-ai-saas-in-a-weekend.webp": {
     "mtime": 1780872423.843092,
-    "seen": 1786817536.2180965,
+    "seen": 1786828668.907306,
     "ast_hash": "d095949b2ce7be5dac140fd7ca716961",
     "semantic_hash": "d095949b2ce7be5dac140fd7ca716961"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\public\\posts\\ssrf-hardening-nextjs.webp": {
     "mtime": 1780866957.5607197,
-    "seen": 1786817536.2180974,
+    "seen": 1786828668.9073067,
     "ast_hash": "9ccf553e7281466b7273a43b338b2814",
     "semantic_hash": "9ccf553e7281466b7273a43b338b2814"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\public\\posts\\the-production-readiness-checklist.webp": {
     "mtime": 1780871067.226395,
-    "seen": 1786817536.2180982,
+    "seen": 1786828668.9073076,
     "ast_hash": "a5fa2b56a2503e8ffa890697cf5a893e",
     "semantic_hash": "a5fa2b56a2503e8ffa890697cf5a893e"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\public\\posts\\universal-payments-adapter-nextjs.webp": {
     "mtime": 1780856320.0,
-    "seen": 1786817536.218099,
+    "seen": 1786828668.9073083,
     "ast_hash": "36263663ba6c7d451b9867a6e65fe37e",
     "semantic_hash": "36263663ba6c7d451b9867a6e65fe37e"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\public\\posts\\why-do-ai-agents-always-hallucinate.webp": {
     "mtime": 1780870250.803752,
-    "seen": 1786817536.2181003,
+    "seen": 1786828668.9073093,
     "ast_hash": "25b76b00a099ba73eb0dc5f01fd9aaae",
     "semantic_hash": "25b76b00a099ba73eb0dc5f01fd9aaae"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\public\\testimonials\\1.webp": {
     "mtime": 1778866646.0,
-    "seen": 1786817536.2181013,
+    "seen": 1786828668.90731,
     "ast_hash": "56fbaae35052a224756ef0b05e5c6e45",
     "semantic_hash": "56fbaae35052a224756ef0b05e5c6e45"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\public\\testimonials\\10.webp": {
     "mtime": 1778866672.0,
-    "seen": 1786817536.218102,
+    "seen": 1786828668.907311,
     "ast_hash": "ed80d792dbcd821d059d5fcdcbfe2710",
     "semantic_hash": "ed80d792dbcd821d059d5fcdcbfe2710"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\public\\testimonials\\2.webp": {
     "mtime": 1778866672.0,
-    "seen": 1786817536.218103,
+    "seen": 1786828668.907312,
     "ast_hash": "ad576a0e9f04ef1c3e3d1f1e625498df",
     "semantic_hash": "ad576a0e9f04ef1c3e3d1f1e625498df"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\public\\testimonials\\3.webp": {
     "mtime": 1778866672.0,
-    "seen": 1786817536.2181041,
+    "seen": 1786828668.9073126,
     "ast_hash": "82451f2f9c100a7561bb8de5c1823cf7",
     "semantic_hash": "82451f2f9c100a7561bb8de5c1823cf7"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\public\\testimonials\\4.webp": {
     "mtime": 1778866672.0,
-    "seen": 1786817536.2181048,
+    "seen": 1786828668.9073133,
     "ast_hash": "4dce77a7d8e2ddad53f0b98389f2f19c",
     "semantic_hash": "4dce77a7d8e2ddad53f0b98389f2f19c"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\public\\testimonials\\5.webp": {
     "mtime": 1778866672.0,
-    "seen": 1786817536.2181056,
+    "seen": 1786828668.907314,
     "ast_hash": "26ebee32ef43fa7bb5b2eeacff58e619",
     "semantic_hash": "26ebee32ef43fa7bb5b2eeacff58e619"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\public\\testimonials\\6.webp": {
     "mtime": 1778866672.0,
-    "seen": 1786817536.2181065,
+    "seen": 1786828668.907315,
     "ast_hash": "b4c17ec8621a774d3315eb34051aab20",
     "semantic_hash": "b4c17ec8621a774d3315eb34051aab20"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\public\\testimonials\\7.webp": {
     "mtime": 1778866672.0,
-    "seen": 1786817536.2181075,
+    "seen": 1786828668.9073157,
     "ast_hash": "e6fb63bc4baf21b16eb2a54e3aa99b49",
     "semantic_hash": "e6fb63bc4baf21b16eb2a54e3aa99b49"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\public\\testimonials\\8.webp": {
     "mtime": 1778866672.0,
-    "seen": 1786817536.2181084,
+    "seen": 1786828668.9073164,
     "ast_hash": "08372728d4778beb4009147a486e166f",
     "semantic_hash": "08372728d4778beb4009147a486e166f"
   },
   "C:\\Users\\alapp\\Desktop\\vibe44-landing\\public\\testimonials\\9.webp": {
     "mtime": 1778866672.0,
-    "seen": 1786817536.2181091,
+    "seen": 1786828668.9073174,
     "ast_hash": "617259b40090b470015b7d2fa207e1a1",
     "semantic_hash": "617259b40090b470015b7d2fa207e1a1"
+  },
+  "C:\\Users\\alapp\\Desktop\\vibe44-landing\\.eslintrc.json": {
+    "mtime": 1777460088.0,
+    "seen": 1786828668.9071307,
+    "ast_hash": "777aa998ab47e617b40c2f8a0ab0f8af",
+    "semantic_hash": "777aa998ab47e617b40c2f8a0ab0f8af"
+  },
+  "C:\\Users\\alapp\\Desktop\\vibe44-landing\\app\\api\\checkout\\route.ts": {
+    "mtime": 1777734445.3960724,
+    "seen": 1786828668.9071348,
+    "ast_hash": "e62fe21b7c5f458593088b125f868f76",
+    "semantic_hash": "e62fe21b7c5f458593088b125f868f76"
+  },
+  "C:\\Users\\alapp\\Desktop\\vibe44-landing\\app\\api\\contact\\route.ts": {
+    "mtime": 1778201763.7504478,
+    "seen": 1786828668.9071367,
+    "ast_hash": "6f1ddd42ab9b9ea598031218276eca1b",
+    "semantic_hash": "6f1ddd42ab9b9ea598031218276eca1b"
+  },
+  "C:\\Users\\alapp\\Desktop\\vibe44-landing\\app\\api\\docs\\route.ts": {
+    "mtime": 1777833540.3855863,
+    "seen": 1786828668.9071383,
+    "ast_hash": "9e928a41775212d28887e9a686a98df7",
+    "semantic_hash": "9e928a41775212d28887e9a686a98df7"
+  },
+  "C:\\Users\\alapp\\Desktop\\vibe44-landing\\app\\api\\newsletter\\route.ts": {
+    "mtime": 1778031418.91688,
+    "seen": 1786828668.9071395,
+    "ast_hash": "f1002cf8283423d633916c2321313605",
+    "semantic_hash": "f1002cf8283423d633916c2321313605"
+  },
+  "C:\\Users\\alapp\\Desktop\\vibe44-landing\\app\\api\\partners\\apply\\route.ts": {
+    "mtime": 1779658675.8571856,
+    "seen": 1786828668.907141,
+    "ast_hash": "0565829cd05dcee00de419ea6afd1366",
+    "semantic_hash": "0565829cd05dcee00de419ea6afd1366"
+  },
+  "C:\\Users\\alapp\\Desktop\\vibe44-landing\\app\\api\\webhook\\creem\\route.ts": {
+    "mtime": 1780433138.0340793,
+    "seen": 1786828668.9071414,
+    "ast_hash": "3200e93bf81b1d8f48ed15d49c795e1c",
+    "semantic_hash": "3200e93bf81b1d8f48ed15d49c795e1c"
+  },
+  "C:\\Users\\alapp\\Desktop\\vibe44-landing\\app\\blog\\[slug]\\page.tsx": {
+    "mtime": 1786828274.408541,
+    "seen": 1786828668.9071426,
+    "ast_hash": "85d23c8f548531e2b8cd15a1bf9a140e",
+    "semantic_hash": "85d23c8f548531e2b8cd15a1bf9a140e"
+  },
+  "C:\\Users\\alapp\\Desktop\\vibe44-landing\\app\\blog\\page.tsx": {
+    "mtime": 1786828395.9290185,
+    "seen": 1786828668.9071436,
+    "ast_hash": "d1669ce0957b6d7ae25917c1e03c3e0b",
+    "semantic_hash": "d1669ce0957b6d7ae25917c1e03c3e0b"
+  },
+  "C:\\Users\\alapp\\Desktop\\vibe44-landing\\app\\contact\\page.tsx": {
+    "mtime": 1786828294.4309142,
+    "seen": 1786828668.9071448,
+    "ast_hash": "393b8ff512dadd4cc92af00f101aca59",
+    "semantic_hash": "393b8ff512dadd4cc92af00f101aca59"
+  },
+  "C:\\Users\\alapp\\Desktop\\vibe44-landing\\app\\cookie-policy\\page.tsx": {
+    "mtime": 1786828572.5523362,
+    "seen": 1786828668.9071457,
+    "ast_hash": "e5b73ed2ed46669a0b8db3739ed78a7f",
+    "semantic_hash": "e5b73ed2ed46669a0b8db3739ed78a7f"
+  },
+  "C:\\Users\\alapp\\Desktop\\vibe44-landing\\app\\docs\\[[...slug]]\\page.tsx": {
+    "mtime": 1786828281.7959082,
+    "seen": 1786828668.9071467,
+    "ast_hash": "3f11e374985bf73836c4dca42b5f4a46",
+    "semantic_hash": "3f11e374985bf73836c4dca42b5f4a46"
+  },
+  "C:\\Users\\alapp\\Desktop\\vibe44-landing\\app\\docs\\layout.tsx": {
+    "mtime": 1780370769.3697023,
+    "seen": 1786828668.907148,
+    "ast_hash": "10ebac407ea1518649c1be6d7e82b052",
+    "semantic_hash": "10ebac407ea1518649c1be6d7e82b052"
+  },
+  "C:\\Users\\alapp\\Desktop\\vibe44-landing\\app\\layout.config.tsx": {
+    "mtime": 1781379088.3396082,
+    "seen": 1786828668.9071498,
+    "ast_hash": "d420ecabc935062c8ae71b6fab8ccc88",
+    "semantic_hash": "d420ecabc935062c8ae71b6fab8ccc88"
+  },
+  "C:\\Users\\alapp\\Desktop\\vibe44-landing\\app\\layout.tsx": {
+    "mtime": 1786828441.9775438,
+    "seen": 1786828668.9071505,
+    "ast_hash": "6a5780077f06dbe8cc76f0c8df4eaf01",
+    "semantic_hash": "6a5780077f06dbe8cc76f0c8df4eaf01"
+  },
+  "C:\\Users\\alapp\\Desktop\\vibe44-landing\\app\\llms-full.txt\\route.ts": {
+    "mtime": 1780873946.2103643,
+    "seen": 1786828668.9071517,
+    "ast_hash": "543b8f989583f6e420b03eaa21e2fc20",
+    "semantic_hash": "543b8f989583f6e420b03eaa21e2fc20"
+  },
+  "C:\\Users\\alapp\\Desktop\\vibe44-landing\\app\\llms.txt\\route.ts": {
+    "mtime": 1786828606.1233978,
+    "seen": 1786828668.907153,
+    "ast_hash": "8cd2a22b214c7f38f24ff437d2f3a523",
+    "semantic_hash": "8cd2a22b214c7f38f24ff437d2f3a523"
+  },
+  "C:\\Users\\alapp\\Desktop\\vibe44-landing\\app\\mcp\\route.ts": {
+    "mtime": 1780769069.880464,
+    "seen": 1786828668.9071536,
+    "ast_hash": "eaa2a69fe2b0eee0cadef7d533e524af",
+    "semantic_hash": "eaa2a69fe2b0eee0cadef7d533e524af"
+  },
+  "C:\\Users\\alapp\\Desktop\\vibe44-landing\\app\\page.tsx": {
+    "mtime": 1786828261.0807538,
+    "seen": 1786828668.9071555,
+    "ast_hash": "a7cad7a307773c6eaede51e383ebfdfd",
+    "semantic_hash": "a7cad7a307773c6eaede51e383ebfdfd"
+  },
+  "C:\\Users\\alapp\\Desktop\\vibe44-landing\\app\\payment-failed\\PaymentFailedContent.tsx": {
+    "mtime": 1780248689.0123081,
+    "seen": 1786828668.907158,
+    "ast_hash": "bb430cc37168a38c8ecd0293db4415aa",
+    "semantic_hash": "bb430cc37168a38c8ecd0293db4415aa"
+  },
+  "C:\\Users\\alapp\\Desktop\\vibe44-landing\\app\\payment-failed\\page.tsx": {
+    "mtime": 1777919873.7760684,
+    "seen": 1786828668.907159,
+    "ast_hash": "be5b7eb069666c2d1c0e55630494dbe5",
+    "semantic_hash": "be5b7eb069666c2d1c0e55630494dbe5"
+  },
+  "C:\\Users\\alapp\\Desktop\\vibe44-landing\\app\\privacy-policy\\page.tsx": {
+    "mtime": 1786828551.2296805,
+    "seen": 1786828668.90716,
+    "ast_hash": "c5ba667e9b2608e0031ff09ca17f39e4",
+    "semantic_hash": "c5ba667e9b2608e0031ff09ca17f39e4"
+  },
+  "C:\\Users\\alapp\\Desktop\\vibe44-landing\\app\\refund-policy\\page.tsx": {
+    "mtime": 1786828567.3877268,
+    "seen": 1786828668.9071608,
+    "ast_hash": "163a8b168748fafe81822b8185e9a5e3",
+    "semantic_hash": "163a8b168748fafe81822b8185e9a5e3"
+  },
+  "C:\\Users\\alapp\\Desktop\\vibe44-landing\\app\\robots.ts": {
+    "mtime": 1786828584.697781,
+    "seen": 1786828668.907162,
+    "ast_hash": "4a873ba7d9c38d30d3ad1f37401ec651",
+    "semantic_hash": "4a873ba7d9c38d30d3ad1f37401ec651"
+  },
+  "C:\\Users\\alapp\\Desktop\\vibe44-landing\\app\\sitemap.ts": {
+    "mtime": 1786828595.6176996,
+    "seen": 1786828668.907163,
+    "ast_hash": "7c477eab317e3f12e7c3e6371b6d1c08",
+    "semantic_hash": "7c477eab317e3f12e7c3e6371b6d1c08"
+  },
+  "C:\\Users\\alapp\\Desktop\\vibe44-landing\\app\\terms-of-service\\page.tsx": {
+    "mtime": 1786828558.964876,
+    "seen": 1786828668.9071634,
+    "ast_hash": "92635d935610196557202fe875cb896b",
+    "semantic_hash": "92635d935610196557202fe875cb896b"
+  },
+  "C:\\Users\\alapp\\Desktop\\vibe44-landing\\app\\thank-you\\ThankYouContent.tsx": {
+    "mtime": 1780433908.5138578,
+    "seen": 1786828668.9071643,
+    "ast_hash": "0243ea7965cf2086c16b3f3c500f9492",
+    "semantic_hash": "0243ea7965cf2086c16b3f3c500f9492"
+  },
+  "C:\\Users\\alapp\\Desktop\\vibe44-landing\\app\\thank-you\\page.tsx": {
+    "mtime": 1777919826.7811131,
+    "seen": 1786828668.9071653,
+    "ast_hash": "56ebb1e2b2c4981e24163cc9751babeb",
+    "semantic_hash": "56ebb1e2b2c4981e24163cc9751babeb"
+  },
+  "C:\\Users\\alapp\\Desktop\\vibe44-landing\\components\\blog\\BlogTOC.tsx": {
+    "mtime": 1780688088.1771917,
+    "seen": 1786828668.9071689,
+    "ast_hash": "fb9bf6dea4c2a599f9b8312613b82136",
+    "semantic_hash": "fb9bf6dea4c2a599f9b8312613b82136"
+  },
+  "C:\\Users\\alapp\\Desktop\\vibe44-landing\\components\\layout\\ClientOverlays.tsx": {
+    "mtime": 1778553924.6534925,
+    "seen": 1786828668.9071698,
+    "ast_hash": "3f368f5d1f0c5c52162eb202d4426a51",
+    "semantic_hash": "3f368f5d1f0c5c52162eb202d4426a51"
+  },
+  "C:\\Users\\alapp\\Desktop\\vibe44-landing\\components\\layout\\DeferredGlobals.tsx": {
+    "mtime": 1778617563.6300902,
+    "seen": 1786828668.9071708,
+    "ast_hash": "15c1fc27b32c9514ee468da3d993fa07",
+    "semantic_hash": "15c1fc27b32c9514ee468da3d993fa07"
+  },
+  "C:\\Users\\alapp\\Desktop\\vibe44-landing\\components\\layout\\LegalPageLayout.tsx": {
+    "mtime": 1779431521.488438,
+    "seen": 1786828668.9071736,
+    "ast_hash": "2c52e555b1fd8948af47e263d9f58c9e",
+    "semantic_hash": "2c52e555b1fd8948af47e263d9f58c9e"
+  },
+  "C:\\Users\\alapp\\Desktop\\vibe44-landing\\components\\layout\\TopBar.tsx": {
+    "mtime": 1781402121.9546535,
+    "seen": 1786828668.9071743,
+    "ast_hash": "14f3827f2338cd19c50b3b9186332616",
+    "semantic_hash": "14f3827f2338cd19c50b3b9186332616"
+  },
+  "C:\\Users\\alapp\\Desktop\\vibe44-landing\\components\\theme-provider.tsx": {
+    "mtime": 1777685763.2543309,
+    "seen": 1786828668.9071937,
+    "ast_hash": "f8e43d451487f862b61c33e196e04f27",
+    "semantic_hash": "f8e43d451487f862b61c33e196e04f27"
+  },
+  "C:\\Users\\alapp\\Desktop\\vibe44-landing\\components\\ui\\AgentSetup.tsx": {
+    "mtime": 1780914713.86935,
+    "seen": 1786828668.9071949,
+    "ast_hash": "7f9cc368a819b7bab80a6ec3ac492b17",
+    "semantic_hash": "7f9cc368a819b7bab80a6ec3ac492b17"
+  },
+  "C:\\Users\\alapp\\Desktop\\vibe44-landing\\components\\ui\\BorderGlow.tsx": {
+    "mtime": 1779007440.568576,
+    "seen": 1786828668.907197,
+    "ast_hash": "a426136349000298cbb4a7458c94e2e7",
+    "semantic_hash": "a426136349000298cbb4a7458c94e2e7"
+  },
+  "C:\\Users\\alapp\\Desktop\\vibe44-landing\\components\\ui\\CodeBlock.tsx": {
+    "mtime": 1777689002.078988,
+    "seen": 1786828668.9071984,
+    "ast_hash": "c188fe5af90f192a390fd4387d08fc45",
+    "semantic_hash": "c188fe5af90f192a390fd4387d08fc45"
+  },
+  "C:\\Users\\alapp\\Desktop\\vibe44-landing\\components\\ui\\CountUp.tsx": {
+    "mtime": 1778618333.6363943,
+    "seen": 1786828668.9072006,
+    "ast_hash": "22322d34ec424ff1ba5dbadab20fc8b4",
+    "semantic_hash": "22322d34ec424ff1ba5dbadab20fc8b4"
+  },
+  "C:\\Users\\alapp\\Desktop\\vibe44-landing\\components\\ui\\DocPageActions.tsx": {
+    "mtime": 1780368281.3625069,
+    "seen": 1786828668.907202,
+    "ast_hash": "92e0b68124d5129a37becca3055cad3a",
+    "semantic_hash": "92e0b68124d5129a37becca3055cad3a"
+  },
+  "C:\\Users\\alapp\\Desktop\\vibe44-landing\\components\\ui\\GithubIcon.tsx": {
+    "mtime": 1780426260.3532825,
+    "seen": 1786828668.9072058,
+    "ast_hash": "939862e723d731c594e39bf18e3174b6",
+    "semantic_hash": "939862e723d731c594e39bf18e3174b6"
+  },
+  "C:\\Users\\alapp\\Desktop\\vibe44-landing\\components\\ui\\LinkedinIcon.tsx": {
+    "mtime": 1780426192.965656,
+    "seen": 1786828668.9072077,
+    "ast_hash": "0e294503b20e7148bfaf863ad6679464",
+    "semantic_hash": "0e294503b20e7148bfaf863ad6679464"
+  },
+  "C:\\Users\\alapp\\Desktop\\vibe44-landing\\components\\ui\\LogoWithTooltip.tsx": {
+    "mtime": 1778614644.7939315,
+    "seen": 1786828668.9072084,
+    "ast_hash": "c963f99249500d4bf98f312a999eb26e",
+    "semantic_hash": "c963f99249500d4bf98f312a999eb26e"
+  },
+  "C:\\Users\\alapp\\Desktop\\vibe44-landing\\components\\ui\\MagneticButton.tsx": {
+    "mtime": 1778548040.830234,
+    "seen": 1786828668.9072094,
+    "ast_hash": "8b6f84aa53a44df4510ca07e4dacb6f7",
+    "semantic_hash": "8b6f84aa53a44df4510ca07e4dacb6f7"
+  },
+  "C:\\Users\\alapp\\Desktop\\vibe44-landing\\components\\ui\\Preloader.tsx": {
+    "mtime": 1786802036.583007,
+    "seen": 1786828668.9072123,
+    "ast_hash": "aa896043cb3cb7b03f31952e72e9bf0e",
+    "semantic_hash": "aa896043cb3cb7b03f31952e72e9bf0e"
+  },
+  "C:\\Users\\alapp\\Desktop\\vibe44-landing\\components\\ui\\PricingBanner.tsx": {
+    "mtime": 1781401703.8998919,
+    "seen": 1786828668.907213,
+    "ast_hash": "839eebfab9bbd710d5cdd9a026d33473",
+    "semantic_hash": "839eebfab9bbd710d5cdd9a026d33473"
+  },
+  "C:\\Users\\alapp\\Desktop\\vibe44-landing\\components\\ui\\ScrollProgress.tsx": {
+    "mtime": 1778551587.091943,
+    "seen": 1786828668.907214,
+    "ast_hash": "d2420519ba1a5bdea02c10a5b7d535f0",
+    "semantic_hash": "d2420519ba1a5bdea02c10a5b7d535f0"
+  },
+  "C:\\Users\\alapp\\Desktop\\vibe44-landing\\components\\ui\\ShinyText.tsx": {
+    "mtime": 1786802017.8383002,
+    "seen": 1786828668.9072165,
+    "ast_hash": "976f2ae4be933883a2b5bf76f4d81d91",
+    "semantic_hash": "976f2ae4be933883a2b5bf76f4d81d91"
+  },
+  "C:\\Users\\alapp\\Desktop\\vibe44-landing\\components\\ui\\SpotlightCard.tsx": {
+    "mtime": 1780688101.40806,
+    "seen": 1786828668.9072177,
+    "ast_hash": "455ccbd70f3a4a7196bc40f8b26102f2",
+    "semantic_hash": "455ccbd70f3a4a7196bc40f8b26102f2"
+  },
+  "C:\\Users\\alapp\\Desktop\\vibe44-landing\\components\\ui\\TechStack.tsx": {
+    "mtime": 1780248354.4387517,
+    "seen": 1786828668.9072192,
+    "ast_hash": "30db6ef6ba827172bd03e8d1f7e567e5",
+    "semantic_hash": "30db6ef6ba827172bd03e8d1f7e567e5"
+  },
+  "C:\\Users\\alapp\\Desktop\\vibe44-landing\\components\\ui\\Tooltip.tsx": {
+    "mtime": 1778436484.4345844,
+    "seen": 1786828668.9072213,
+    "ast_hash": "cab3dab516119166b1a97a3af9761d20",
+    "semantic_hash": "cab3dab516119166b1a97a3af9761d20"
+  },
+  "C:\\Users\\alapp\\Desktop\\vibe44-landing\\components\\ui\\TypingAnimation.tsx": {
+    "mtime": 1778554570.438514,
+    "seen": 1786828668.9072223,
+    "ast_hash": "821bb515d43cbfdd27734186682d37bd",
+    "semantic_hash": "821bb515d43cbfdd27734186682d37bd"
+  },
+  "C:\\Users\\alapp\\Desktop\\vibe44-landing\\eslint.config.mjs": {
+    "mtime": 1786800664.7131886,
+    "seen": 1786828668.907229,
+    "ast_hash": "c59ee78612bdb373445299cdfa63a2af",
+    "semantic_hash": "c59ee78612bdb373445299cdfa63a2af"
+  },
+  "C:\\Users\\alapp\\Desktop\\vibe44-landing\\hooks\\use-mobile.ts": {
+    "mtime": 1777460088.0,
+    "seen": 1786828668.9072297,
+    "ast_hash": "209b5193af16624cdd89d3591480dd48",
+    "semantic_hash": "209b5193af16624cdd89d3591480dd48"
+  },
+  "C:\\Users\\alapp\\Desktop\\vibe44-landing\\lib\\blog\\source.ts": {
+    "mtime": 1780672334.2254412,
+    "seen": 1786828668.9072306,
+    "ast_hash": "691e0189ca45bb827c686ca6d638b0d2",
+    "semantic_hash": "691e0189ca45bb827c686ca6d638b0d2"
+  },
+  "C:\\Users\\alapp\\Desktop\\vibe44-landing\\lib\\checkout-store.ts": {
+    "mtime": 1780433110.005689,
+    "seen": 1786828668.9072316,
+    "ast_hash": "d3d35654e42b5c1cbeda5bd42ebbfaee",
+    "semantic_hash": "d3d35654e42b5c1cbeda5bd42ebbfaee"
+  },
+  "C:\\Users\\alapp\\Desktop\\vibe44-landing\\lib\\docs\\source.ts": {
+    "mtime": 1777833524.7599683,
+    "seen": 1786828668.9072325,
+    "ast_hash": "55e77d92630715bff63731631dab3502",
+    "semantic_hash": "55e77d92630715bff63731631dab3502"
+  },
+  "C:\\Users\\alapp\\Desktop\\vibe44-landing\\lib\\github.ts": {
+    "mtime": 1777739533.1279714,
+    "seen": 1786828668.9072332,
+    "ast_hash": "06df3a4fe4a05fc7430c5a21b7adaaa4",
+    "semantic_hash": "06df3a4fe4a05fc7430c5a21b7adaaa4"
+  },
+  "C:\\Users\\alapp\\Desktop\\vibe44-landing\\lib\\mcp-server.ts": {
+    "mtime": 1780773514.5420723,
+    "seen": 1786828668.9072342,
+    "ast_hash": "f6ab6affeda9ee997003faf8b5aa5d92",
+    "semantic_hash": "f6ab6affeda9ee997003faf8b5aa5d92"
+  },
+  "C:\\Users\\alapp\\Desktop\\vibe44-landing\\lib\\projectTreeData.ts": {
+    "mtime": 1780428763.8099158,
+    "seen": 1786828668.9072351,
+    "ast_hash": "5097a42b43c466b378ae59f17cb006d5",
+    "semantic_hash": "5097a42b43c466b378ae59f17cb006d5"
+  },
+  "C:\\Users\\alapp\\Desktop\\vibe44-landing\\lib\\utils.ts": {
+    "mtime": 1777460088.0,
+    "seen": 1786828668.907236,
+    "ast_hash": "5a6fd53fdcf2be529e9cc0b718fde352",
+    "semantic_hash": "5a6fd53fdcf2be529e9cc0b718fde352"
+  },
+  "C:\\Users\\alapp\\Desktop\\vibe44-landing\\mcp\\package.json": {
+    "mtime": 1786827337.81336,
+    "seen": 1786828668.9072366,
+    "ast_hash": "2d1521342f1f45cfe21d53010d8ecdd5",
+    "semantic_hash": "2d1521342f1f45cfe21d53010d8ecdd5"
+  },
+  "C:\\Users\\alapp\\Desktop\\vibe44-landing\\mcp\\src\\index.ts": {
+    "mtime": 1786827296.8637884,
+    "seen": 1786828668.9072375,
+    "ast_hash": "b1a6716ab61a2a36ed6207d986e20bcc",
+    "semantic_hash": "b1a6716ab61a2a36ed6207d986e20bcc"
+  },
+  "C:\\Users\\alapp\\Desktop\\vibe44-landing\\mcp\\tsconfig.json": {
+    "mtime": 1786827286.0089343,
+    "seen": 1786828668.9072385,
+    "ast_hash": "8e1156bef6decb7a702f21115815f631",
+    "semantic_hash": "8e1156bef6decb7a702f21115815f631"
+  },
+  "C:\\Users\\alapp\\Desktop\\vibe44-landing\\mdx-components.tsx": {
+    "mtime": 1780912995.9548721,
+    "seen": 1786828668.9072394,
+    "ast_hash": "a0ccf5270feacb339be56825c09ac9f8",
+    "semantic_hash": "a0ccf5270feacb339be56825c09ac9f8"
+  },
+  "C:\\Users\\alapp\\Desktop\\vibe44-landing\\package.json": {
+    "mtime": 1786800600.731627,
+    "seen": 1786828668.9072418,
+    "ast_hash": "02775bdf6ff51d3b895a7cf975df2bcf",
+    "semantic_hash": "02775bdf6ff51d3b895a7cf975df2bcf"
+  },
+  "C:\\Users\\alapp\\Desktop\\vibe44-landing\\postcss.config.mjs": {
+    "mtime": 1777460088.0,
+    "seen": 1786828668.9072425,
+    "ast_hash": "b2f5d23a090943dc40e19a92862cc2c1",
+    "semantic_hash": "b2f5d23a090943dc40e19a92862cc2c1"
+  },
+  "C:\\Users\\alapp\\Desktop\\vibe44-landing\\source.config.ts": {
+    "mtime": 1780867091.957724,
+    "seen": 1786828668.9072435,
+    "ast_hash": "b207a66bcef670ac4eab839492f7137e",
+    "semantic_hash": "b207a66bcef670ac4eab839492f7137e"
+  },
+  "C:\\Users\\alapp\\Desktop\\vibe44-landing\\tsconfig.json": {
+    "mtime": 1780694374.050931,
+    "seen": 1786828668.9072442,
+    "ast_hash": "69d4f617f0ca2ca6807983fb4ecdd852",
+    "semantic_hash": "69d4f617f0ca2ca6807983fb4ecdd852"
+  },
+  "C:\\Users\\alapp\\Desktop\\vibe44-landing\\README.md": {
+    "mtime": 1786827741.9284859,
+    "seen": 1786828668.9072468,
+    "ast_hash": "bb32472830b459a5495cacf70e9d8a58",
+    "semantic_hash": "bb32472830b459a5495cacf70e9d8a58"
+  },
+  "C:\\Users\\alapp\\Desktop\\vibe44-landing\\app\\partner-program\\layout.tsx": {
+    "mtime": 1786828287.3385928,
+    "seen": 1786828668.9071562,
+    "ast_hash": "6f12d7294b31911b23723beacb9e4442",
+    "semantic_hash": "6f12d7294b31911b23723beacb9e4442"
+  },
+  "C:\\Users\\alapp\\Desktop\\vibe44-landing\\app\\opengraph-image.webp": {
+    "mtime": 1786828227.7423348,
+    "seen": 1786828668.9072895,
+    "ast_hash": "c30d6d3b8660ebb863f58297f1687c87",
+    "semantic_hash": "c30d6d3b8660ebb863f58297f1687c87"
+  },
+  "C:\\Users\\alapp\\Desktop\\vibe44-landing\\app\\twitter-image.webp": {
+    "mtime": 1786828227.7433326,
+    "seen": 1786828668.9072907,
+    "ast_hash": "c30d6d3b8660ebb863f58297f1687c87",
+    "semantic_hash": "c30d6d3b8660ebb863f58297f1687c87"
+  },
+  "C:\\Users\\alapp\\Desktop\\vibe44-landing\\public\\og.webp": {
+    "mtime": 1786828094.653723,
+    "seen": 1786828668.9072983,
+    "ast_hash": "c30d6d3b8660ebb863f58297f1687c87",
+    "semantic_hash": "c30d6d3b8660ebb863f58297f1687c87"
   }
 }

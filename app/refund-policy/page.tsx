@@ -3,9 +3,38 @@ import Link from "next/link";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Refund Policy - Vibe44",
+  title: "Refund Policy — Vibe44",
   description:
-    "Understand Vibe44's refund policy for digital products and consultation services.",
+    "Understand Vibe44's refund policy for digital products, licenses, and consultation services.",
+  alternates: {
+    canonical: "https://vibe44.com/refund-policy",
+  },
+  openGraph: {
+    title: "Refund Policy — Vibe44",
+    description:
+      "Understand Vibe44's refund policy for digital products, licenses, and consultation services.",
+    url: "https://vibe44.com/refund-policy",
+    type: "website",
+    siteName: "Vibe44",
+    images: [
+      {
+        url: "/og.webp",
+        width: 1200,
+        height: 630,
+        alt: "Refund Policy — Vibe44",
+        type: "image/webp",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    site: "@scalewithalap",
+    creator: "@scalewithalap",
+    title: "Refund Policy — Vibe44",
+    description:
+      "Understand Vibe44's refund policy for digital products and consultation services.",
+    images: ["/og.webp"],
+  },
 };
 
 export default function RefundPolicyPage() {

@@ -3,9 +3,38 @@ import Link from "next/link";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Privacy Policy - Vibe44",
+  title: "Privacy Policy — Vibe44",
   description:
     "Learn how Vibe44 collects, uses, and protects your personal information. GDPR, CCPA, and PIPEDA compliant.",
+  alternates: {
+    canonical: "https://vibe44.com/privacy-policy",
+  },
+  openGraph: {
+    title: "Privacy Policy — Vibe44",
+    description:
+      "Learn how Vibe44 collects, uses, and protects your personal information. GDPR, CCPA, and PIPEDA compliant.",
+    url: "https://vibe44.com/privacy-policy",
+    type: "website",
+    siteName: "Vibe44",
+    images: [
+      {
+        url: "/og.webp",
+        width: 1200,
+        height: 630,
+        alt: "Privacy Policy — Vibe44",
+        type: "image/webp",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    site: "@scalewithalap",
+    creator: "@scalewithalap",
+    title: "Privacy Policy — Vibe44",
+    description:
+      "Learn how Vibe44 collects, uses, and protects your personal information.",
+    images: ["/og.webp"],
+  },
 };
 
 export default function PrivacyPolicyPage() {

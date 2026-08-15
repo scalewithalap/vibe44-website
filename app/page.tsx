@@ -58,28 +58,111 @@ const LogoMarquee = dynamic(
 );
 
 export default function Home() {
-  const jsonLd = {
+  const softwareJsonLd = {
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
     name: "Vibe44",
     applicationCategory: "DeveloperApplication",
-    operatingSystem: "Any",
+    operatingSystem: "Any (macOS, Linux, Windows)",
+    url: "https://vibe44.com",
+    image: "https://vibe44.com/og.webp",
+    screenshot: "https://vibe44.com/og.webp",
+    description:
+      "The 100% agent-native Next.js SaaS/AaaS Boilerplate. Ship your AI SaaS in days, not months.",
+    author: {
+      "@type": "Person",
+      name: "Alap Putatunda",
+      url: "https://scalewithalap.com",
+    },
     offers: {
       "@type": "AggregateOffer",
       priceCurrency: "USD",
-      lowPrice: "287",
-      highPrice: "1187",
+      lowPrice: "197",
+      highPrice: "997",
       offerCount: "3",
+      offers: [
+        {
+          "@type": "Offer",
+          name: "Starter License",
+          price: "197",
+          priceCurrency: "USD",
+          availability: "https://schema.org/InStock",
+          url: "https://vibe44.com#pricing",
+        },
+        {
+          "@type": "Offer",
+          name: "Growth License",
+          price: "497",
+          priceCurrency: "USD",
+          availability: "https://schema.org/InStock",
+          url: "https://vibe44.com#pricing",
+        },
+        {
+          "@type": "Offer",
+          name: "Agency License",
+          price: "997",
+          priceCurrency: "USD",
+          availability: "https://schema.org/InStock",
+          url: "https://vibe44.com#pricing",
+        },
+      ],
     },
-    description:
-      "The 100% agent-native Next.js SaaS/AaaS Boilerplate. Ship your AI SaaS in days, not months.",
+  };
+
+  const faqJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: [
+      {
+        "@type": "Question",
+        name: "What exactly is Vibe44?",
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: "It is a production-ready Next.js SaaS boilerplate that skips the boring setup. Pre-built with authentication, payments, multi-tenancy, and a premium UI kit so you can go from idea to deployed in hours.",
+        },
+      },
+      {
+        "@type": "Question",
+        name: "Is this just another generic boilerplate?",
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: "No. Vibe44 is the first boilerplate engineered specifically for the AI era. It is agent-native—meaning the codebase is structured so AI coding agents (Cursor, Claude Code, Antigravity, Codex, Copilot) understand it instantly, eliminating AI hallucinations.",
+        },
+      },
+      {
+        "@type": "Question",
+        name: "Does Vibe44 offer an MCP server for its documentation?",
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: "Yes. Vibe44 offers a live Model Context Protocol (MCP) server at https://vibe44.com/mcp, allowing AI coding assistants to query Vibe44's documentation library directly in real time.",
+        },
+      },
+      {
+        "@type": "Question",
+        name: "Is it a subscription or one-time payment?",
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: "100% one-time payment. No hidden fees or recurring subscriptions. You pay once and own the launch engine forever.",
+        },
+      },
+      {
+        "@type": "Question",
+        name: "How many projects can I build with one license?",
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: "Unlimited. Build your main startup, side projects, or client work. One license gives you the freedom to launch unlimited commercial projects.",
+        },
+      },
+    ],
   };
 
   return (
     <main className="min-h-screen relative overflow-clip">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+        dangerouslySetInnerHTML={{
+          __html: JSON.stringify([softwareJsonLd, faqJsonLd]),
+        }}
       />
       <ClientOverlays />
       {/* Atmospheric background gradients - Optimized for GPU */}

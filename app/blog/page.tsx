@@ -12,15 +12,37 @@ import { ShinyText } from "@/components/ui/ShinyText";
 export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = {
-  title: "The Vibe44 Blog - Insights for SaaS & AI Builders",
+  title: "The Vibe44 Blog — Insights for SaaS & AI Builders",
   description:
     "Learn how to move fast, bypass standard infrastructure limitations, build agent-native applications, and ship your AI SaaS in a single weekend.",
+  alternates: {
+    canonical: "https://vibe44.com/blog",
+  },
   openGraph: {
-    title: "The Vibe44 Blog - Insights for SaaS & AI Builders",
+    title: "The Vibe44 Blog — Insights for SaaS & AI Builders",
     description:
       "Learn how to move fast, bypass standard infrastructure limitations, build agent-native applications, and ship your AI SaaS in a single weekend.",
     url: "https://vibe44.com/blog",
     type: "website",
+    siteName: "Vibe44",
+    images: [
+      {
+        url: "/og.webp",
+        width: 1200,
+        height: 630,
+        alt: "The Vibe44 Blog — Insights for SaaS & AI Builders",
+        type: "image/webp",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    site: "@scalewithalap",
+    creator: "@scalewithalap",
+    title: "The Vibe44 Blog — Insights for SaaS & AI Builders",
+    description:
+      "Learn how to move fast, bypass standard infrastructure limitations, build agent-native applications, and ship your AI SaaS in a single weekend.",
+    images: ["/og.webp"],
   },
 };
 
@@ -73,7 +95,7 @@ export default async function BlogPage() {
           style={{ transform: "translateZ(0)" }}
         />
         <div
-          className="absolute top-[20%] left-[50%] -translate-x-1/2 w-[600px] h-[300px] rounded-full bg-accent/8 blur-[120px] pointer-events-none"
+          className="absolute top-[20%] left-[50%] -translate-x-1/2 w-150 h-75 rounded-full bg-accent/8 blur-[120px] pointer-events-none"
           style={{ transform: "translateZ(0)" }}
         />
       </div>

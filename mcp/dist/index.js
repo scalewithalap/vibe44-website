@@ -2,11 +2,12 @@ import { McpServer, ResourceTemplate, } from "@modelcontextprotocol/sdk/server/m
 import { StdioServerTransport } from "@modelcontextprotocol/sdk/server/stdio.js";
 import { StreamableHTTPServerTransport } from "@modelcontextprotocol/sdk/server/streamableHttp.js";
 import { z } from "zod";
-import fs from "fs/promises";
-import { existsSync } from "fs";
-import path from "path";
-import http from "http";
-import { randomUUID } from "crypto";
+import fs from "node:fs/promises";
+import { existsSync } from "node:fs";
+import path from "node:path";
+import http from "node:http";
+import { randomUUID } from "node:crypto";
+import process from "node:process";
 // Helper to strip MDX frontmatter and other components
 function cleanMdx(content) {
     // Strip frontmatter (between --- and ---)

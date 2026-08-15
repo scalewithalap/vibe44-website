@@ -39,21 +39,42 @@ export async function generateMetadata(props: PageProps): Promise<Metadata> {
   const page = blogSource.getPage([params.slug]);
   if (!page) return {};
 
+  const ogImage = page.data.coverImage
+    ? page.data.coverImage.startsWith("http")
+      ? page.data.coverImage
+      : `https://vibe44.com${page.data.coverImage}`
+    : "https://vibe44.com/og.webp";
+
   return {
-    title: `${page.data.title} - Vibe44 Blog`,
+    title: `${page.data.title} — Vibe44 Blog`,
     description: page.data.description || page.data.excerpt,
+    alternates: {
+      canonical: `https://vibe44.com/blog/${params.slug}`,
+    },
     openGraph: {
-      title: `${page.data.title} - Vibe44 Blog`,
+      title: `${page.data.title} — Vibe44 Blog`,
       description: page.data.description || page.data.excerpt,
       type: "article",
       url: `https://vibe44.com/blog/${params.slug}`,
+      siteName: "Vibe44",
       publishedTime: page.data.date,
       authors: [page.data.author || "Alap Putatunda"],
+      images: [
+        {
+          url: ogImage,
+          width: 1200,
+          height: 630,
+          alt: page.data.coverImageAlt || page.data.title,
+        },
+      ],
     },
     twitter: {
       card: "summary_large_image",
-      title: `${page.data.title} - Vibe44 Blog`,
+      site: "@scalewithalap",
+      creator: "@scalewithalap",
+      title: `${page.data.title} — Vibe44 Blog`,
       description: page.data.description || page.data.excerpt,
+      images: [ogImage],
     },
   };
 }

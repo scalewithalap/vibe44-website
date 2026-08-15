@@ -8,6 +8,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // Core Marketing Pages
   const routes = [
     '',
+    '/blog',
+    '/partner-program',
     '/contact',
     '/docs',
     '/privacy-policy',
@@ -20,7 +22,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
     url: `${baseUrl}${route}`,
     lastModified: new Date().toISOString(),
     changeFrequency: 'weekly' as const,
-    priority: route === '' ? 1 : (route.includes('llms') ? 0.9 : 0.8),
+    priority:
+      route === ''
+        ? 1.0
+        : route === '/blog' || route === '/partner-program'
+          ? 0.9
+          : route.includes('llms')
+            ? 0.9
+            : 0.8,
   }));
 
   // Dynamic Blog posts
